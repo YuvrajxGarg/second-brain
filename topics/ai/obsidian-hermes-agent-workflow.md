@@ -26,3 +26,4 @@ https://x.com/witcheer/status/2126390853027443001?a=DHbC-_fV20U6WadtUKQ&s=46
 - [[second-brain-repo]]: almost the same shape as this brain (markdown + frontmatter in git, inbox, threads per day)
 - [[agent-mistakes-to-checks]]: same idea of turning corrections into durable skills and checks
 - [[try-orchestrator-workflow]]: also about parallel subagents bringing back summaries
+- [[vzn-smart-project-memory]]: agent plus vault memory setup
