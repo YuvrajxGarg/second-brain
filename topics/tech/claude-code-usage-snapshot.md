@@ -21,3 +21,4 @@ Current week (Fable): 0% used · resets Dec 2 at 6:30am (Asia/Calcutta)
 
 ## Notes
 - 2026-11-26: session 22%, week 13%, Fable week 0%.
+- [[vzn-cost-per-thread]]: earlier note tracking Claude Code usage
