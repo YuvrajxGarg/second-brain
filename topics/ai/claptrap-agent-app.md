@@ -26,3 +26,4 @@ https://x.com/eersnington/status/2126508796944199946
 - [[claude-code-reactive-theme]]: also a playful, characterful skin on an agent chat
 - [[cloudflare-computer-agent-sandbox]]: also agents that keep running in the background
 - [[obsidian-hermes-agent-workflow]]: same idea of agents running routines on a schedule while you're away
+- [[vzn-session-replay]]: agent app UI reference for showing agent steps
