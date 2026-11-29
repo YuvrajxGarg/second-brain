@@ -25,3 +25,4 @@ https://x.com/flohoeller/status/2126273476830875663?a=fbcTpb8TTI6JzyCk1mo&s=20
 - [[agentic-toasts-ui]]: another UI for showing what agents are doing
 - [[tessera-dark-dashboard-ui]]: work-item cards and status pills in a project dashboard
 - [[astryx-design-system]]: component kit built for agent UIs
+- [[vzn-agent-handoff-board]]: UI reference for showing what agents are working on
