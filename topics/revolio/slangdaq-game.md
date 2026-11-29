@@ -22,4 +22,4 @@ SLANGDAQ, "the culture exchange": a stock market for internet slang. Players get
 
 ## Notes
 - Listed as a Revolio Labs game. Sister game: [[peakd-game]].
-- [[revolio-labs]]: made under Revolio Labs; both revolio-labs, browser-game
+- [[revolio-labs]]: a Revolio Labs game

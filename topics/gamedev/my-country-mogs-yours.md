@@ -21,5 +21,5 @@ this was a cool browser game i found
 not misc
 
 ## Notes
-- [[thechase500-cricket-chase-game]]: both game-inspiration, browser-game
-- [[cricle-daily-cricket-guessing-game]]: both game-inspiration, browser-game
+- [[thechase500-cricket-chase-game]]: browser game for inspiration
+- [[cricle-daily-cricket-guessing-game]]: browser game for inspiration

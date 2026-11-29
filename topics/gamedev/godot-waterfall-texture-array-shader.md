@@ -25,6 +25,6 @@ https://x.com/ushadersbible/status/2119673988464922969?a=s-74g2GGB1j52MU2CyE&s=2
 ## Notes
 - Book: Complete Godot VFX Handbook, jettelly.com/store
 - Related: [[pixel-search-sprite-database]] (2D game assets)
-- [[lastmaglab-top-down-shooter]]: both godot, vfx
-- [[sprite-stacking-pixel-art]]: both godot, tutorial
-- [[anyvfx-shader-skill]]: both shader, vfx
+- [[lastmaglab-top-down-shooter]]: Godot game with VFX
+- [[sprite-stacking-pixel-art]]: Godot 2D art technique
+- [[anyvfx-shader-skill]]: animated VFX as a shader

@@ -31,4 +31,4 @@ From its TODO (playtest logs and the vault's todo.md take over once they exist):
 
 ## Notes
 - The idea and art refs: [[tukaram-munde-game]], [[sharma-sweets-3d-shopfront]].
-- [[revolio-labs]]: made under Revolio Labs; both revolio-labs, browser-game
+- [[revolio-labs]]: a Revolio Labs game

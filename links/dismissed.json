@@ -1,3 +1,10 @@
 {
-  "pairs": {}
+  "pairs": {
+    "claude-live-ui-comments|try-orchestrator-workflow": "judge: only both about Claude",
+    "escapement-blender-short-film|try-orchestrator-workflow": "judge: a film vs a workflow test, only share claude/agents",
+    "cinematic-film-skill|try-orchestrator-workflow": "judge: a video skill vs a workflow test, only share claude/agents",
+    "claude-video-edit|try-orchestrator-workflow": "judge: a video edit vs a workflow test, only share claude/agents",
+    "claude-code-reactive-theme|try-orchestrator-workflow": "judge: a terminal theme vs a workflow test, only share claude",
+    "revolio-website|tabworthy-site-directory": "judge: only share the website tag"
+  }
 }

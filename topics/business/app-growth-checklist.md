@@ -39,4 +39,4 @@ Distribution:
 - Ran Apple Search Ads on competitor names and intent keywords?
 - Built ONE feature so good that people screenshot it without you asking?
 
-- [[tiktok-slideshow-app-marketing]]: both growth, mobile-app, marketing
+- [[tiktok-slideshow-app-marketing]]: growing an app with no ad spend

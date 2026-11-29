@@ -29,5 +29,5 @@ Art style reference for Tukaram Munde game.
 - Read via Social Reader (caption + one video frame).
 - For: [[tukaram-munde-game]]
 - Related look: [[blender-mcp-storybook-hero-workflow]]
-- [[people-of-bengaluru-site]]: both indian-setting, 3d-art
-- [[munde-mode-game]]: both indian-setting
+- [[people-of-bengaluru-site]]: stylised 3D Indian setting
+- [[munde-mode-game]]: Indian street setting

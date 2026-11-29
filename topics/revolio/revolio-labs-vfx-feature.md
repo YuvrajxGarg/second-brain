@@ -20,6 +20,6 @@ Add this to my ideas or a to-do list for Revolio Labs. I need to make a ladybug.
 ## Notes
 - Reference: [[ladybug-vfx-app]] (theladybug.app)
 - Features worth copying first: effect layers (halftone, ASCII, dither, glitch), keyframes, webcam/hand tracking, 4K and transparent export.
-- [[revolio-labs]]: both revolio-labs
-- [[revolio-labs-app]]: both revolio-labs
-- [[anyvfx-shader-skill]]: both vfx
+- [[revolio-labs]]: the Labs website it's for
+- [[revolio-labs-app]]: the Labs creative app
+- [[anyvfx-shader-skill]]: browser VFX as shaders

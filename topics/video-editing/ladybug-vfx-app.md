@@ -20,4 +20,4 @@ Saved as the reference for [[revolio-labs-vfx-feature]]: "Like ladybug is a basi
 
 ## Notes
 Real URL is theladybug.app (not ladybug.app). Benchmark for [[revolio-labs-vfx-feature]].
-- [[ace-of-frames-reel]]: both video-editing
+- [[ace-of-frames-reel]]: effects-heavy edit reference

@@ -21,4 +21,4 @@ https://huggingface.co/spaces/cfahlgren1/pixel-search
 found this cool sprites database for games i build
 
 ## Notes
-- [[sprite-stacking-pixel-art]]: both sprites, pixel-art
+- [[sprite-stacking-pixel-art]]: pixel-art sprites

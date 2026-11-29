@@ -28,6 +28,6 @@ try w this link in a new thread'
 - Repo: https://github.com/apekshik/procedural-arm-rig
 - Read via the Social Reader connector (post text, 2-post thread, video frames).
 - Related: [[blender-mcp-storybook-hero-workflow]]
-- [[unity-bodycam-ik-hands]]: both rigging, animation
-- [[ai-tween-paint-harness]]: both animation
-- [[cascadeur-2026-3-release]]: both rigging
+- [[unity-bodycam-ik-hands]]: IK-driven arms and hands
+- [[ai-tween-paint-harness]]: AI helping with animation work
+- [[cascadeur-2026-3-release]]: rigging and IK tool

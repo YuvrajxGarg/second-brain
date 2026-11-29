@@ -23,4 +23,4 @@ PXLVZN (pxlvzn.in) is Yuvraj's own label for free, open-source desktop apps and 
 ## Notes
 - Apps: [[pxl-app-hub]], [[dwn-downloader]], [[tag-ai-tag-remover]], [[stm-stem-splitter]], [[lut-colour-matcher]], [[hop-file-transfer]], [[canvasflow-whiteboard]], [[pxlengine-3d-engine]].
 - Web: [[punchline-party-game]], [[rookwise-chess-app]], [[bulkbros-gym-app]], [[second-brain-repo]].
-- [[dit-offload-checker-idea]]: both pxlvzn, desktop-app
+- [[dit-offload-checker-idea]]: a planned PXLVZN app

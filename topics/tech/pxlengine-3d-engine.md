@@ -21,5 +21,5 @@ For context, should we add like all the projects that I've already made with the
 ## Notes
 - Possibly the "Pixel utility engine" he mentioned. Has a Blender integration and Python/TS packages.
 - Fits his agent-native way of working: [[blender-mcp-storybook-hero-workflow]].
-- [[pxlvzn-label]]: made under PXLVZN label; both pxlvzn
-- [[pxl-app-hub]]: both pxlvzn
+- [[pxlvzn-label]]: a PXLVZN project
+- [[pxl-app-hub]]: the PXLVZN app hub

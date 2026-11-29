@@ -35,10 +35,10 @@ https://x.com/rewind02/status/2119821740058546282?a=4tYjy-hUHaGuRBuPsQw&s=20
 (with a screenshot of the post, saved above)
 
 ## Notes
-- [[procedural-arm-rig-demo]]: both rigging, animation
-- [[metahuman-maker-agent-addon]]: both 3d-character, blender, mcp
-- [[sharma-sweets-3d-shopfront]]: both 3d-character
-- [[impossible-weapon-knight-animation]]: both animation
-- [[cascadeur-2026-3-release]]: both 3d-character, rigging, mcp
-- [[claude-blender-samurai-build]]: both 3d-character, blender, rigging
-- [[hollow-warden-blender-repos]]: both 3d-character, rigging, blender
+- [[procedural-arm-rig-demo]]: rigging a character with AI help
+- [[metahuman-maker-agent-addon]]: Blender character building tool
+- [[sharma-sweets-3d-shopfront]]: same stylised cartoon 3D character look
+- [[impossible-weapon-knight-animation]]: stylised character animation reference
+- [[cascadeur-2026-3-release]]: animating rigged 3D characters
+- [[claude-blender-samurai-build]]: Claude building a character in Blender
+- [[hollow-warden-blender-repos]]: Claude rigging a character in Blender

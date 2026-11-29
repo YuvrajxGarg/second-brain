@@ -22,4 +22,4 @@ insane idea , cool website
 ## Notes
 - Read via a page fetch, which only returned the page text (no screenshot: the 3D scene couldn't be opened in a browser from here). Dark slate theme, "PEOPLE OF / BENGALURU" set big in uppercase.
 - Related: [[sharma-sweets-3d-shopfront]] (stylised 3D Indian street look), [[perfolios-portfolio-directory]] (another people/portfolio directory)
-- [[mohamed-siddique-flower-site]]: both website
+- [[mohamed-siddique-flower-site]]: playful personal site style

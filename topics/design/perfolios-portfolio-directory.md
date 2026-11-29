@@ -18,5 +18,5 @@ https://directoryyy.com/ A website directory. For inspiration, design, layouts, 
 
 ## Notes
 - Read via a page fetch (no screenshot: the site couldn't be opened in a browser from here). The directory itself is dark and minimal, with a chrome paperclip "p" logo.
-- [[tabworthy-site-directory]]: both website
-- [[people-of-bengaluru-site]]: both website
+- [[tabworthy-site-directory]]: another hand-picked site directory
+- [[people-of-bengaluru-site]]: a site that showcases designers

@@ -20,5 +20,5 @@ fun cricket browser games
 
 ## Notes
 - Related: [[thechase500-cricket-chase-game]], [[my-country-mogs-yours]]
-- [[sixer-cricket-game]]: both cricket, browser-game
-- [[peakd-game]]: both daily-challenge, browser-game
+- [[sixer-cricket-game]]: another cricket browser game
+- [[peakd-game]]: same daily guessing game format

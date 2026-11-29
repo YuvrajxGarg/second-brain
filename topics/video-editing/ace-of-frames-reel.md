@@ -28,4 +28,4 @@ cool visual design
 - Studio site: https://aceoframes.com
 - Read via Social Reader (2-post thread + video frames).
 - Related: [[ladybug-vfx-app]]
-- [[captcha-launch-film]]: both visual-design
+- [[captcha-launch-film]]: launch film style reference

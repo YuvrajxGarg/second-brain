@@ -20,4 +20,4 @@ Ferry: a two-pane file manager for moving files between his Mac and Windows PC o
 
 ## Notes
 - He works across a Mac and a Windows PC. Related: [[hop-file-transfer]].
-- [[dit-offload-checker-idea]]: both desktop-app
+- [[dit-offload-checker-idea]]: moving footage between machines safely

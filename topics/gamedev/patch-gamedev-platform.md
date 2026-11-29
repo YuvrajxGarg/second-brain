@@ -24,4 +24,4 @@ https://x.com/rehan_shei/status/2119855388988518794?a=qlXTpSq4hRphE0FQXIw&s=46
 
 ## Notes
 Related: [[pixel-search-sprite-database]], [[blender-mcp-storybook-hero-workflow]]
-- [[polyfork-3d-assets]]: both game-assets, mcp
+- [[polyfork-3d-assets]]: game assets agents can pull in

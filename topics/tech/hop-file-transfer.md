@@ -21,4 +21,4 @@ Hop: AirDrop for every device. Send files between Mac, PC and any phone's browse
 
 ## Notes
 - Related: [[ferry-file-manager]]. Label: [[pxlvzn-label]].
-- [[dit-offload-checker-idea]]: both pxlvzn, desktop-app
+- [[dit-offload-checker-idea]]: PXLVZN file-moving app

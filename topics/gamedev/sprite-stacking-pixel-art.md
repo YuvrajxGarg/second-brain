@@ -23,5 +23,5 @@ https://x.com/asynkimo/status/2121716250820964431
 
 ## Notes
 Related: [[pixel-search-sprite-database]], [[godot-waterfall-texture-array-shader]]
-- [[pixel-art-gaussian-splats]]: both pixel-art
+- [[pixel-art-gaussian-splats]]: pixel art that turns in 3D
 - [[sprite-stacking-canvas-skill]]: named here; both sprites, pixel-art

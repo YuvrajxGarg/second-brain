@@ -28,4 +28,4 @@ Brilliant art style for animations
 - Caption: "THE IMPOSSIBLE WEAPON. Made with @krea_ai. By INK and @pascal_gautier"
 - Read via Social Reader (caption + 4 video frames).
 - Related look: [[blender-mcp-storybook-hero-workflow]]
-- [[lens-focal-length-guide]]: both video-generation
+- [[lens-focal-length-guide]]: shot language for AI video

@@ -28,7 +28,7 @@ This is a skill, agent skill for explainer content.
 - Install: `npx skills add Moh4696/cinematic-skill` (or Claude Code `/plugin marketplace add Moh4696/cinematic-skill`). Needs skia-python, numpy, pillow and ffmpeg.
 - Same author: Open 3D Skills (three.js scenes, scroll films).
 - Related: [[ai-tween-paint-harness]]
-- [[skillsync-skills-marketplace]]: both agents
-- [[raea-render-engine]]: both agents
-- [[claude-video-tools-compared]]: both claude
-- [[papercraft-agent-skill]]: both agents
+- [[skillsync-skills-marketplace]]: where skills like this get shared
+- [[raea-render-engine]]: agents making films from code
+- [[claude-video-tools-compared]]: Claude making video
+- [[papercraft-agent-skill]]: another agent skill for making visuals

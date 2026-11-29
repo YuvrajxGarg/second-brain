@@ -26,8 +26,8 @@ If I ever make a disk utility app to remove cache and disk cleanup, this UI is r
 ## Notes
 - Read via Social Reader (post text + 4 video frames, 18.6 s video).
 - For: [[disk-cleanup-app]]
-- [[sleep-alarm-ui]]: both visual-design, ui
-- [[tapmac-trackpad-app]]: both desktop-app
-- [[chris-nijhof-ui-designer]]: both visual-design, ui
-- [[agentic-toasts-ui]]: both visual-design, ui
-- [[tessera-dark-dashboard-ui]]: both visual-design, ui
+- [[sleep-alarm-ui]]: dark dot-matrix UI look
+- [[tapmac-trackpad-app]]: small Mac utility app
+- [[chris-nijhof-ui-designer]]: designer to follow for UI
+- [[agentic-toasts-ui]]: polished dark app UI reference
+- [[tessera-dark-dashboard-ui]]: dark dashboard UI reference

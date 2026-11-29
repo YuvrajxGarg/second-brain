@@ -21,4 +21,4 @@ Rookwise ("chess, understood"): a local-first chess improvement workspace. Impor
 
 ## Notes
 - His workspace name on it is YuvrajXIX.
-- [[pxlvzn-label]]: made under PXLVZN label; both pxlvzn
+- [[pxlvzn-label]]: a PXLVZN app

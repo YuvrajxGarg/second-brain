@@ -20,4 +20,4 @@ fun cricket browser games
 
 ## Notes
 - Related: [[cricle-daily-cricket-guessing-game]], [[my-country-mogs-yours]]
-- [[sixer-cricket-game]]: both cricket, browser-game
+- [[sixer-cricket-game]]: another cricket browser game
