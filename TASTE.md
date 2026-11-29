@@ -110,7 +110,7 @@ _Last curated: 2026-11-15 (added pixel art in 3D: gaussian splat dioramas and sp
 
 ## Evidence (generated)
 
-_From 131 entries, 67 with style notes. Rebuilt on every filing._
+_From 132 entries, 67 with style notes. Rebuilt on every filing._
 
 ### What he saves, by kind
 
@@ -119,7 +119,7 @@ _From 131 entries, 67 with style notes. Rebuilt on every filing._
 - `style-ref`: 14
 - `website-ref`: 6
 - `game-ref`: 4
-- `tool`: 17
+- `tool`: 18
 - `technique`: 24
 - `advice`: 6
 - `idea`: 3
@@ -130,7 +130,7 @@ _From 131 entries, 67 with style notes. Rebuilt on every filing._
 
 ### Top tags
 
-#own-project (42), #to-try (26), #inspiration (24), #agents (22), #claude (20), #open-source (20), #desktop-app (16), #reference (16), #ui (14), #browser-game (13), #visual-design (13), #pxlvzn (12), #blender (10), #mcp (10), #revolio-labs (9), #threejs (8), #vfx (8), #video-generation (8), #workflow (8), #3d-art (7)
+#own-project (42), #to-try (27), #inspiration (24), #agents (22), #open-source (21), #claude (20), #desktop-app (16), #reference (16), #ui (14), #browser-game (13), #visual-design (13), #pxlvzn (12), #blender (10), #mcp (10), #revolio-labs (9), #threejs (8), #vfx (8), #video-generation (8), #workflow (8), #3d-art (7)
 
 ### Style notes and where they come from
 
@@ -356,6 +356,7 @@ _From 131 entries, 67 with style notes. Rebuilt on every filing._
 
 ### Every reference with his reason
 
+- [Twig and cargo-gc](topics/tech/twig-cargo-gc-tools.md) (`tool`): saves disk space on a small-SSD machine, git worktrees and Rust builds up to 90-99% smaller
 - [Papercraft agent skill](topics/gamedev/papercraft-agent-skill.md) (`tool`): agent skill that builds three.js games and scenes in a pop-up papercraft look
 - [Colab GLM launcher](topics/ai/colab-glm-launcher.md) (`tool`): run a big open model on the Colab GPU that comes with a Google AI plan and plug it into coding agents
 - [Claptrap agent app](topics/ai/claptrap-agent-app.md) (`website-ref`): a cute, simple agent app UI with background agents and pixel mascots

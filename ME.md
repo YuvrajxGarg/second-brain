@@ -48,19 +48,19 @@ _Last curated: 2026-11-12, from 73 notes (29 saves plus his own projects and com
 
 ## Stats (generated)
 
-_Rebuilt on every filing from 131 notes._
+_Rebuilt on every filing from 132 notes._
 
 | | |
 |---|---|
-| Notes saved | 131 |
-| Active days | 13 (2026-11-09 to 2026-11-28) |
-| Average per active day | 10.1 |
-| Current streak | 3 days |
+| Notes saved | 132 |
+| Active days | 14 (2026-11-09 to 2026-11-29) |
+| Average per active day | 9.4 |
+| Current streak | 4 days |
 | Longest streak | 8 days |
 | Notes with his own comment | 60 (45%) |
 | Open ideas and to-dos | 4 |
-| Tagged to-try | 26 |
-| Marked read or done | 46 of 131 |
+| Tagged to-try | 27 |
+| Marked read or done | 46 of 132 |
 
 ### Saves per day
 
@@ -78,6 +78,7 @@ _Rebuilt on every filing from 131 notes._
 2026-11-26  ███ 7
 2026-11-27  █████ 12
 2026-11-28  ██ 4
+2026-11-29  █ 1
 ```
 
 ### By topic
@@ -85,8 +86,8 @@ _Rebuilt on every filing from 131 notes._
 ```
 gamedev       ████ 28
 ai            ███ 20
+tech          ███ 19
 design        ███ 19
-tech          ███ 18
 revolio       ██ 15
 video-editing ██ 14
 animation     ██ 11
@@ -105,7 +106,7 @@ asset-source  █ 2
 style-ref     ██ 14
 website-ref   █ 6
 game-ref      █ 4
-tool          ███ 17
+tool          ███ 18
 technique     ████ 24
 advice        █ 6
 idea          █ 3
@@ -119,7 +120,7 @@ project       ██████ 41
 
 ```
 web           ████████ 51
-x             ███████ 47
+x             ███████ 48
 instagram     ██ 16
 own words     ██ 12
 github        █ 5
