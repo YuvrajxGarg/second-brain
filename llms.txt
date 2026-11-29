@@ -24,6 +24,11 @@ Read TASTE.md first for the gist, then the catalog for what you need. Live graph
 
 ## Notes
 
+- [VZN smart project memory](https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/topics/tech/vzn-smart-project-memory.md): `todo` · tech · smart project memory also should do
+- [VZN session replay](https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/topics/tech/vzn-session-replay.md): `todo` · tech · i really like session replay
+- [VZN cost per thread](https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/topics/tech/vzn-cost-per-thread.md): `todo` · tech · cost per usage thread and crew
+- [VZN agent handoff board](https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/topics/tech/vzn-agent-handoff-board.md): `todo` · tech · agent hand off is soo cool can be integrated in activity with very cool ui and it can have a small preview on the agents tab on the right side bar also
+- [GLSL Studies library](https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/topics/gamedev/glsl-studies-shader-library.md): `library` · gamedev · an open-source shader library any agent can point at to build whole procedural scenes from pure math
 - [Twig and cargo-gc](https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/topics/tech/twig-cargo-gc-tools.md): `tool` · tech · saves disk space on a small-SSD machine, git worktrees and Rust builds up to 90-99% smaller
 - [Papercraft agent skill](https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/topics/gamedev/papercraft-agent-skill.md): `tool` · gamedev · agent skill that builds three.js games and scenes in a pop-up papercraft look
 - [Obsidian agent workflow](https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/topics/ai/obsidian-hermes-agent-workflow.md): `technique` · ai · a daily work setup with one git vault plus an agent, close to how my brain runs

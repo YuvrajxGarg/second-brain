@@ -110,11 +110,11 @@ _Last curated: 2026-11-15 (added pixel art in 3D: gaussian splat dioramas and sp
 
 ## Evidence (generated)
 
-_From 132 entries, 67 with style notes. Rebuilt on every filing._
+_From 137 entries, 68 with style notes. Rebuilt on every filing._
 
 ### What he saves, by kind
 
-- `library`: 6
+- `library`: 7
 - `asset-source`: 2
 - `style-ref`: 14
 - `website-ref`: 6
@@ -124,13 +124,13 @@ _From 132 entries, 67 with style notes. Rebuilt on every filing._
 - `advice`: 6
 - `idea`: 3
 - `thought`: 3
-- `todo`: 2
+- `todo`: 6
 - `org`: 3
 - `project`: 41
 
 ### Top tags
 
-#own-project (42), #to-try (27), #inspiration (24), #agents (22), #open-source (21), #claude (20), #desktop-app (16), #reference (16), #ui (14), #browser-game (13), #visual-design (13), #pxlvzn (12), #blender (10), #mcp (10), #revolio-labs (9), #threejs (8), #vfx (8), #video-generation (8), #workflow (8), #3d-art (7)
+#own-project (42), #to-try (27), #inspiration (24), #agents (23), #open-source (22), #claude (20), #reference (17), #desktop-app (16), #ui (14), #browser-game (13), #visual-design (13), #pxlvzn (12), #blender (10), #mcp (10), #revolio-labs (9), #threejs (8), #vfx (8), #video-generation (8), #workflow (8), #3d-art (7)
 
 ### Style notes and where they come from
 
@@ -214,6 +214,7 @@ _From 132 entries, 67 with style notes. Rebuilt on every filing._
 - **expressive mascot**: [TapMac trackpad app](topics/design/tapmac-trackpad-app.md)
 - **fake 3d from 2d slices**: [Sprite stacking technique](topics/gamedev/sprite-stacking-pixel-art.md)
 - **fake 3d from stacked 2d slices**: [Sprite stacking skill](topics/gamedev/sprite-stacking-canvas-skill.md)
+- **floating castle islands**: [GLSL Studies library](topics/gamedev/glsl-studies-shader-library.md)
 - **floating islands on black**: [Pixel-art gaussian splats](topics/gamedev/pixel-art-gaussian-splats.md)
 - **four-panel side-by-side comparison**: [Claude video tools compared](topics/video-editing/claude-video-tools-compared.md)
 - **frosted glass chat panel**: [Claude Code reactive theme](topics/ai/claude-code-reactive-theme.md)
@@ -232,6 +233,7 @@ _From 132 entries, 67 with style notes. Rebuilt on every filing._
 - **glowing particles**: [Pixel-art gaussian splats](topics/gamedev/pixel-art-gaussian-splats.md)
 - **glyph-grid data viz**: [Neural network data viz](topics/design/neural-network-data-viz.md)
 - **golden hour window light**: [Revolio Labs site](topics/revolio/revolio-labs-site.md)
+- **golden ornate sky palace**: [GLSL Studies library](topics/gamedev/glsl-studies-shader-library.md)
 - **gradient profile banner**: [Tessera dashboard UI](topics/design/tessera-dark-dashboard-ui.md)
 - **graffiti street court**: [Bonk Court game](topics/gamedev/bonk-court-game.md)
 - **green screen studio capture**: [4DGS video test](topics/video-editing/4dgs-single-video-test.md)
@@ -304,6 +306,7 @@ _From 132 entries, 67 with style notes. Rebuilt on every filing._
 - **sandy top-down battlefield**: [Sprite stacking skill](topics/gamedev/sprite-stacking-canvas-skill.md)
 - **scroll side-scroller**: [Revolio Labs site](topics/revolio/revolio-labs-site.md)
 - **scrubbable timeline**: [Sleep alarm UI](topics/design/sleep-alarm-ui.md)
+- **sea of clouds**: [GLSL Studies library](topics/gamedev/glsl-studies-shader-library.md)
 - **serif headings with mono stats**: [Strawhat homelab dashboard](topics/design/strawhat-homelab-dashboard.md)
 - **serif italic accents**: [Idea Archive site](topics/revolio/idea-archive-site.md)
 - **serif plus grotesk type**: [Second brand identity](topics/design/ayush-soni-visual-design-post.md)
@@ -348,6 +351,7 @@ _From 132 entries, 67 with style notes. Rebuilt on every filing._
 - **warm painterly palette**: [Second brand identity](topics/design/ayush-soni-visual-design-post.md)
 - **warm soft lighting**: [Sharma Sweets 3D style](topics/gamedev/sharma-sweets-3d-shopfront.md)
 - **warm storybook palette**: [Papercraft agent skill](topics/gamedev/papercraft-agent-skill.md)
+- **warm sunlit haze**: [GLSL Studies library](topics/gamedev/glsl-studies-shader-library.md)
 - **warm toy diorama 3d**: [Munde Mode game](topics/revolio/munde-mode-game.md)
 - **wine red accent**: [Wedding co-op game](topics/gamedev/wedding-co-op-game.md)
 - **wobbly hand-drawn black line art**: [Line art mocap workflow](topics/animation/line-art-mocap-workflow.md)
@@ -356,6 +360,7 @@ _From 132 entries, 67 with style notes. Rebuilt on every filing._
 
 ### Every reference with his reason
 
+- [GLSL Studies library](topics/gamedev/glsl-studies-shader-library.md) (`library`): an open-source shader library any agent can point at to build whole procedural scenes from pure math
 - [Twig and cargo-gc](topics/tech/twig-cargo-gc-tools.md) (`tool`): saves disk space on a small-SSD machine, git worktrees and Rust builds up to 90-99% smaller
 - [Papercraft agent skill](topics/gamedev/papercraft-agent-skill.md) (`tool`): agent skill that builds three.js games and scenes in a pop-up papercraft look
 - [Colab GLM launcher](topics/ai/colab-glm-launcher.md) (`tool`): run a big open model on the Colab GPU that comes with a Google AI plan and plug it into coding agents
