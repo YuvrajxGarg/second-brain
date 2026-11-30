@@ -21,3 +21,4 @@ smart project memory also should do , log all this as to dos in my brain
 ## Notes
 - [[claude-code-usage-snapshot]]: earlier note tracking Claude Code usage
 - [[strawhat-homelab-dashboard]]: dashboard style reference for usage bars
+- 2026-11-30: 2026-11-30: code already exists on branch claude/project-thread-c0xf2o (usage/UsageThreadBreakdown.tsx). Check per-crew coverage before building.
