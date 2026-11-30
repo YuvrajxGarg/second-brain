@@ -52,7 +52,7 @@ LAUNCHD_LABEL = "in.pxlvzn.brain-sync"
 LOCAL_HEALTH = STATE_DIR / "health.json"   # failures survive here until a run can push them
 BACKUP_EVERY_DAYS = 7
 BACKUP_KEEP = 6
-HEARTBEAT_DAYS = 2   # with nothing to sync, still push the health file this often
+HEARTBEAT_DAYS = 0.75  # with nothing to sync, still push the health file this often (under a day, so every daily run beats)
 RUNNING = False      # set by cmd_run so die() records the failure
 
 TEXT_EXT = {".md", ".markdown", ".txt"}
@@ -227,10 +227,15 @@ def write_health(cfg, synced):
     """Write projects/.sync/<machine>.health.json. Returns True when it needs pushing even
     if nothing else changed (new failure or backup, or the last heartbeat is getting old)."""
     path = cfg["repo"] / "projects" / ".sync" / f"{cfg['machine']}.health.json"
+    # Compare with the committed copy, not the file on disk: a run that pushes nothing still
+    # rewrites last_ok locally, so the disk copy never looks stale and the heartbeat stalls.
     try:
-        old = json.loads(path.read_text(encoding="utf-8"))
+        old = json.loads(git(cfg["repo"], "show", f"HEAD:projects/.sync/{cfg['machine']}.health.json"))
     except Exception:
-        old = {}
+        try:
+            old = json.loads(path.read_text(encoding="utf-8"))
+        except Exception:
+            old = {}
     h = local_health()
     new = {
         "machine": cfg["machine"], "os": f"{platform.system()} {platform.release()}",
