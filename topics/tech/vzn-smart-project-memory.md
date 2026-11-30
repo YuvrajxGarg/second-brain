@@ -20,3 +20,4 @@ smart project memory also should do , log all this as to dos in my brain
 
 ## Notes
 - [[obsidian-hermes-agent-workflow]]: agent plus vault memory setup
+- 2026-11-30: 2026-11-30: a memory_suggest tool already exists on branch claude/project-thread-c0xf2o. Check what's missing (e.g. an edit panel) before building.
