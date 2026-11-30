@@ -20,3 +20,4 @@ smart project memory also should do , log all this as to dos in my brain
 
 ## Notes
 - [[claptrap-agent-app]]: agent app UI reference for showing agent steps
+- 2026-11-30: 2026-11-30: code already exists on branch claude/project-thread-c0xf2o (apps/web chat/ThreadReplayDialog.tsx). Check it before building.
