@@ -26,3 +26,4 @@ https://x.com/jkeatn/status/2119874007382299087?a=qmaQJLw2n-8etCxrBCc&s=46
 
 ## Notes
 Idea worth trying for game art: procedural, code-placed brush strokes instead of image models.
+- [[procedural-pixel-snow-scene]]: both creative-coding

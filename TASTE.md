@@ -110,18 +110,18 @@ _Last curated: 2026-11-15 (added pixel art in 3D: gaussian splat dioramas and sp
 
 ## Evidence (generated)
 
-_From 137 entries, 68 with style notes. Rebuilt on every filing._
+_From 139 entries, 69 with style notes. Rebuilt on every filing._
 
 ### What he saves, by kind
 
 - `library`: 7
 - `asset-source`: 2
-- `style-ref`: 14
+- `style-ref`: 15
 - `website-ref`: 6
 - `game-ref`: 4
 - `tool`: 18
 - `technique`: 24
-- `advice`: 6
+- `advice`: 7
 - `idea`: 3
 - `thought`: 3
 - `todo`: 6
@@ -130,7 +130,7 @@ _From 137 entries, 68 with style notes. Rebuilt on every filing._
 
 ### Top tags
 
-#own-project (42), #to-try (27), #inspiration (24), #agents (23), #open-source (22), #claude (20), #reference (17), #desktop-app (16), #ui (14), #browser-game (13), #visual-design (13), #pxlvzn (12), #blender (10), #mcp (10), #revolio-labs (9), #threejs (8), #vfx (8), #video-generation (8), #workflow (8), #3d-art (7)
+#own-project (42), #to-try (27), #inspiration (25), #agents (23), #open-source (22), #claude (20), #reference (17), #desktop-app (16), #ui (14), #browser-game (13), #visual-design (13), #pxlvzn (12), #blender (10), #mcp (10), #revolio-labs (9), #pixel-art (8), #threejs (8), #vfx (8), #video-generation (8), #workflow (8)
 
 ### Style notes and where they come from
 
@@ -186,6 +186,7 @@ _From 137 entries, 68 with style notes. Rebuilt on every filing._
 - **cork evidence wall**: [Cinematic film skill](topics/video-editing/cinematic-film-skill.md)
 - **cozy 3d desk diorama**: [Revolio Labs site](topics/revolio/revolio-labs-site.md)
 - **cozy winter night scene**: [Claude Code reactive theme](topics/ai/claude-code-reactive-theme.md)
+- **cozy winter vignette**: [Procedural pixel snow scene](topics/gamedev/procedural-pixel-snow-scene.md)
 - **cream paper card with torn edges**: [Blooming flowers site](topics/animation/mohamed-siddique-flower-site.md)
 - **cream paper cards on yellow grid paper**: [Line art mocap workflow](topics/animation/line-art-mocap-workflow.md)
 - **cream paper editorial**: [PEAKD game](topics/revolio/peakd-game.md)
@@ -254,6 +255,7 @@ _From 137 entries, 68 with style notes. Rebuilt on every filing._
 - **lime accent on dark**: [Punchline party game](topics/gamedev/punchline-party-game.md)
 - **lime green go button**: [Transition plugin idea](topics/video-editing/transition-plugin-idea.md)
 - **live tool-step checklist**: [Claptrap agent app](topics/ai/claptrap-agent-app.md)
+- **long soft tree shadows**: [Procedural pixel snow scene](topics/gamedev/procedural-pixel-snow-scene.md)
 - **low-poly**: [Polyfork 3D assets](topics/gamedev/polyfork-3d-assets.md)
 - **masked characters**: [Lens focal length guide](topics/ai/lens-focal-length-guide.md)
 - **metallic gold and rose gold**: [ARC 3D art dataset](topics/design/arc-3d-art-dataset.md)
@@ -292,6 +294,7 @@ _From 137 entries, 68 with style notes. Rebuilt on every filing._
 - **pop-up papercraft diorama**: [Papercraft agent skill](topics/gamedev/papercraft-agent-skill.md)
 - **poster typography**: [SLANGDAQ game](topics/revolio/slangdaq-game.md)
 - **printed cardstock with folk-art patterns**: [Papercraft agent skill](topics/gamedev/papercraft-agent-skill.md)
+- **procedural bare trees**: [Procedural pixel snow scene](topics/gamedev/procedural-pixel-snow-scene.md)
 - **product launch video**: [Ace Of Frames reel](topics/video-editing/ace-of-frames-reel.md)
 - **puffy cartoon clouds**: [Claude video tools compared](topics/video-editing/claude-video-tools-compared.md)
 - **real people as characters**: [People of Bengaluru](topics/design/people-of-bengaluru-site.md)
@@ -317,6 +320,7 @@ _From 137 entries, 68 with style notes. Rebuilt on every filing._
 - **sky blue to sand gradient**: [Wedding co-op game](topics/gamedev/wedding-co-op-game.md)
 - **small coloured status pills**: [Tessera dashboard UI](topics/design/tessera-dark-dashboard-ui.md)
 - **small green accent button**: [Tabworthy site directory](topics/tech/tabworthy-site-directory.md)
+- **snowy lavender palette**: [Procedural pixel snow scene](topics/gamedev/procedural-pixel-snow-scene.md)
 - **soft serif headline**: [Blooming flowers site](topics/animation/mohamed-siddique-flower-site.md)
 - **soft shadow cards**: [Agent issue stack](topics/design/agent-issue-stack-component.md)
 - **soft tinted paper shadows**: [Papercraft agent skill](topics/gamedev/papercraft-agent-skill.md)
@@ -343,6 +347,7 @@ _From 137 entries, 68 with style notes. Rebuilt on every filing._
 - **tilt-shift macro lens**: [Papercraft agent skill](topics/gamedev/papercraft-agent-skill.md)
 - **tiny progress visualisations instead of icons**: [Agentic toasts UI](topics/design/agentic-toasts-ui.md)
 - **top-down camera**: [Lastmaglab shooter style](topics/gamedev/lastmaglab-top-down-shooter.md)
+- **top-down pixel art**: [Procedural pixel snow scene](topics/gamedev/procedural-pixel-snow-scene.md)
 - **top-down racing track**: [Sprite stacking technique](topics/gamedev/sprite-stacking-pixel-art.md)
 - **torn cloak strips**: [Hollow Warden Blender repos](topics/animation/hollow-warden-blender-repos.md)
 - **ui mockups in motion**: [Ace Of Frames reel](topics/video-editing/ace-of-frames-reel.md)
@@ -360,6 +365,7 @@ _From 137 entries, 68 with style notes. Rebuilt on every filing._
 
 ### Every reference with his reason
 
+- [Procedural pixel snow scene](topics/gamedev/procedural-pixel-snow-scene.md) (`style-ref`): a fully procedural pixel-art scene, all code, trees and sound included
 - [GLSL Studies library](topics/gamedev/glsl-studies-shader-library.md) (`library`): an open-source shader library any agent can point at to build whole procedural scenes from pure math
 - [Twig and cargo-gc](topics/tech/twig-cargo-gc-tools.md) (`tool`): saves disk space on a small-SSD machine, git worktrees and Rust builds up to 90-99% smaller
 - [Papercraft agent skill](topics/gamedev/papercraft-agent-skill.md) (`tool`): agent skill that builds three.js games and scenes in a pop-up papercraft look
