@@ -24,3 +24,4 @@ https://x.com/joshuajohnsonai/status/2122836076515799287?a=tpNaFMTm4-1G6dSP2vc&s
 
 ## Notes
 Related: [[blender-mcp-storybook-hero-workflow]] (another agent-driven Blender character workflow).
+- [[unreal-november-learning]]: both 3d-character, mcp
