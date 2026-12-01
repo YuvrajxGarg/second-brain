@@ -22,3 +22,4 @@ smart project memory also should do , log all this as to dos in my brain
 - [[agent-issue-stack-component]]: UI reference for showing what agents are working on
 - [[agentic-toasts-ui]]: status UI reference for agent events
 - 2026-11-30: 2026-11-30: code already exists on branch claude/project-thread-c0xf2o (vzn/VznHandoffBoard.tsx). Check the Activity UI and Agents-tab preview before building.
+- [[yoji-agentic-workspace]]: both agent-ui

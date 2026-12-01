@@ -24,6 +24,8 @@ Read TASTE.md first for the gist, then the catalog for what you need. Live graph
 
 ## Notes
 
+- [Yoji agent workspace](https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/topics/design/yoji-agentic-workspace.md): `tool` · design · minimal open-source workspace for running agents next to tasks, inbox, calendar and docs; good agent UI reference
+- [Deployment deck cards](https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/topics/design/deployment-deck-cards.md): `style-ref` · design · deploy progress shown as a stack of cards with dotted pixel progress bars; nice build-status UI
 - [VZN smart project memory](https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/topics/tech/vzn-smart-project-memory.md): `todo` · tech · smart project memory also should do
 - [VZN session replay](https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/topics/tech/vzn-session-replay.md): `todo` · tech · i really like session replay
 - [VZN cost per thread](https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/topics/tech/vzn-cost-per-thread.md): `todo` · tech · cost per usage thread and crew

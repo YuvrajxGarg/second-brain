@@ -110,16 +110,16 @@ _Last curated: 2026-11-15 (added pixel art in 3D: gaussian splat dioramas and sp
 
 ## Evidence (generated)
 
-_From 139 entries, 69 with style notes. Rebuilt on every filing._
+_From 141 entries, 71 with style notes. Rebuilt on every filing._
 
 ### What he saves, by kind
 
 - `library`: 7
 - `asset-source`: 2
-- `style-ref`: 15
+- `style-ref`: 16
 - `website-ref`: 6
 - `game-ref`: 4
-- `tool`: 18
+- `tool`: 19
 - `technique`: 24
 - `advice`: 7
 - `idea`: 3
@@ -130,7 +130,7 @@ _From 139 entries, 69 with style notes. Rebuilt on every filing._
 
 ### Top tags
 
-#own-project (42), #to-try (27), #inspiration (25), #agents (23), #open-source (22), #claude (20), #reference (17), #desktop-app (16), #ui (14), #browser-game (13), #visual-design (13), #pxlvzn (12), #blender (10), #mcp (10), #revolio-labs (9), #pixel-art (8), #threejs (8), #vfx (8), #video-generation (8), #workflow (8)
+#own-project (42), #to-try (27), #inspiration (26), #agents (24), #open-source (23), #claude (20), #desktop-app (17), #reference (17), #ui (16), #visual-design (14), #browser-game (13), #pxlvzn (12), #blender (10), #mcp (10), #revolio-labs (9), #pixel-art (8), #threejs (8), #vfx (8), #video-generation (8), #workflow (8)
 
 ### Style notes and where they come from
 
@@ -179,6 +179,7 @@ _From 139 entries, 69 with style notes. Rebuilt on every filing._
 - **cinematic letterbox grade**: [Escapement Blender film](topics/ai/escapement-blender-short-film.md)
 - **clean sans type**: [Revolio Labs](topics/revolio/revolio-labs.md)
 - **clean stylised 3d**: [Lastmaglab shooter style](topics/gamedev/lastmaglab-top-down-shooter.md)
+- **colour per build stage**: [Deployment deck cards](topics/design/deployment-deck-cards.md)
 - **colour-coded categories**: [Storage scanner UI](topics/design/storage-scanner-ui.md)
 - **comedy club poster**: [Punchline party game](topics/gamedev/punchline-party-game.md)
 - **condensed ink serif**: [PEAKD game](topics/revolio/peakd-game.md)
@@ -197,6 +198,7 @@ _From 139 entries, 69 with style notes. Rebuilt on every filing._
 - **dark menu bar popover**: [DIT offload checker](topics/video-editing/dit-offload-checker-idea.md)
 - **dark minimal chat ui**: [Claptrap agent app](topics/ai/claptrap-agent-app.md)
 - **dark minimal dashboard**: [Strawhat homelab dashboard](topics/design/strawhat-homelab-dashboard.md)
+- **dark minimal desktop ui**: [Yoji agent workspace](topics/design/yoji-agentic-workspace.md)
 - **dark minimal ui**: [Sleep alarm UI](topics/design/sleep-alarm-ui.md)
 - **dark night map**: [Flat Finder map](topics/design/flat-finder-map.md)
 - **dark sci-fi floor**: [AnyVFX shader skill](topics/gamedev/anyvfx-shader-skill.md)
@@ -210,6 +212,7 @@ _From 139 entries, 69 with style notes. Rebuilt on every filing._
 - **desi street shopfront**: [Sharma Sweets 3D style](topics/gamedev/sharma-sweets-3d-shopfront.md)
 - **dither**: [Ladybug VFX app](topics/video-editing/ladybug-vfx-app.md)
 - **dot-matrix data viz**: [Sleep alarm UI](topics/design/sleep-alarm-ui.md)
+- **dot-matrix pixel progress bar**: [Deployment deck cards](topics/design/deployment-deck-cards.md)
 - **dusk orange canyon**: [Escapement Blender film](topics/ai/escapement-blender-short-film.md)
 - **dystopian concert stage**: [Runaway Light Rig](topics/gamedev/runaway-light-rig.md)
 - **expressive mascot**: [TapMac trackpad app](topics/design/tapmac-trackpad-app.md)
@@ -249,6 +252,7 @@ _From 139 entries, 69 with style notes. Rebuilt on every filing._
 - **hand-drawn pastel stickers**: [Stick It Up stickers](topics/design/stick-it-up-stickers.md)
 - **hand-painted 3d look**: [Blender painterly leaf shader](topics/gamedev/blender-painterly-leaf-shader.md)
 - **hatched bar charts with target line**: [Tessera dashboard UI](topics/design/tessera-dark-dashboard-ui.md)
+- **inline approve-deny cards**: [Yoji agent workspace](topics/design/yoji-agentic-workspace.md)
 - **invented artist styles**: [Claude code paintings](topics/ai/claude-code-paintings.md)
 - **launch film motion**: [Captcha launch film](topics/design/captcha-launch-film.md)
 - **light and dark themes**: [Agent issue stack](topics/design/agent-issue-stack-component.md)
@@ -257,12 +261,14 @@ _From 139 entries, 69 with style notes. Rebuilt on every filing._
 - **live tool-step checklist**: [Claptrap agent app](topics/ai/claptrap-agent-app.md)
 - **long soft tree shadows**: [Procedural pixel snow scene](topics/gamedev/procedural-pixel-snow-scene.md)
 - **low-poly**: [Polyfork 3D assets](topics/gamedev/polyfork-3d-assets.md)
+- **magenta accent**: [Yoji agent workspace](topics/design/yoji-agentic-workspace.md)
 - **masked characters**: [Lens focal length guide](topics/ai/lens-focal-length-guide.md)
 - **metallic gold and rose gold**: [ARC 3D art dataset](topics/design/arc-3d-art-dataset.md)
 - **minimal dark sidebar filters**: [Flat Finder map](topics/design/flat-finder-map.md)
 - **minimal hud**: [Lastmaglab shooter style](topics/gamedev/lastmaglab-top-down-shooter.md)
 - **misty desaturated battlefield**: [Impossible Weapon animation](topics/animation/impossible-weapon-knight-animation.md)
 - **monospace detail line**: [Agentic toasts UI](topics/design/agentic-toasts-ui.md)
+- **monospace log line**: [Deployment deck cards](topics/design/deployment-deck-cards.md)
 - **monospace tags**: [Tabworthy site directory](topics/tech/tabworthy-site-directory.md)
 - **monospace type**: [Sleep alarm UI](topics/design/sleep-alarm-ui.md)
 - **mumbai kaali-peeli illustration**: [Meter Down concept](topics/gamedev/meter-down-concept.md)
@@ -315,6 +321,7 @@ _From 139 entries, 69 with style notes. Rebuilt on every filing._
 - **serif plus grotesk type**: [Second brand identity](topics/design/ayush-soni-visual-design-post.md)
 - **serif titles with small caps labels**: [Neural network data viz](topics/design/neural-network-data-viz.md)
 - **shared kit palettes**: [Polyfork 3D assets](topics/gamedev/polyfork-3d-assets.md)
+- **sidebar plus chat panes**: [Yoji agent workspace](topics/design/yoji-agentic-workspace.md)
 - **single blue accent**: [Sleep alarm UI](topics/design/sleep-alarm-ui.md)
 - **single-blue swirl on white**: [Neural network data viz](topics/design/neural-network-data-viz.md)
 - **sky blue to sand gradient**: [Wedding co-op game](topics/gamedev/wedding-co-op-game.md)
@@ -327,6 +334,7 @@ _From 139 entries, 69 with style notes. Rebuilt on every filing._
 - **splat performer in blender viewport**: [4DGS video test](topics/video-editing/4dgs-single-video-test.md)
 - **spray paint type**: [Bonk Court game](topics/gamedev/bonk-court-game.md)
 - **stack and cycle toggle**: [Agent issue stack](topics/design/agent-issue-stack-component.md)
+- **stacked dark cards**: [Deployment deck cards](topics/design/deployment-deck-cards.md)
 - **stacked issue cards**: [Agent issue stack](topics/design/agent-issue-stack-component.md)
 - **stamps and highlighter swipes**: [Cinematic film skill](topics/video-editing/cinematic-film-skill.md)
 - **stock ticker ui**: [SLANGDAQ game](topics/revolio/slangdaq-game.md)
@@ -365,6 +373,8 @@ _From 139 entries, 69 with style notes. Rebuilt on every filing._
 
 ### Every reference with his reason
 
+- [Yoji agent workspace](topics/design/yoji-agentic-workspace.md) (`tool`): minimal open-source workspace for running agents next to tasks, inbox, calendar and docs; good agent UI reference
+- [Deployment deck cards](topics/design/deployment-deck-cards.md) (`style-ref`): deploy progress shown as a stack of cards with dotted pixel progress bars; nice build-status UI
 - [Procedural pixel snow scene](topics/gamedev/procedural-pixel-snow-scene.md) (`style-ref`): a fully procedural pixel-art scene, all code, trees and sound included
 - [GLSL Studies library](topics/gamedev/glsl-studies-shader-library.md) (`library`): an open-source shader library any agent can point at to build whole procedural scenes from pure math
 - [Twig and cargo-gc](topics/tech/twig-cargo-gc-tools.md) (`tool`): saves disk space on a small-SSD machine, git worktrees and Rust builds up to 90-99% smaller
