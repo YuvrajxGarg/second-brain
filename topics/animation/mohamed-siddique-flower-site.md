@@ -22,3 +22,4 @@ https://x.com/msiddique26/status/2120936635856752710?a=GwvEyei1_uCW0hST4Sg&s=20
 ## Notes
 - Post text: "Experimenting with different styles. Let's see what blooms! 🌸"
 - Related: [[people-of-bengaluru-site]]
+- [[animejs-v5-animation-editor]]: both website

@@ -110,7 +110,7 @@ _Last curated: 2026-11-15 (added pixel art in 3D: gaussian splat dioramas and sp
 
 ## Evidence (generated)
 
-_From 146 entries, 72 with style notes. Rebuilt on every filing._
+_From 147 entries, 73 with style notes. Rebuilt on every filing._
 
 ### What he saves, by kind
 
@@ -119,7 +119,7 @@ _From 146 entries, 72 with style notes. Rebuilt on every filing._
 - `style-ref`: 17
 - `website-ref`: 6
 - `game-ref`: 4
-- `tool`: 20
+- `tool`: 21
 - `technique`: 27
 - `advice`: 7
 - `idea`: 3
@@ -130,7 +130,7 @@ _From 146 entries, 72 with style notes. Rebuilt on every filing._
 
 ### Top tags
 
-#own-project (42), #inspiration (27), #to-try (27), #agents (26), #open-source (24), #claude (20), #desktop-app (17), #reference (17), #ui (17), #visual-design (15), #browser-game (13), #mcp (12), #pxlvzn (12), #blender (10), #workflow (10), #3d-character (9), #revolio-labs (9), #pixel-art (8), #threejs (8), #vfx (8)
+#own-project (42), #to-try (28), #inspiration (27), #agents (26), #open-source (24), #claude (20), #desktop-app (17), #reference (17), #ui (17), #visual-design (15), #browser-game (13), #mcp (12), #pxlvzn (12), #blender (10), #workflow (10), #3d-character (9), #revolio-labs (9), #pixel-art (8), #threejs (8), #vfx (8)
 
 ### Style notes and where they come from
 
@@ -182,6 +182,7 @@ _From 146 entries, 72 with style notes. Rebuilt on every filing._
 - **clean stylised 3d**: [Lastmaglab shooter style](topics/gamedev/lastmaglab-top-down-shooter.md)
 - **colour per build stage**: [Deployment deck cards](topics/design/deployment-deck-cards.md)
 - **colour-coded categories**: [Storage scanner UI](topics/design/storage-scanner-ui.md)
+- **colour-coded keyframe tracks**: [Anime.js v5 editor](topics/animation/animejs-v5-animation-editor.md)
 - **comedy club poster**: [Punchline party game](topics/gamedev/punchline-party-game.md)
 - **condensed ink serif**: [PEAKD game](topics/revolio/peakd-game.md)
 - **contact sheet of yaw angles**: [4DGS video test](topics/video-editing/4dgs-single-video-test.md)
@@ -202,6 +203,7 @@ _From 146 entries, 72 with style notes. Rebuilt on every filing._
 - **dark minimal desktop ui**: [Yoji agent workspace](topics/design/yoji-agentic-workspace.md)
 - **dark minimal ui**: [Sleep alarm UI](topics/design/sleep-alarm-ui.md)
 - **dark night map**: [Flat Finder map](topics/design/flat-finder-map.md)
+- **dark nle-style timeline**: [Anime.js v5 editor](topics/animation/animejs-v5-animation-editor.md)
 - **dark sci-fi floor**: [AnyVFX shader skill](topics/gamedev/anyvfx-shader-skill.md)
 - **dark slate grid floor**: [Lastmaglab shooter style](topics/gamedev/lastmaglab-top-down-shooter.md)
 - **dark slate theme**: [People of Bengaluru](topics/design/people-of-bengaluru-site.md)
@@ -306,6 +308,7 @@ _From 146 entries, 72 with style notes. Rebuilt on every filing._
 - **printed cardstock with folk-art patterns**: [Papercraft agent skill](topics/gamedev/papercraft-agent-skill.md)
 - **procedural bare trees**: [Procedural pixel snow scene](topics/gamedev/procedural-pixel-snow-scene.md)
 - **product launch video**: [Ace Of Frames reel](topics/video-editing/ace-of-frames-reel.md)
+- **property inspector side panel**: [Anime.js v5 editor](topics/animation/animejs-v5-animation-editor.md)
 - **puffy cartoon clouds**: [Claude video tools compared](topics/video-editing/claude-video-tools-compared.md)
 - **real people as characters**: [People of Bengaluru](topics/design/people-of-bengaluru-site.md)
 - **receipt cards**: [Meter Down concept](topics/gamedev/meter-down-concept.md)
@@ -377,6 +380,7 @@ _From 146 entries, 72 with style notes. Rebuilt on every filing._
 
 ### Every reference with his reason
 
+- [Anime.js v5 editor](topics/animation/animejs-v5-animation-editor.md) (`tool`): visual timeline editor for web animation that saves straight back into the code
 - [Yoji agent workspace](topics/design/yoji-agentic-workspace.md) (`tool`): minimal open-source workspace for running agents next to tasks, inbox, calendar and docs; good agent UI reference
 - [OmniFabric garment model](topics/gamedev/omnifabric-garment-to-3d.md) (`tool`): one photo of clothing becomes a simulation-ready textured 3D garment, for dressing 3D characters
 - [Deployment deck cards](topics/design/deployment-deck-cards.md) (`style-ref`): deploy progress shown as a stack of cards with dotted pixel progress bars; nice build-status UI

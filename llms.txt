@@ -24,6 +24,7 @@ Read TASTE.md first for the gist, then the catalog for what you need. Live graph
 
 ## Notes
 
+- [Anime.js v5 editor](https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/topics/animation/animejs-v5-animation-editor.md): `tool` · animation · visual timeline editor for web animation that saves straight back into the code
 - [Yoji agent workspace](https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/topics/design/yoji-agentic-workspace.md): `tool` · design · minimal open-source workspace for running agents next to tasks, inbox, calendar and docs; good agent UI reference
 - [Unreal November tutorials](https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/topics/gamedev/unreal-november-learning.md): `technique` · gamedev · free Epic tutorials on stylized MetaHumans, hooking an AI agent into Unreal over MCP, and parkour with Mover
 - [OmniFabric garment model](https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/topics/gamedev/omnifabric-garment-to-3d.md): `tool` · gamedev · one photo of clothing becomes a simulation-ready textured 3D garment, for dressing 3D characters
