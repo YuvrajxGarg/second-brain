@@ -24,3 +24,4 @@ https://x.com/PostiauxCharles/status/2121248954260267411?a=dqYMENsunRd2qlnudcQ&s
 ## Notes
 - Read via Social Reader (single post + video frames).
 - Related: [[storage-scanner-ui]] (same dark dot-matrix data-viz look)
+- [[daily-habits-card-ui]]: both visual-design, ui

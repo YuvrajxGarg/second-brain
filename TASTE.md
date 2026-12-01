@@ -110,13 +110,13 @@ _Last curated: 2026-11-15 (added pixel art in 3D: gaussian splat dioramas and sp
 
 ## Evidence (generated)
 
-_From 145 entries, 71 with style notes. Rebuilt on every filing._
+_From 146 entries, 72 with style notes. Rebuilt on every filing._
 
 ### What he saves, by kind
 
 - `library`: 7
 - `asset-source`: 2
-- `style-ref`: 16
+- `style-ref`: 17
 - `website-ref`: 6
 - `game-ref`: 4
 - `tool`: 20
@@ -130,7 +130,7 @@ _From 145 entries, 71 with style notes. Rebuilt on every filing._
 
 ### Top tags
 
-#own-project (42), #to-try (27), #agents (26), #inspiration (26), #open-source (24), #claude (20), #desktop-app (17), #reference (17), #ui (16), #visual-design (14), #browser-game (13), #mcp (12), #pxlvzn (12), #blender (10), #workflow (10), #3d-character (9), #revolio-labs (9), #pixel-art (8), #threejs (8), #vfx (8)
+#own-project (42), #inspiration (27), #to-try (27), #agents (26), #open-source (24), #claude (20), #desktop-app (17), #reference (17), #ui (17), #visual-design (15), #browser-game (13), #mcp (12), #pxlvzn (12), #blender (10), #workflow (10), #3d-character (9), #revolio-labs (9), #pixel-art (8), #threejs (8), #vfx (8)
 
 ### Style notes and where they come from
 
@@ -177,6 +177,7 @@ _From 145 entries, 71 with style notes. Rebuilt on every filing._
 - **chunky props**: [Lastmaglab shooter style](topics/gamedev/lastmaglab-top-down-shooter.md)
 - **chunky skeuomorphic panel**: [Transition plugin idea](topics/video-editing/transition-plugin-idea.md)
 - **cinematic letterbox grade**: [Escapement Blender film](topics/ai/escapement-blender-short-film.md)
+- **clean light card ui**: [Daily habits card](topics/design/daily-habits-card-ui.md)
 - **clean sans type**: [Revolio Labs](topics/revolio/revolio-labs.md)
 - **clean stylised 3d**: [Lastmaglab shooter style](topics/gamedev/lastmaglab-top-down-shooter.md)
 - **colour per build stage**: [Deployment deck cards](topics/design/deployment-deck-cards.md)
@@ -240,6 +241,7 @@ _From 145 entries, 71 with style notes. Rebuilt on every filing._
 - **golden ornate sky palace**: [GLSL Studies library](topics/gamedev/glsl-studies-shader-library.md)
 - **gradient profile banner**: [Tessera dashboard UI](topics/design/tessera-dark-dashboard-ui.md)
 - **graffiti street court**: [Bonk Court game](topics/gamedev/bonk-court-game.md)
+- **green checkmark accents**: [Daily habits card](topics/design/daily-habits-card-ui.md)
 - **green screen studio capture**: [4DGS video test](topics/video-editing/4dgs-single-video-test.md)
 - **grid of category cards with counts**: [Tabworthy site directory](topics/tech/tabworthy-site-directory.md)
 - **gritty scarred skin detail**: [MetaHuman Maker addon](topics/gamedev/metahuman-maker-agent-addon.md)
@@ -254,6 +256,7 @@ _From 145 entries, 71 with style notes. Rebuilt on every filing._
 - **hatched bar charts with target line**: [Tessera dashboard UI](topics/design/tessera-dark-dashboard-ui.md)
 - **inline approve-deny cards**: [Yoji agent workspace](topics/design/yoji-agentic-workspace.md)
 - **invented artist styles**: [Claude code paintings](topics/ai/claude-code-paintings.md)
+- **items sliding into done list**: [Daily habits card](topics/design/daily-habits-card-ui.md)
 - **launch film motion**: [Captcha launch film](topics/design/captcha-launch-film.md)
 - **light and dark themes**: [Agent issue stack](topics/design/agent-issue-stack-component.md)
 - **lime accent on dark**: [Punchline party game](topics/gamedev/punchline-party-game.md)
@@ -288,6 +291,7 @@ _From 145 entries, 71 with style notes. Rebuilt on every filing._
 - **pastel pink hardware knob**: [Transition plugin idea](topics/video-editing/transition-plugin-idea.md)
 - **photoreal metahuman faces**: [MetaHuman Maker addon](topics/gamedev/metahuman-maker-agent-addon.md)
 - **photoreal product textures**: [AI texturing addon](topics/gamedev/ai-texturing-blender-addon.md)
+- **pie-segment day progress**: [Daily habits card](topics/design/daily-habits-card-ui.md)
 - **pixel cursors and ui**: [Captcha launch film](topics/design/captcha-launch-film.md)
 - **pixel grid status glyphs**: [Agentic toasts UI](topics/design/agentic-toasts-ui.md)
 - **pixel-art 3d dioramas**: [Pixel-art gaussian splats](topics/gamedev/pixel-art-gaussian-splats.md)
@@ -376,6 +380,7 @@ _From 145 entries, 71 with style notes. Rebuilt on every filing._
 - [Yoji agent workspace](topics/design/yoji-agentic-workspace.md) (`tool`): minimal open-source workspace for running agents next to tasks, inbox, calendar and docs; good agent UI reference
 - [OmniFabric garment model](topics/gamedev/omnifabric-garment-to-3d.md) (`tool`): one photo of clothing becomes a simulation-ready textured 3D garment, for dressing 3D characters
 - [Deployment deck cards](topics/design/deployment-deck-cards.md) (`style-ref`): deploy progress shown as a stack of cards with dotted pixel progress bars; nice build-status UI
+- [Daily habits card](topics/design/daily-habits-card-ui.md) (`style-ref`): smooth habit-tracker card where ticking items fills the day's pie and moves them to Done; built with Motion
 - [Procedural pixel snow scene](topics/gamedev/procedural-pixel-snow-scene.md) (`style-ref`): a fully procedural pixel-art scene, all code, trees and sound included
 - [GLSL Studies library](topics/gamedev/glsl-studies-shader-library.md) (`library`): an open-source shader library any agent can point at to build whole procedural scenes from pure math
 - [Twig and cargo-gc](topics/tech/twig-cargo-gc-tools.md) (`tool`): saves disk space on a small-SSD machine, git worktrees and Rust builds up to 90-99% smaller

@@ -29,3 +29,4 @@ https://x.com/pitus_/status/2125962627822100496
 - [[vzn-agent-handoff-board]]: status UI reference for agent events
 - [[yoji-agentic-workspace]]: both ui, agents
 - [[deployment-deck-cards]]: both visual-design, ui
+- [[daily-habits-card-ui]]: both visual-design, ui
