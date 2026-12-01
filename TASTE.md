@@ -110,7 +110,7 @@ _Last curated: 2026-11-15 (added pixel art in 3D: gaussian splat dioramas and sp
 
 ## Evidence (generated)
 
-_From 144 entries, 71 with style notes. Rebuilt on every filing._
+_From 145 entries, 71 with style notes. Rebuilt on every filing._
 
 ### What he saves, by kind
 
@@ -119,7 +119,7 @@ _From 144 entries, 71 with style notes. Rebuilt on every filing._
 - `style-ref`: 16
 - `website-ref`: 6
 - `game-ref`: 4
-- `tool`: 19
+- `tool`: 20
 - `technique`: 27
 - `advice`: 7
 - `idea`: 3
@@ -130,7 +130,7 @@ _From 144 entries, 71 with style notes. Rebuilt on every filing._
 
 ### Top tags
 
-#own-project (42), #to-try (27), #agents (26), #inspiration (26), #open-source (23), #claude (20), #desktop-app (17), #reference (17), #ui (16), #visual-design (14), #browser-game (13), #mcp (12), #pxlvzn (12), #blender (10), #workflow (10), #revolio-labs (9), #3d-character (8), #pixel-art (8), #threejs (8), #vfx (8)
+#own-project (42), #to-try (27), #agents (26), #inspiration (26), #open-source (24), #claude (20), #desktop-app (17), #reference (17), #ui (16), #visual-design (14), #browser-game (13), #mcp (12), #pxlvzn (12), #blender (10), #workflow (10), #3d-character (9), #revolio-labs (9), #pixel-art (8), #threejs (8), #vfx (8)
 
 ### Style notes and where they come from
 
@@ -374,6 +374,7 @@ _From 144 entries, 71 with style notes. Rebuilt on every filing._
 ### Every reference with his reason
 
 - [Yoji agent workspace](topics/design/yoji-agentic-workspace.md) (`tool`): minimal open-source workspace for running agents next to tasks, inbox, calendar and docs; good agent UI reference
+- [OmniFabric garment model](topics/gamedev/omnifabric-garment-to-3d.md) (`tool`): one photo of clothing becomes a simulation-ready textured 3D garment, for dressing 3D characters
 - [Deployment deck cards](topics/design/deployment-deck-cards.md) (`style-ref`): deploy progress shown as a stack of cards with dotted pixel progress bars; nice build-status UI
 - [Procedural pixel snow scene](topics/gamedev/procedural-pixel-snow-scene.md) (`style-ref`): a fully procedural pixel-art scene, all code, trees and sound included
 - [GLSL Studies library](topics/gamedev/glsl-studies-shader-library.md) (`library`): an open-source shader library any agent can point at to build whole procedural scenes from pure math
