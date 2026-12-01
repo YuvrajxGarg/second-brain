@@ -23,3 +23,4 @@ This second brain: every link, idea and reference he dumps in chat filed as one 
 - [[social-reader-mcp]]: names this note; both mcp, agents
 - [[pxlvzn-label]]: a PXLVZN side project
 - [[obsidian-hermes-agent-workflow]]: another agent-ready knowledge vault
+- [[agent-skill-drift-habits]]: both knowledge-base, agents
