@@ -110,7 +110,7 @@ _Last curated: 2026-11-15 (added pixel art in 3D: gaussian splat dioramas and sp
 
 ## Evidence (generated)
 
-_From 148 entries, 74 with style notes. Rebuilt on every filing._
+_From 149 entries, 74 with style notes. Rebuilt on every filing._
 
 ### What he saves, by kind
 
@@ -119,7 +119,7 @@ _From 148 entries, 74 with style notes. Rebuilt on every filing._
 - `style-ref`: 17
 - `website-ref`: 6
 - `game-ref`: 4
-- `tool`: 21
+- `tool`: 22
 - `technique`: 28
 - `advice`: 7
 - `idea`: 3
@@ -130,7 +130,7 @@ _From 148 entries, 74 with style notes. Rebuilt on every filing._
 
 ### Top tags
 
-#own-project (42), #inspiration (28), #to-try (28), #agents (26), #open-source (24), #claude (20), #desktop-app (17), #reference (17), #ui (17), #visual-design (15), #browser-game (13), #mcp (12), #pxlvzn (12), #blender (10), #workflow (10), #3d-character (9), #revolio-labs (9), #pixel-art (8), #threejs (8), #vfx (8)
+#own-project (42), #inspiration (28), #to-try (28), #agents (26), #open-source (25), #claude (20), #desktop-app (17), #reference (17), #ui (17), #visual-design (15), #browser-game (13), #mcp (12), #pxlvzn (12), #3d-character (10), #blender (10), #workflow (10), #revolio-labs (9), #pixel-art (8), #threejs (8), #vfx (8)
 
 ### Style notes and where they come from
 
@@ -384,6 +384,7 @@ _From 148 entries, 74 with style notes. Rebuilt on every filing._
 
 ### Every reference with his reason
 
+- [TERZI garment model](topics/gamedev/terzi-photo-to-garments.md) (`tool`): one photo becomes separate 3D garments that refit to any body size, for dressing 3D characters
 - [Anime.js v5 editor](topics/animation/animejs-v5-animation-editor.md) (`tool`): visual timeline editor for web animation that saves straight back into the code
 - [Yoji agent workspace](topics/design/yoji-agentic-workspace.md) (`tool`): minimal open-source workspace for running agents next to tasks, inbox, calendar and docs; good agent UI reference
 - [OmniFabric garment model](topics/gamedev/omnifabric-garment-to-3d.md) (`tool`): one photo of clothing becomes a simulation-ready textured 3D garment, for dressing 3D characters

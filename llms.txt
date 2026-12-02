@@ -24,6 +24,7 @@ Read TASTE.md first for the gist, then the catalog for what you need. Live graph
 
 ## Notes
 
+- [TERZI garment model](https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/topics/gamedev/terzi-photo-to-garments.md): `tool` · gamedev · one photo becomes separate 3D garments that refit to any body size, for dressing 3D characters
 - [Depth lens emulation app](https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/topics/tech/depth-lens-emulation-app.md): `technique` · tech · the coolest app idea I've seen in a long time" (Aaron Ng's take): real-lens look from a phone photo
 - [Anime.js v5 editor](https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/topics/animation/animejs-v5-animation-editor.md): `tool` · animation · visual timeline editor for web animation that saves straight back into the code
 - [Yoji agent workspace](https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/topics/design/yoji-agentic-workspace.md): `tool` · design · minimal open-source workspace for running agents next to tasks, inbox, calendar and docs; good agent UI reference
