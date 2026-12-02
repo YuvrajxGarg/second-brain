@@ -110,7 +110,7 @@ _Last curated: 2026-11-15 (added pixel art in 3D: gaussian splat dioramas and sp
 
 ## Evidence (generated)
 
-_From 147 entries, 73 with style notes. Rebuilt on every filing._
+_From 148 entries, 74 with style notes. Rebuilt on every filing._
 
 ### What he saves, by kind
 
@@ -120,7 +120,7 @@ _From 147 entries, 73 with style notes. Rebuilt on every filing._
 - `website-ref`: 6
 - `game-ref`: 4
 - `tool`: 21
-- `technique`: 27
+- `technique`: 28
 - `advice`: 7
 - `idea`: 3
 - `thought`: 3
@@ -130,7 +130,7 @@ _From 147 entries, 73 with style notes. Rebuilt on every filing._
 
 ### Top tags
 
-#own-project (42), #to-try (28), #inspiration (27), #agents (26), #open-source (24), #claude (20), #desktop-app (17), #reference (17), #ui (17), #visual-design (15), #browser-game (13), #mcp (12), #pxlvzn (12), #blender (10), #workflow (10), #3d-character (9), #revolio-labs (9), #pixel-art (8), #threejs (8), #vfx (8)
+#own-project (42), #inspiration (28), #to-try (28), #agents (26), #open-source (24), #claude (20), #desktop-app (17), #reference (17), #ui (17), #visual-design (15), #browser-game (13), #mcp (12), #pxlvzn (12), #blender (10), #workflow (10), #3d-character (9), #revolio-labs (9), #pixel-art (8), #threejs (8), #vfx (8)
 
 ### Style notes and where they come from
 
@@ -198,6 +198,7 @@ _From 147 entries, 73 with style notes. Rebuilt on every filing._
 - **dark ios cards**: [Tiny 3D exercise animations](topics/tech/tiny-3d-exercise-animations.md)
 - **dark macro clockwork**: [Escapement Blender film](topics/ai/escapement-blender-short-film.md)
 - **dark menu bar popover**: [DIT offload checker](topics/video-editing/dit-offload-checker-idea.md)
+- **dark minimal camera ui with orange accents**: [Depth lens emulation app](topics/tech/depth-lens-emulation-app.md)
 - **dark minimal chat ui**: [Claptrap agent app](topics/ai/claptrap-agent-app.md)
 - **dark minimal dashboard**: [Strawhat homelab dashboard](topics/design/strawhat-homelab-dashboard.md)
 - **dark minimal desktop ui**: [Yoji agent workspace](topics/design/yoji-agentic-workspace.md)
@@ -310,6 +311,7 @@ _From 147 entries, 73 with style notes. Rebuilt on every filing._
 - **product launch video**: [Ace Of Frames reel](topics/video-editing/ace-of-frames-reel.md)
 - **property inspector side panel**: [Anime.js v5 editor](topics/animation/animejs-v5-animation-editor.md)
 - **puffy cartoon clouds**: [Claude video tools compared](topics/video-editing/claude-video-tools-compared.md)
+- **real lens bokeh**: [Depth lens emulation app](topics/tech/depth-lens-emulation-app.md)
 - **real people as characters**: [People of Bengaluru](topics/design/people-of-bengaluru-site.md)
 - **receipt cards**: [Meter Down concept](topics/gamedev/meter-down-concept.md)
 - **red and black**: [Runaway Light Rig](topics/gamedev/runaway-light-rig.md)
@@ -327,6 +329,7 @@ _From 147 entries, 73 with style notes. Rebuilt on every filing._
 - **serif italic accents**: [Idea Archive site](topics/revolio/idea-archive-site.md)
 - **serif plus grotesk type**: [Second brand identity](topics/design/ayush-soni-visual-design-post.md)
 - **serif titles with small caps labels**: [Neural network data viz](topics/design/neural-network-data-viz.md)
+- **shallow depth of field**: [Depth lens emulation app](topics/tech/depth-lens-emulation-app.md)
 - **shared kit palettes**: [Polyfork 3D assets](topics/gamedev/polyfork-3d-assets.md)
 - **sidebar plus chat panes**: [Yoji agent workspace](topics/design/yoji-agentic-workspace.md)
 - **single blue accent**: [Sleep alarm UI](topics/design/sleep-alarm-ui.md)
@@ -368,6 +371,7 @@ _From 147 entries, 73 with style notes. Rebuilt on every filing._
 - **ui mockups in motion**: [Ace Of Frames reel](topics/video-editing/ace-of-frames-reel.md)
 - **unreal editor viewport**: [MetaHuman Maker addon](topics/gamedev/metahuman-maker-agent-addon.md)
 - **walkable stylised 3d city**: [People of Bengaluru](topics/design/people-of-bengaluru-site.md)
+- **warm film-like tones**: [Depth lens emulation app](topics/tech/depth-lens-emulation-app.md)
 - **warm painterly palette**: [Second brand identity](topics/design/ayush-soni-visual-design-post.md)
 - **warm soft lighting**: [Sharma Sweets 3D style](topics/gamedev/sharma-sweets-3d-shopfront.md)
 - **warm storybook palette**: [Papercraft agent skill](topics/gamedev/papercraft-agent-skill.md)
