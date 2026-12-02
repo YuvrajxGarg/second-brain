@@ -110,7 +110,7 @@ _Last curated: 2026-11-15 (added pixel art in 3D: gaussian splat dioramas and sp
 
 ## Evidence (generated)
 
-_From 149 entries, 74 with style notes. Rebuilt on every filing._
+_From 150 entries, 75 with style notes. Rebuilt on every filing._
 
 ### What he saves, by kind
 
@@ -119,7 +119,7 @@ _From 149 entries, 74 with style notes. Rebuilt on every filing._
 - `style-ref`: 17
 - `website-ref`: 6
 - `game-ref`: 4
-- `tool`: 22
+- `tool`: 23
 - `technique`: 28
 - `advice`: 7
 - `idea`: 3
@@ -130,7 +130,7 @@ _From 149 entries, 74 with style notes. Rebuilt on every filing._
 
 ### Top tags
 
-#own-project (42), #inspiration (28), #to-try (28), #agents (26), #open-source (25), #claude (20), #desktop-app (17), #reference (17), #ui (17), #visual-design (15), #browser-game (13), #mcp (12), #pxlvzn (12), #3d-character (10), #blender (10), #workflow (10), #revolio-labs (9), #pixel-art (8), #threejs (8), #vfx (8)
+#own-project (42), #inspiration (28), #to-try (28), #agents (26), #open-source (25), #claude (20), #desktop-app (17), #reference (17), #ui (17), #visual-design (15), #browser-game (13), #mcp (12), #pxlvzn (12), #3d-character (10), #blender (10), #workflow (10), #revolio-labs (9), #vfx (9), #video-generation (9), #pixel-art (8)
 
 ### Style notes and where they come from
 
@@ -256,6 +256,7 @@ _From 149 entries, 74 with style notes. Rebuilt on every filing._
 - **hand-drawn grain**: [Claude video tools compared](topics/video-editing/claude-video-tools-compared.md)
 - **hand-drawn pastel stickers**: [Stick It Up stickers](topics/design/stick-it-up-stickers.md)
 - **hand-painted 3d look**: [Blender painterly leaf shader](topics/gamedev/blender-painterly-leaf-shader.md)
+- **hard window-blind light streaks**: [FiatLux video relighting](topics/video-editing/fiatlux-video-relighting.md)
 - **hatched bar charts with target line**: [Tessera dashboard UI](topics/design/tessera-dark-dashboard-ui.md)
 - **inline approve-deny cards**: [Yoji agent workspace](topics/design/yoji-agentic-workspace.md)
 - **invented artist styles**: [Claude code paintings](topics/ai/claude-code-paintings.md)
@@ -372,6 +373,7 @@ _From 149 entries, 74 with style notes. Rebuilt on every filing._
 - **unreal editor viewport**: [MetaHuman Maker addon](topics/gamedev/metahuman-maker-agent-addon.md)
 - **walkable stylised 3d city**: [People of Bengaluru](topics/design/people-of-bengaluru-site.md)
 - **warm film-like tones**: [Depth lens emulation app](topics/tech/depth-lens-emulation-app.md)
+- **warm golden hour on a white kitchen**: [FiatLux video relighting](topics/video-editing/fiatlux-video-relighting.md)
 - **warm painterly palette**: [Second brand identity](topics/design/ayush-soni-visual-design-post.md)
 - **warm soft lighting**: [Sharma Sweets 3D style](topics/gamedev/sharma-sweets-3d-shopfront.md)
 - **warm storybook palette**: [Papercraft agent skill](topics/gamedev/papercraft-agent-skill.md)
@@ -385,6 +387,7 @@ _From 149 entries, 74 with style notes. Rebuilt on every filing._
 ### Every reference with his reason
 
 - [TERZI garment model](topics/gamedev/terzi-photo-to-garments.md) (`tool`): one photo becomes separate 3D garments that refit to any body size, for dressing 3D characters
+- [FiatLux video relighting](topics/video-editing/fiatlux-video-relighting.md) (`tool`): relight footage after the shoot by placing and animating lights on a 3D proxy of the scene
 - [Anime.js v5 editor](topics/animation/animejs-v5-animation-editor.md) (`tool`): visual timeline editor for web animation that saves straight back into the code
 - [Yoji agent workspace](topics/design/yoji-agentic-workspace.md) (`tool`): minimal open-source workspace for running agents next to tasks, inbox, calendar and docs; good agent UI reference
 - [OmniFabric garment model](topics/gamedev/omnifabric-garment-to-3d.md) (`tool`): one photo of clothing becomes a simulation-ready textured 3D garment, for dressing 3D characters
