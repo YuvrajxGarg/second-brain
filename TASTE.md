@@ -110,12 +110,12 @@ _Last curated: 2026-11-15 (added pixel art in 3D: gaussian splat dioramas and sp
 
 ## Evidence (generated)
 
-_From 150 entries, 75 with style notes. Rebuilt on every filing._
+_From 151 entries, 75 with style notes. Rebuilt on every filing._
 
 ### What he saves, by kind
 
 - `library`: 7
-- `asset-source`: 2
+- `asset-source`: 3
 - `style-ref`: 17
 - `website-ref`: 6
 - `game-ref`: 4
@@ -130,7 +130,7 @@ _From 150 entries, 75 with style notes. Rebuilt on every filing._
 
 ### Top tags
 
-#own-project (42), #inspiration (28), #to-try (28), #agents (26), #open-source (25), #claude (20), #desktop-app (17), #reference (17), #ui (17), #visual-design (15), #browser-game (13), #mcp (12), #pxlvzn (12), #3d-character (10), #blender (10), #workflow (10), #revolio-labs (9), #vfx (9), #video-generation (9), #pixel-art (8)
+#own-project (42), #inspiration (28), #to-try (28), #agents (26), #open-source (25), #claude (20), #desktop-app (17), #reference (17), #ui (17), #visual-design (15), #browser-game (13), #mcp (12), #pxlvzn (12), #3d-character (11), #blender (10), #workflow (10), #revolio-labs (9), #vfx (9), #video-generation (9), #pixel-art (8)
 
 ### Style notes and where they come from
 
@@ -387,6 +387,7 @@ _From 150 entries, 75 with style notes. Rebuilt on every filing._
 ### Every reference with his reason
 
 - [TERZI garment model](topics/gamedev/terzi-photo-to-garments.md) (`tool`): one photo becomes separate 3D garments that refit to any body size, for dressing 3D characters
+- [Proteus human dataset](topics/gamedev/proteus-clothed-human-dataset.md) (`asset-source`): 150K clothed, textured 3D people on one shared body model, for 3D character and mocap work
 - [FiatLux video relighting](topics/video-editing/fiatlux-video-relighting.md) (`tool`): relight footage after the shoot by placing and animating lights on a 3D proxy of the scene
 - [Anime.js v5 editor](topics/animation/animejs-v5-animation-editor.md) (`tool`): visual timeline editor for web animation that saves straight back into the code
 - [Yoji agent workspace](topics/design/yoji-agentic-workspace.md) (`tool`): minimal open-source workspace for running agents next to tasks, inbox, calendar and docs; good agent UI reference

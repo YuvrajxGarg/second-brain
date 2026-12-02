@@ -22,3 +22,4 @@ https://x.com/machinedelusion/status/2127888722012037334?a=ZNpHM0cOftaLnsv6y8M&s
 ## Notes
 - Post (@Machinedelusion): "One photo in. Separate 3D garments out, ready for any body. TERZI from Imperial College builds each piece of clothing as its own mesh and can refit it from size M up to 6XL without simulation. Weights are non-commercial." https://github.com/emirhanbilgic/TERZI
 - [[omnifabric-garment-to-3d]]: same job (photo to 3D clothing), saved a day earlier; TERZI splits garments and refits sizes
+- [[proteus-clothed-human-dataset]]: both research, 3d-character
