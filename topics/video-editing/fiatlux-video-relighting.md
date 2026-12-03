@@ -24,3 +24,4 @@ https://x.com/machinedelusion/status/2127970259457954232?a=IbuiW0sAAqNsBR4mhbY&s
 - Post (@Machinedelusion): "FiatLux from Tencent relights existing video by letting you place and animate lights on a 3D proxy of the scene. A real-time preview drives a video model that adds, removes or replaces the light. Paper only for now." https://jasongzy.github.io/FiatLux/
 - [[ladybug-vfx-app]]: another AI VFX pass on real footage
 - [[depth-lens-emulation-app]]: same idea of fixing the look after capture from a 3D/depth read of the scene
+- [[ltx-ai-compositing-api]]: both vfx, video-generation

@@ -110,7 +110,7 @@ _Last curated: 2026-11-15 (added pixel art in 3D: gaussian splat dioramas and sp
 
 ## Evidence (generated)
 
-_From 152 entries, 75 with style notes. Rebuilt on every filing._
+_From 153 entries, 76 with style notes. Rebuilt on every filing._
 
 ### What he saves, by kind
 
@@ -119,7 +119,7 @@ _From 152 entries, 75 with style notes. Rebuilt on every filing._
 - `style-ref`: 17
 - `website-ref`: 6
 - `game-ref`: 4
-- `tool`: 23
+- `tool`: 24
 - `technique`: 29
 - `advice`: 7
 - `idea`: 3
@@ -130,7 +130,7 @@ _From 152 entries, 75 with style notes. Rebuilt on every filing._
 
 ### Top tags
 
-#own-project (42), #inspiration (28), #to-try (28), #agents (27), #open-source (25), #claude (20), #desktop-app (17), #reference (17), #ui (17), #visual-design (15), #browser-game (13), #mcp (13), #pxlvzn (12), #3d-character (11), #blender (10), #workflow (10), #revolio-labs (9), #vfx (9), #video-generation (9), #pixel-art (8)
+#own-project (42), #inspiration (28), #to-try (28), #agents (27), #open-source (25), #claude (20), #desktop-app (17), #reference (17), #ui (17), #visual-design (15), #browser-game (13), #mcp (13), #pxlvzn (12), #3d-character (11), #blender (10), #vfx (10), #video-generation (10), #workflow (10), #revolio-labs (9), #pixel-art (8)
 
 ### Style notes and where they come from
 
@@ -248,6 +248,7 @@ _From 152 entries, 75 with style notes. Rebuilt on every filing._
 - **green screen studio capture**: [4DGS video test](topics/video-editing/4dgs-single-video-test.md)
 - **grid of category cards with counts**: [Tabworthy site directory](topics/tech/tabworthy-site-directory.md)
 - **gritty scarred skin detail**: [MetaHuman Maker addon](topics/gamedev/metahuman-maker-agent-addon.md)
+- **grounded contact shadows**: [LTX compositing API](topics/video-editing/ltx-ai-compositing-api.md)
 - **hairline strokes**: [PXLVZN label](topics/tech/pxlvzn-label.md)
 - **halftone**: [Ladybug VFX app](topics/video-editing/ladybug-vfx-app.md)
 - **halftone dither shadows**: [Sprite stacking skill](topics/gamedev/sprite-stacking-canvas-skill.md)
@@ -278,6 +279,7 @@ _From 152 entries, 75 with style notes. Rebuilt on every filing._
 - **monospace log line**: [Deployment deck cards](topics/design/deployment-deck-cards.md)
 - **monospace tags**: [Tabworthy site directory](topics/tech/tabworthy-site-directory.md)
 - **monospace type**: [Sleep alarm UI](topics/design/sleep-alarm-ui.md)
+- **moody night street plate**: [LTX compositing API](topics/video-editing/ltx-ai-compositing-api.md)
 - **mumbai kaali-peeli illustration**: [Meter Down concept](topics/gamedev/meter-down-concept.md)
 - **node map of servers**: [Strawhat homelab dashboard](topics/design/strawhat-homelab-dashboard.md)
 - **node-based addon ui**: [AI texturing addon](topics/gamedev/ai-texturing-blender-addon.md)
@@ -307,6 +309,7 @@ _From 152 entries, 75 with style notes. Rebuilt on every filing._
 - **plain-language helper copy**: [Storage scanner UI](topics/design/storage-scanner-ui.md)
 - **pop-up papercraft diorama**: [Papercraft agent skill](topics/gamedev/papercraft-agent-skill.md)
 - **poster typography**: [SLANGDAQ game](topics/revolio/slangdaq-game.md)
+- **practical fluorescent hallway light**: [LTX compositing API](topics/video-editing/ltx-ai-compositing-api.md)
 - **printed cardstock with folk-art patterns**: [Papercraft agent skill](topics/gamedev/papercraft-agent-skill.md)
 - **procedural bare trees**: [Procedural pixel snow scene](topics/gamedev/procedural-pixel-snow-scene.md)
 - **product launch video**: [Ace Of Frames reel](topics/video-editing/ace-of-frames-reel.md)
@@ -386,6 +389,7 @@ _From 152 entries, 75 with style notes. Rebuilt on every filing._
 
 ### Every reference with his reason
 
+- [LTX compositing API](topics/video-editing/ltx-ai-compositing-api.md) (`tool`): AI compositing that matches a placed element to the plate's light, colour, shadows and reflections
 - [TERZI garment model](topics/gamedev/terzi-photo-to-garments.md) (`tool`): one photo becomes separate 3D garments that refit to any body size, for dressing 3D characters
 - [Proteus human dataset](topics/gamedev/proteus-clothed-human-dataset.md) (`asset-source`): 150K clothed, textured 3D people on one shared body model, for 3D character and mocap work
 - [FiatLux video relighting](topics/video-editing/fiatlux-video-relighting.md) (`tool`): relight footage after the shoot by placing and animating lights on a 3D proxy of the scene

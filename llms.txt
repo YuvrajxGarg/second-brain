@@ -24,6 +24,7 @@ Read TASTE.md first for the gist, then the catalog for what you need. Live graph
 
 ## Notes
 
+- [LTX compositing API](https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/topics/video-editing/ltx-ai-compositing-api.md): `tool` · video-editing · AI compositing that matches a placed element to the plate's light, colour, shadows and reflections
 - [Agent secret-swap proxy](https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/topics/ai/agent-secret-swap-proxy.md): `technique` · ai · a way to give agents API access without handing them real keys
 - [TERZI garment model](https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/topics/gamedev/terzi-photo-to-garments.md): `tool` · gamedev · one photo becomes separate 3D garments that refit to any body size, for dressing 3D characters
 - [Proteus human dataset](https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/topics/gamedev/proteus-clothed-human-dataset.md): `asset-source` · gamedev · 150K clothed, textured 3D people on one shared body model, for 3D character and mocap work
