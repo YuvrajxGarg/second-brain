@@ -110,7 +110,7 @@ _Last curated: 2026-11-15 (added pixel art in 3D: gaussian splat dioramas and sp
 
 ## Evidence (generated)
 
-_From 153 entries, 76 with style notes. Rebuilt on every filing._
+_From 154 entries, 76 with style notes. Rebuilt on every filing._
 
 ### What he saves, by kind
 
@@ -120,7 +120,7 @@ _From 153 entries, 76 with style notes. Rebuilt on every filing._
 - `website-ref`: 6
 - `game-ref`: 4
 - `tool`: 24
-- `technique`: 29
+- `technique`: 30
 - `advice`: 7
 - `idea`: 3
 - `thought`: 3
