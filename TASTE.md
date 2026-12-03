@@ -110,13 +110,13 @@ _Last curated: 2026-11-15 (added pixel art in 3D: gaussian splat dioramas and sp
 
 ## Evidence (generated)
 
-_From 154 entries, 76 with style notes. Rebuilt on every filing._
+_From 155 entries, 77 with style notes. Rebuilt on every filing._
 
 ### What he saves, by kind
 
 - `library`: 7
 - `asset-source`: 3
-- `style-ref`: 17
+- `style-ref`: 18
 - `website-ref`: 6
 - `game-ref`: 4
 - `tool`: 24
@@ -130,7 +130,7 @@ _From 154 entries, 76 with style notes. Rebuilt on every filing._
 
 ### Top tags
 
-#own-project (42), #inspiration (28), #to-try (28), #agents (27), #open-source (25), #claude (20), #desktop-app (17), #reference (17), #ui (17), #visual-design (15), #browser-game (13), #mcp (13), #pxlvzn (12), #3d-character (11), #blender (10), #vfx (10), #video-generation (10), #workflow (10), #revolio-labs (9), #pixel-art (8)
+#own-project (42), #inspiration (28), #to-try (28), #agents (27), #open-source (25), #claude (20), #ui (18), #desktop-app (17), #reference (17), #visual-design (16), #browser-game (13), #mcp (13), #pxlvzn (12), #3d-character (11), #blender (10), #vfx (10), #video-generation (10), #workflow (10), #revolio-labs (9), #pixel-art (8)
 
 ### Style notes and where they come from
 
@@ -193,6 +193,7 @@ _From 154 entries, 76 with style notes. Rebuilt on every filing._
 - **cream paper card with torn edges**: [Blooming flowers site](topics/animation/mohamed-siddique-flower-site.md)
 - **cream paper cards on yellow grid paper**: [Line art mocap workflow](topics/animation/line-art-mocap-workflow.md)
 - **cream paper editorial**: [PEAKD game](topics/revolio/peakd-game.md)
+- **dark card ui**: [Agent test visualiser](topics/design/agent-test-run-visualiser.md)
 - **dark compact utility card**: [Storage scanner UI](topics/design/storage-scanner-ui.md)
 - **dark grey blender viewport grid**: [Toyxyz retarget add-on](topics/animation/toyxyz-blender-retargeter.md)
 - **dark ios cards**: [Tiny 3D exercise animations](topics/tech/tiny-3d-exercise-animations.md)
@@ -244,6 +245,7 @@ _From 154 entries, 76 with style notes. Rebuilt on every filing._
 - **golden ornate sky palace**: [GLSL Studies library](topics/gamedev/glsl-studies-shader-library.md)
 - **gradient profile banner**: [Tessera dashboard UI](topics/design/tessera-dark-dashboard-ui.md)
 - **graffiti street court**: [Bonk Court game](topics/gamedev/bonk-court-game.md)
+- **green and red on charcoal**: [Agent test visualiser](topics/design/agent-test-run-visualiser.md)
 - **green checkmark accents**: [Daily habits card](topics/design/daily-habits-card-ui.md)
 - **green screen studio capture**: [4DGS video test](topics/video-editing/4dgs-single-video-test.md)
 - **grid of category cards with counts**: [Tabworthy site directory](topics/tech/tabworthy-site-directory.md)
@@ -266,6 +268,7 @@ _From 154 entries, 76 with style notes. Rebuilt on every filing._
 - **light and dark themes**: [Agent issue stack](topics/design/agent-issue-stack-component.md)
 - **lime accent on dark**: [Punchline party game](topics/gamedev/punchline-party-game.md)
 - **lime green go button**: [Transition plugin idea](topics/video-editing/transition-plugin-idea.md)
+- **live sparkline with red failure markers**: [Agent test visualiser](topics/design/agent-test-run-visualiser.md)
 - **live tool-step checklist**: [Claptrap agent app](topics/ai/claptrap-agent-app.md)
 - **long soft tree shadows**: [Procedural pixel snow scene](topics/gamedev/procedural-pixel-snow-scene.md)
 - **low-poly**: [Polyfork 3D assets](topics/gamedev/polyfork-3d-assets.md)
@@ -276,6 +279,7 @@ _From 154 entries, 76 with style notes. Rebuilt on every filing._
 - **minimal hud**: [Lastmaglab shooter style](topics/gamedev/lastmaglab-top-down-shooter.md)
 - **misty desaturated battlefield**: [Impossible Weapon animation](topics/animation/impossible-weapon-knight-animation.md)
 - **monospace detail line**: [Agentic toasts UI](topics/design/agentic-toasts-ui.md)
+- **monospace file names**: [Agent test visualiser](topics/design/agent-test-run-visualiser.md)
 - **monospace log line**: [Deployment deck cards](topics/design/deployment-deck-cards.md)
 - **monospace tags**: [Tabworthy site directory](topics/tech/tabworthy-site-directory.md)
 - **monospace type**: [Sleep alarm UI](topics/design/sleep-alarm-ui.md)
@@ -329,6 +333,7 @@ _From 154 entries, 76 with style notes. Rebuilt on every filing._
 - **scroll side-scroller**: [Revolio Labs site](topics/revolio/revolio-labs-site.md)
 - **scrubbable timeline**: [Sleep alarm UI](topics/design/sleep-alarm-ui.md)
 - **sea of clouds**: [GLSL Studies library](topics/gamedev/glsl-studies-shader-library.md)
+- **segmented pass fail bars**: [Agent test visualiser](topics/design/agent-test-run-visualiser.md)
 - **serif headings with mono stats**: [Strawhat homelab dashboard](topics/design/strawhat-homelab-dashboard.md)
 - **serif italic accents**: [Idea Archive site](topics/revolio/idea-archive-site.md)
 - **serif plus grotesk type**: [Second brand identity](topics/design/ayush-soni-visual-design-post.md)
@@ -389,6 +394,7 @@ _From 154 entries, 76 with style notes. Rebuilt on every filing._
 
 ### Every reference with his reason
 
+- [Agent test visualiser](topics/design/agent-test-run-visualiser.md) (`style-ref`): a test run shown live as a chart and per-file pass/fail bars while an agent fixes the failures
 - [LTX compositing API](topics/video-editing/ltx-ai-compositing-api.md) (`tool`): AI compositing that matches a placed element to the plate's light, colour, shadows and reflections
 - [TERZI garment model](topics/gamedev/terzi-photo-to-garments.md) (`tool`): one photo becomes separate 3D garments that refit to any body size, for dressing 3D characters
 - [Proteus human dataset](topics/gamedev/proteus-clothed-human-dataset.md) (`asset-source`): 150K clothed, textured 3D people on one shared body model, for 3D character and mocap work

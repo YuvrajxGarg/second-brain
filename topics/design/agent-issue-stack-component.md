@@ -28,3 +28,4 @@ https://x.com/flohoeller/status/2126273476830875663?a=fbcTpb8TTI6JzyCk1mo&s=20
 - [[vzn-agent-handoff-board]]: UI reference for showing what agents are working on
 - [[yoji-agentic-workspace]]: both ui, agents
 - [[deployment-deck-cards]]: both visual-design, ui
+- [[agent-test-run-visualiser]]: both visual-design, ui
