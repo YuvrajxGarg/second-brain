@@ -110,16 +110,16 @@ _Last curated: 2026-11-15 (added pixel art in 3D: gaussian splat dioramas and sp
 
 ## Evidence (generated)
 
-_From 156 entries, 78 with style notes. Rebuilt on every filing._
+_From 158 entries, 80 with style notes. Rebuilt on every filing._
 
 ### What he saves, by kind
 
 - `library`: 7
 - `asset-source`: 3
-- `style-ref`: 18
+- `style-ref`: 19
 - `website-ref`: 6
 - `game-ref`: 4
-- `tool`: 24
+- `tool`: 25
 - `technique`: 31
 - `advice`: 7
 - `idea`: 3
@@ -130,7 +130,7 @@ _From 156 entries, 78 with style notes. Rebuilt on every filing._
 
 ### Top tags
 
-#own-project (42), #inspiration (28), #to-try (28), #agents (27), #open-source (25), #claude (20), #ui (18), #desktop-app (17), #reference (17), #visual-design (16), #browser-game (14), #mcp (13), #pxlvzn (12), #3d-character (11), #blender (10), #vfx (10), #video-generation (10), #workflow (10), #revolio-labs (9), #threejs (9)
+#own-project (42), #inspiration (29), #to-try (29), #agents (27), #open-source (25), #claude (20), #ui (19), #desktop-app (17), #reference (17), #visual-design (17), #browser-game (14), #mcp (13), #pxlvzn (12), #3d-character (11), #blender (10), #revolio-labs (10), #vfx (10), #video-generation (10), #workflow (10), #pixel-art (9)
 
 ### Style notes and where they come from
 
@@ -209,6 +209,7 @@ _From 156 entries, 78 with style notes. Rebuilt on every filing._
 - **dark minimal ui**: [Sleep alarm UI](topics/design/sleep-alarm-ui.md)
 - **dark night map**: [Flat Finder map](topics/design/flat-finder-map.md)
 - **dark nle-style timeline**: [Anime.js v5 editor](topics/animation/animejs-v5-animation-editor.md)
+- **dark pill nav bar**: [Glowing orb nav](topics/revolio/glowing-orb-nav-bar.md)
 - **dark sci-fi floor**: [AnyVFX shader skill](topics/gamedev/anyvfx-shader-skill.md)
 - **dark slate grid floor**: [Lastmaglab shooter style](topics/gamedev/lastmaglab-top-down-shooter.md)
 - **dark slate theme**: [People of Bengaluru](topics/design/people-of-bengaluru-site.md)
@@ -224,6 +225,7 @@ _From 156 entries, 78 with style notes. Rebuilt on every filing._
 - **dusk orange canyon**: [Escapement Blender film](topics/ai/escapement-blender-short-film.md)
 - **dystopian concert stage**: [Runaway Light Rig](topics/gamedev/runaway-light-rig.md)
 - **expressive mascot**: [TapMac trackpad app](topics/design/tapmac-trackpad-app.md)
+- **faint grid background**: [Glowing orb nav](topics/revolio/glowing-orb-nav-bar.md)
 - **fake 3d from 2d slices**: [Sprite stacking technique](topics/gamedev/sprite-stacking-pixel-art.md)
 - **fake 3d from stacked 2d slices**: [Sprite stacking skill](topics/gamedev/sprite-stacking-canvas-skill.md)
 - **floating castle islands**: [GLSL Studies library](topics/gamedev/glsl-studies-shader-library.md)
@@ -242,7 +244,9 @@ _From 156 entries, 78 with style notes. Rebuilt on every filing._
 - **glowing dot-matrix storage bar**: [Storage scanner UI](topics/design/storage-scanner-ui.md)
 - **glowing energy rings**: [AnyVFX shader skill](topics/gamedev/anyvfx-shader-skill.md)
 - **glowing gold building clusters**: [Flat Finder map](topics/design/flat-finder-map.md)
+- **glowing liquid glass orb**: [Glowing orb nav](topics/revolio/glowing-orb-nav-bar.md)
 - **glowing particles**: [Pixel-art gaussian splats](topics/gamedev/pixel-art-gaussian-splats.md)
+- **glowing windows and lanterns**: [Pixelcore pixel skill](topics/gamedev/pixelcore-pixel-skill.md)
 - **glyph-grid data viz**: [Neural network data viz](topics/design/neural-network-data-viz.md)
 - **golden hour window light**: [Revolio Labs site](topics/revolio/revolio-labs-site.md)
 - **golden ornate sky palace**: [GLSL Studies library](topics/gamedev/glsl-studies-shader-library.md)
@@ -289,6 +293,7 @@ _From 156 entries, 78 with style notes. Rebuilt on every filing._
 - **monospace tags**: [Tabworthy site directory](topics/tech/tabworthy-site-directory.md)
 - **monospace type**: [Sleep alarm UI](topics/design/sleep-alarm-ui.md)
 - **moody night street plate**: [LTX compositing API](topics/video-editing/ltx-ai-compositing-api.md)
+- **moody teal swamp and warm sunset palettes**: [Pixelcore pixel skill](topics/gamedev/pixelcore-pixel-skill.md)
 - **mumbai kaali-peeli illustration**: [Meter Down concept](topics/gamedev/meter-down-concept.md)
 - **node map of servers**: [Strawhat homelab dashboard](topics/design/strawhat-homelab-dashboard.md)
 - **node-based addon ui**: [AI texturing addon](topics/gamedev/ai-texturing-blender-addon.md)
@@ -345,6 +350,7 @@ _From 156 entries, 78 with style notes. Rebuilt on every filing._
 - **serif titles with small caps labels**: [Neural network data viz](topics/design/neural-network-data-viz.md)
 - **shallow depth of field**: [Depth lens emulation app](topics/tech/depth-lens-emulation-app.md)
 - **shared kit palettes**: [Polyfork 3D assets](topics/gamedev/polyfork-3d-assets.md)
+- **side-on pixel-art scenes**: [Pixelcore pixel skill](topics/gamedev/pixelcore-pixel-skill.md)
 - **sidebar plus chat panes**: [Yoji agent workspace](topics/design/yoji-agentic-workspace.md)
 - **single blue accent**: [Sleep alarm UI](topics/design/sleep-alarm-ui.md)
 - **single-blue swirl on white**: [Neural network data viz](topics/design/neural-network-data-viz.md)
@@ -352,6 +358,7 @@ _From 156 entries, 78 with style notes. Rebuilt on every filing._
 - **small coloured status pills**: [Tessera dashboard UI](topics/design/tessera-dark-dashboard-ui.md)
 - **small green accent button**: [Tabworthy site directory](topics/tech/tabworthy-site-directory.md)
 - **snowy lavender palette**: [Procedural pixel snow scene](topics/gamedev/procedural-pixel-snow-scene.md)
+- **soft inner-shadow buttons**: [Glowing orb nav](topics/revolio/glowing-orb-nav-bar.md)
 - **soft serif headline**: [Blooming flowers site](topics/animation/mohamed-siddique-flower-site.md)
 - **soft shadow cards**: [Agent issue stack](topics/design/agent-issue-stack-component.md)
 - **soft tinted paper shadows**: [Papercraft agent skill](topics/gamedev/papercraft-agent-skill.md)
@@ -373,6 +380,7 @@ _From 156 entries, 78 with style notes. Rebuilt on every filing._
 - **testimonial wall**: [TapMac trackpad app](topics/design/tapmac-trackpad-app.md)
 - **textured pastel brushwork**: [Second brand identity](topics/design/ayush-soni-visual-design-post.md)
 - **thin gold road lines**: [Flat Finder map](topics/design/flat-finder-map.md)
+- **thin line icons**: [Glowing orb nav](topics/revolio/glowing-orb-nav-bar.md)
 - **thin usage bars**: [Strawhat homelab dashboard](topics/design/strawhat-homelab-dashboard.md)
 - **three-pane agent workspace**: [Claptrap agent app](topics/ai/claptrap-agent-app.md)
 - **tick ruler numerals**: [PEAKD game](topics/revolio/peakd-game.md)
@@ -384,6 +392,7 @@ _From 156 entries, 78 with style notes. Rebuilt on every filing._
 - **torn cloak strips**: [Hollow Warden Blender repos](topics/animation/hollow-warden-blender-repos.md)
 - **ui mockups in motion**: [Ace Of Frames reel](topics/video-editing/ace-of-frames-reel.md)
 - **unreal editor viewport**: [MetaHuman Maker addon](topics/gamedev/metahuman-maker-agent-addon.md)
+- **volumetric steam and light shafts**: [Pixelcore pixel skill](topics/gamedev/pixelcore-pixel-skill.md)
 - **walkable stylised 3d city**: [People of Bengaluru](topics/design/people-of-bengaluru-site.md)
 - **warm film-like tones**: [Depth lens emulation app](topics/tech/depth-lens-emulation-app.md)
 - **warm golden hour on a white kitchen**: [FiatLux video relighting](topics/video-editing/fiatlux-video-relighting.md)
@@ -399,6 +408,8 @@ _From 156 entries, 78 with style notes. Rebuilt on every filing._
 
 ### Every reference with his reason
 
+- [Pixelcore pixel skill](topics/gamedev/pixelcore-pixel-skill.md) (`tool`): agent skill that builds live pixel-art animations and games in the browser
+- [Glowing orb nav](topics/revolio/glowing-orb-nav-bar.md) (`style-ref`): ui idea for labs
 - [Agent test visualiser](topics/design/agent-test-run-visualiser.md) (`style-ref`): a test run shown live as a chart and per-file pass/fail bars while an agent fixes the failures
 - [LTX compositing API](topics/video-editing/ltx-ai-compositing-api.md) (`tool`): AI compositing that matches a placed element to the plate's light, colour, shadows and reflections
 - [TERZI garment model](topics/gamedev/terzi-photo-to-garments.md) (`tool`): one photo becomes separate 3D garments that refit to any body size, for dressing 3D characters

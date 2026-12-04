@@ -31,3 +31,4 @@ https://x.com/pitus_/status/2125962627822100496
 - [[deployment-deck-cards]]: both visual-design, ui
 - [[daily-habits-card-ui]]: both visual-design, ui
 - [[agent-test-run-visualiser]]: both visual-design, ui
+- [[glowing-orb-nav-bar]]: both visual-design, ui
