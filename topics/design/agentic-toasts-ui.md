@@ -32,3 +32,4 @@ https://x.com/pitus_/status/2125962627822100496
 - [[daily-habits-card-ui]]: both visual-design, ui
 - [[agent-test-run-visualiser]]: both visual-design, ui
 - [[glowing-orb-nav-bar]]: both visual-design, ui
+- [[dither-waves-card-transition]]: both visual-design, ui

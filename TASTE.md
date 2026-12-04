@@ -110,13 +110,13 @@ _Last curated: 2026-11-15 (added pixel art in 3D: gaussian splat dioramas and sp
 
 ## Evidence (generated)
 
-_From 158 entries, 80 with style notes. Rebuilt on every filing._
+_From 159 entries, 81 with style notes. Rebuilt on every filing._
 
 ### What he saves, by kind
 
 - `library`: 7
 - `asset-source`: 3
-- `style-ref`: 19
+- `style-ref`: 20
 - `website-ref`: 6
 - `game-ref`: 4
 - `tool`: 25
@@ -130,7 +130,7 @@ _From 158 entries, 80 with style notes. Rebuilt on every filing._
 
 ### Top tags
 
-#own-project (42), #inspiration (29), #to-try (29), #agents (27), #open-source (25), #claude (20), #ui (19), #desktop-app (17), #reference (17), #visual-design (17), #browser-game (14), #mcp (13), #pxlvzn (12), #3d-character (11), #blender (10), #revolio-labs (10), #vfx (10), #video-generation (10), #workflow (10), #pixel-art (9)
+#own-project (42), #inspiration (30), #to-try (29), #agents (27), #open-source (25), #claude (20), #ui (20), #visual-design (18), #desktop-app (17), #reference (17), #browser-game (14), #mcp (13), #pxlvzn (12), #3d-character (11), #blender (10), #revolio-labs (10), #vfx (10), #video-generation (10), #workflow (10), #pixel-art (9)
 
 ### Style notes and where they come from
 
@@ -170,6 +170,7 @@ _From 158 entries, 80 with style notes. Rebuilt on every filing._
 - **caricature character big head**: [Sharma Sweets 3D style](topics/gamedev/sharma-sweets-3d-shopfront.md)
 - **caricature indian characters**: [Munde Mode game](topics/revolio/munde-mode-game.md)
 - **checkerboard and zigzag patterns**: [Shopify skate game](topics/gamedev/shopify-bfcm-skate-game.md)
+- **chromatic aberration glitch**: [Dither waves UI](topics/design/dither-waves-card-transition.md)
 - **chrome emblems**: [Stick It Up stickers](topics/design/stick-it-up-stickers.md)
 - **chunky armoured knights**: [Impossible Weapon animation](topics/animation/impossible-weapon-knight-animation.md)
 - **chunky flat pixel art**: [Captcha launch film](topics/design/captcha-launch-film.md)
@@ -210,6 +211,7 @@ _From 158 entries, 80 with style notes. Rebuilt on every filing._
 - **dark night map**: [Flat Finder map](topics/design/flat-finder-map.md)
 - **dark nle-style timeline**: [Anime.js v5 editor](topics/animation/animejs-v5-animation-editor.md)
 - **dark pill nav bar**: [Glowing orb nav](topics/revolio/glowing-orb-nav-bar.md)
+- **dark rounded cards**: [Dither waves UI](topics/design/dither-waves-card-transition.md)
 - **dark sci-fi floor**: [AnyVFX shader skill](topics/gamedev/anyvfx-shader-skill.md)
 - **dark slate grid floor**: [Lastmaglab shooter style](topics/gamedev/lastmaglab-top-down-shooter.md)
 - **dark slate theme**: [People of Bengaluru](topics/design/people-of-bengaluru-site.md)
@@ -221,6 +223,7 @@ _From 158 entries, 80 with style notes. Rebuilt on every filing._
 - **desi street shopfront**: [Sharma Sweets 3D style](topics/gamedev/sharma-sweets-3d-shopfront.md)
 - **dither**: [Ladybug VFX app](topics/video-editing/ladybug-vfx-app.md)
 - **dot-matrix data viz**: [Sleep alarm UI](topics/design/sleep-alarm-ui.md)
+- **dot-matrix numerals**: [Dither waves UI](topics/design/dither-waves-card-transition.md)
 - **dot-matrix pixel progress bar**: [Deployment deck cards](topics/design/deployment-deck-cards.md)
 - **dusk orange canyon**: [Escapement Blender film](topics/ai/escapement-blender-short-film.md)
 - **dystopian concert stage**: [Runaway Light Rig](topics/gamedev/runaway-light-rig.md)
@@ -329,6 +332,7 @@ _From 158 entries, 80 with style notes. Rebuilt on every filing._
 - **product launch video**: [Ace Of Frames reel](topics/video-editing/ace-of-frames-reel.md)
 - **property inspector side panel**: [Anime.js v5 editor](topics/animation/animejs-v5-animation-editor.md)
 - **puffy cartoon clouds**: [Claude video tools compared](topics/video-editing/claude-video-tools-compared.md)
+- **rainbow halftone dither wave**: [Dither waves UI](topics/design/dither-waves-card-transition.md)
 - **real lens bokeh**: [Depth lens emulation app](topics/tech/depth-lens-emulation-app.md)
 - **real people as characters**: [People of Bengaluru](topics/design/people-of-bengaluru-site.md)
 - **receipt cards**: [Meter Down concept](topics/gamedev/meter-down-concept.md)
@@ -410,6 +414,7 @@ _From 158 entries, 80 with style notes. Rebuilt on every filing._
 
 - [Pixelcore pixel skill](topics/gamedev/pixelcore-pixel-skill.md) (`tool`): agent skill that builds live pixel-art animations and games in the browser
 - [Glowing orb nav](topics/revolio/glowing-orb-nav-bar.md) (`style-ref`): ui idea for labs
+- [Dither waves UI](topics/design/dither-waves-card-transition.md) (`style-ref`): card state changes revealed by a rainbow dither wave
 - [Agent test visualiser](topics/design/agent-test-run-visualiser.md) (`style-ref`): a test run shown live as a chart and per-file pass/fail bars while an agent fixes the failures
 - [LTX compositing API](topics/video-editing/ltx-ai-compositing-api.md) (`tool`): AI compositing that matches a placed element to the plate's light, colour, shadows and reflections
 - [TERZI garment model](topics/gamedev/terzi-photo-to-garments.md) (`tool`): one photo becomes separate 3D garments that refit to any body size, for dressing 3D characters
