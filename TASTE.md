@@ -110,13 +110,13 @@ _Last curated: 2026-11-15 (added pixel art in 3D: gaussian splat dioramas and sp
 
 ## Evidence (generated)
 
-_From 162 entries, 82 with style notes. Rebuilt on every filing._
+_From 163 entries, 83 with style notes. Rebuilt on every filing._
 
 ### What he saves, by kind
 
 - `library`: 7
 - `asset-source`: 3
-- `style-ref`: 20
+- `style-ref`: 21
 - `website-ref`: 6
 - `game-ref`: 4
 - `tool`: 27
@@ -170,6 +170,7 @@ _From 162 entries, 82 with style notes. Rebuilt on every filing._
 - **card grid of page previews**: [Easel artifacts app](topics/ai/easel-artifacts-app.md)
 - **caricature character big head**: [Sharma Sweets 3D style](topics/gamedev/sharma-sweets-3d-shopfront.md)
 - **caricature indian characters**: [Munde Mode game](topics/revolio/munde-mode-game.md)
+- **centred white logo overlay**: [GitHub CD-ROM ad](topics/business/github-cd-rom-ad.md)
 - **checkerboard and zigzag patterns**: [Shopify skate game](topics/gamedev/shopify-bfcm-skate-game.md)
 - **chromatic aberration glitch**: [Dither waves UI](topics/design/dither-waves-card-transition.md)
 - **chrome emblems**: [Stick It Up stickers](topics/design/stick-it-up-stickers.md)
@@ -185,6 +186,7 @@ _From 162 entries, 82 with style notes. Rebuilt on every filing._
 - **clean light card ui**: [Daily habits card](topics/design/daily-habits-card-ui.md)
 - **clean sans type**: [Revolio Labs](topics/revolio/revolio-labs.md)
 - **clean stylised 3d**: [Lastmaglab shooter style](topics/gamedev/lastmaglab-top-down-shooter.md)
+- **cold teal grade**: [GitHub CD-ROM ad](topics/business/github-cd-rom-ad.md)
 - **colour per build stage**: [Deployment deck cards](topics/design/deployment-deck-cards.md)
 - **colour-coded categories**: [Storage scanner UI](topics/design/storage-scanner-ui.md)
 - **colour-coded keyframe tracks**: [Anime.js v5 editor](topics/animation/animejs-v5-animation-editor.md)
@@ -221,6 +223,7 @@ _From 162 entries, 82 with style notes. Rebuilt on every filing._
 - **dark three-column dashboard**: [Tessera dashboard UI](topics/design/tessera-dark-dashboard-ui.md)
 - **dark ui with bold white headline**: [Tabworthy site directory](topics/tech/tabworthy-site-directory.md)
 - **dark ui with orange step numbers**: [Claude Blender samurai](topics/animation/claude-blender-samurai-build.md)
+- **deadpan copy**: [GitHub CD-ROM ad](topics/business/github-cd-rom-ad.md)
 - **dense dots squares and crosses**: [Neural network data viz](topics/design/neural-network-data-viz.md)
 - **desi street shopfront**: [Sharma Sweets 3D style](topics/gamedev/sharma-sweets-3d-shopfront.md)
 - **dither**: [Ladybug VFX app](topics/video-editing/ladybug-vfx-app.md)
@@ -286,6 +289,7 @@ _From 162 entries, 82 with style notes. Rebuilt on every filing._
 - **live tool-step checklist**: [Claptrap agent app](topics/ai/claptrap-agent-app.md)
 - **long soft tree shadows**: [Procedural pixel snow scene](topics/gamedev/procedural-pixel-snow-scene.md)
 - **low-poly**: [Polyfork 3D assets](topics/gamedev/polyfork-3d-assets.md)
+- **macro cd drive close-up**: [GitHub CD-ROM ad](topics/business/github-cd-rom-ad.md)
 - **magenta accent**: [Yoji agent workspace](topics/design/yoji-agentic-workspace.md)
 - **masked characters**: [Lens focal length guide](topics/ai/lens-focal-length-guide.md)
 - **metallic gold and rose gold**: [ARC 3D art dataset](topics/design/arc-3d-art-dataset.md)
@@ -416,6 +420,7 @@ _From 162 entries, 82 with style notes. Rebuilt on every filing._
 ### Every reference with his reason
 
 - [Open model agent stack](topics/ai/open-model-agent-stack.md) (`tool`): an all open-source coding agent setup that logs every trace so it can be distilled into a model later
+- [GitHub CD-ROM ad](topics/business/github-cd-rom-ad.md) (`style-ref`): a deadpan joke brand ad, a good reference for funny short promo edits
 - [Easel artifacts app](topics/ai/easel-artifacts-app.md) (`tool`): an open, model-agnostic stand-in for Claude artifacts that works with any agent
 - [Pixelcore pixel skill](topics/gamedev/pixelcore-pixel-skill.md) (`tool`): agent skill that builds live pixel-art animations and games in the browser
 - [Glowing orb nav](topics/revolio/glowing-orb-nav-bar.md) (`style-ref`): ui idea for labs

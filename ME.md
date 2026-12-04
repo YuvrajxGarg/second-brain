@@ -48,19 +48,19 @@ _Last curated: 2026-11-12, from 73 notes (29 saves plus his own projects and com
 
 ## Stats (generated)
 
-_Rebuilt on every filing from 162 notes._
+_Rebuilt on every filing from 163 notes._
 
 | | |
 |---|---|
-| Notes saved | 162 |
+| Notes saved | 163 |
 | Active days | 20 (2026-11-09 to 2026-12-05) |
-| Average per active day | 8.1 |
+| Average per active day | 8.2 |
 | Current streak | 10 days |
 | Longest streak | 10 days |
 | Notes with his own comment | 66 (40%) |
 | Open ideas and to-dos | 8 |
 | Tagged to-try | 30 |
-| Marked read or done | 46 of 162 |
+| Marked read or done | 46 of 163 |
 
 ### Saves per day
 
@@ -84,7 +84,7 @@ _Rebuilt on every filing from 162 notes._
 2026-12-02  ██ 5
 2026-12-03  █ 3
 2026-12-04  ██ 5
-2026-12-05  █ 3
+2026-12-05  ██ 4
 ```
 
 ### By topic
@@ -97,7 +97,7 @@ design        ███ 24
 revolio       ██ 16
 video-editing ██ 16
 animation     █ 12
-business      █ 2
+business      █ 3
 productivity  █ 1
 learning      █ 1
 health        █ 1
@@ -109,7 +109,7 @@ life          █ 1
 ```
 library       █ 7
 asset-source  █ 3
-style-ref     ██ 20
+style-ref     ███ 21
 website-ref   █ 6
 game-ref      █ 4
 tool          ███ 27
@@ -125,7 +125,7 @@ project       █████ 41
 ### Where it comes from
 
 ```
-x             █████████ 69
+x             █████████ 70
 web           ███████ 53
 instagram     ██ 17
 own words     ██ 17
