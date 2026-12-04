@@ -54,3 +54,4 @@ A table: mistake, times seen, examples, fix type, the CLAUDE.md lines to delete.
 - [[ai-group-shot-retouch]]: names this note; both workflow, claude
 - [[obsidian-hermes-agent-workflow]]: another way to run agents on a shared vault
 - [[agent-skill-drift-habits]]: both workflow, agents
+- [[agents-md-eval-trim]]: both prompting, workflow, agents

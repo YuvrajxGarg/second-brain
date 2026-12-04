@@ -110,7 +110,7 @@ _Last curated: 2026-11-15 (added pixel art in 3D: gaussian splat dioramas and sp
 
 ## Evidence (generated)
 
-_From 159 entries, 81 with style notes. Rebuilt on every filing._
+_From 160 entries, 81 with style notes. Rebuilt on every filing._
 
 ### What he saves, by kind
 
@@ -120,7 +120,7 @@ _From 159 entries, 81 with style notes. Rebuilt on every filing._
 - `website-ref`: 6
 - `game-ref`: 4
 - `tool`: 25
-- `technique`: 31
+- `technique`: 32
 - `advice`: 7
 - `idea`: 3
 - `thought`: 3
@@ -130,7 +130,7 @@ _From 159 entries, 81 with style notes. Rebuilt on every filing._
 
 ### Top tags
 
-#own-project (42), #inspiration (30), #to-try (29), #agents (27), #open-source (25), #claude (20), #ui (20), #visual-design (18), #desktop-app (17), #reference (17), #browser-game (14), #mcp (13), #pxlvzn (12), #3d-character (11), #blender (10), #revolio-labs (10), #vfx (10), #video-generation (10), #workflow (10), #pixel-art (9)
+#own-project (42), #inspiration (30), #to-try (29), #agents (28), #open-source (25), #claude (20), #ui (20), #visual-design (18), #desktop-app (17), #reference (17), #browser-game (14), #mcp (13), #pxlvzn (12), #3d-character (11), #workflow (11), #blender (10), #revolio-labs (10), #vfx (10), #video-generation (10), #pixel-art (9)
 
 ### Style notes and where they come from
 

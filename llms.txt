@@ -24,6 +24,7 @@ Read TASTE.md first for the gist, then the catalog for what you need. Live graph
 
 ## Notes
 
+- [AGENTS.md eval trim](https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/topics/ai/agents-md-eval-trim.md): `technique` · ai · proof that a short rules file plus code checks beats a long CLAUDE.md, same idea as mistakes-to-checks
 - [Shopify skate game](https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/topics/gamedev/shopify-bfcm-skate-game.md): `technique` · gamedev · tech breakdown of a 4K 120fps browser skate game under 20MB that also runs on mobile
 - [Pixelcore pixel skill](https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/topics/gamedev/pixelcore-pixel-skill.md): `tool` · gamedev · agent skill that builds live pixel-art animations and games in the browser
 - [Glowing orb nav](https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/topics/revolio/glowing-orb-nav-bar.md): `style-ref` · revolio · ui idea for labs
