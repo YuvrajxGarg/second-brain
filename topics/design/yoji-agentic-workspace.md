@@ -24,3 +24,4 @@ https://x.com/rhyshanak/status/2127455504540815637?a=mS2c8O1VvzL8dsqkAZQ&s=20
 - [[vzn-agent-handoff-board]]: same idea of agents handing work to each other on one board
 - [[agent-issue-stack-component]]: agent-status UI reference
 - [[agentic-toasts-ui]]: agent notifications UI
+- [[easel-artifacts-app]]: both agent-ui, agents

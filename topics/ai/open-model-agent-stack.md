@@ -19,3 +19,4 @@ https://x.com/art_zucker/status/2128467099198935489?a=KkWs00JLTcDOIrGl2G8&s=46
 ## Notes
 - [[colab-glm-launcher]]: another way to run open models behind coding agents
 - [[agent-config-sync-setup]]: managing several agent harnesses and sessions
+- [[easel-artifacts-app]]: both agents

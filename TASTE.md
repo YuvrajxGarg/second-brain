@@ -110,7 +110,7 @@ _Last curated: 2026-11-15 (added pixel art in 3D: gaussian splat dioramas and sp
 
 ## Evidence (generated)
 
-_From 161 entries, 81 with style notes. Rebuilt on every filing._
+_From 162 entries, 82 with style notes. Rebuilt on every filing._
 
 ### What he saves, by kind
 
@@ -119,7 +119,7 @@ _From 161 entries, 81 with style notes. Rebuilt on every filing._
 - `style-ref`: 20
 - `website-ref`: 6
 - `game-ref`: 4
-- `tool`: 26
+- `tool`: 27
 - `technique`: 32
 - `advice`: 7
 - `idea`: 3
@@ -130,7 +130,7 @@ _From 161 entries, 81 with style notes. Rebuilt on every filing._
 
 ### Top tags
 
-#own-project (42), #inspiration (30), #agents (29), #to-try (29), #open-source (26), #claude (20), #ui (20), #visual-design (18), #desktop-app (17), #reference (17), #browser-game (14), #mcp (13), #pxlvzn (12), #workflow (12), #3d-character (11), #blender (10), #revolio-labs (10), #vfx (10), #video-generation (10), #pixel-art (9)
+#own-project (42), #agents (30), #inspiration (30), #to-try (30), #open-source (27), #claude (20), #ui (20), #visual-design (18), #desktop-app (17), #reference (17), #browser-game (14), #mcp (13), #pxlvzn (12), #workflow (12), #3d-character (11), #blender (10), #revolio-labs (10), #vfx (10), #video-generation (10), #pixel-art (9)
 
 ### Style notes and where they come from
 
@@ -167,6 +167,7 @@ _From 161 entries, 81 with style notes. Rebuilt on every filing._
 - **bottle green and marigold yellow**: [Sharma Sweets 3D style](topics/gamedev/sharma-sweets-3d-shopfront.md)
 - **bright multicolour on charcoal**: [Neural network data viz](topics/design/neural-network-data-viz.md)
 - **bright sunny skatepark palette**: [Shopify skate game](topics/gamedev/shopify-bfcm-skate-game.md)
+- **card grid of page previews**: [Easel artifacts app](topics/ai/easel-artifacts-app.md)
 - **caricature character big head**: [Sharma Sweets 3D style](topics/gamedev/sharma-sweets-3d-shopfront.md)
 - **caricature indian characters**: [Munde Mode game](topics/revolio/munde-mode-game.md)
 - **checkerboard and zigzag patterns**: [Shopify skate game](topics/gamedev/shopify-bfcm-skate-game.md)
@@ -207,6 +208,7 @@ _From 161 entries, 81 with style notes. Rebuilt on every filing._
 - **dark minimal chat ui**: [Claptrap agent app](topics/ai/claptrap-agent-app.md)
 - **dark minimal dashboard**: [Strawhat homelab dashboard](topics/design/strawhat-homelab-dashboard.md)
 - **dark minimal desktop ui**: [Yoji agent workspace](topics/design/yoji-agentic-workspace.md)
+- **dark minimal sidebar**: [Easel artifacts app](topics/ai/easel-artifacts-app.md)
 - **dark minimal ui**: [Sleep alarm UI](topics/design/sleep-alarm-ui.md)
 - **dark night map**: [Flat Finder map](topics/design/flat-finder-map.md)
 - **dark nle-style timeline**: [Anime.js v5 editor](topics/animation/animejs-v5-animation-editor.md)
@@ -290,6 +292,7 @@ _From 161 entries, 81 with style notes. Rebuilt on every filing._
 - **minimal dark sidebar filters**: [Flat Finder map](topics/design/flat-finder-map.md)
 - **minimal hud**: [Lastmaglab shooter style](topics/gamedev/lastmaglab-top-down-shooter.md)
 - **misty desaturated battlefield**: [Impossible Weapon animation](topics/animation/impossible-weapon-knight-animation.md)
+- **monochrome ui**: [Easel artifacts app](topics/ai/easel-artifacts-app.md)
 - **monospace detail line**: [Agentic toasts UI](topics/design/agentic-toasts-ui.md)
 - **monospace file names**: [Agent test visualiser](topics/design/agent-test-run-visualiser.md)
 - **monospace log line**: [Deployment deck cards](topics/design/deployment-deck-cards.md)
@@ -413,6 +416,7 @@ _From 161 entries, 81 with style notes. Rebuilt on every filing._
 ### Every reference with his reason
 
 - [Open model agent stack](topics/ai/open-model-agent-stack.md) (`tool`): an all open-source coding agent setup that logs every trace so it can be distilled into a model later
+- [Easel artifacts app](topics/ai/easel-artifacts-app.md) (`tool`): an open, model-agnostic stand-in for Claude artifacts that works with any agent
 - [Pixelcore pixel skill](topics/gamedev/pixelcore-pixel-skill.md) (`tool`): agent skill that builds live pixel-art animations and games in the browser
 - [Glowing orb nav](topics/revolio/glowing-orb-nav-bar.md) (`style-ref`): ui idea for labs
 - [Dither waves UI](topics/design/dither-waves-card-transition.md) (`style-ref`): card state changes revealed by a rainbow dither wave
