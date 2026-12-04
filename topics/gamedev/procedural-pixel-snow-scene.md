@@ -26,3 +26,4 @@ https://x.com/dedene/status/2127007847229583658?a=MH66wpMnglqp0jkMTDs&s=46
 - [[claude-code-paintings]]: same idea, art made entirely from code
 - [[glsl-studies-shader-library]]: procedural scenes from pure math
 - [[sprite-stacking-pixel-art]]: pixel-art look built with code
+- [[pixelcore-pixel-skill]]: pixel-art scene made entirely in code
