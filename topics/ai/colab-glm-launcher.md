@@ -29,3 +29,4 @@ Also add an explaination on the note and here in chat lia5
 - Repo: https://github.com/alesha-pro/tools/tree/main/colab-g4-glm53 (`./start.sh`, `./stop.sh`)
 - Worth checking before use: Colab's terms on long-running SSH/tunnel use, and that it's a third-party uncensored model, so its output quality isn't the same as Claude's.
 - [[model-routing-orchestrator-prompt]]: another way to route coding work to cheaper models
+- [[open-model-agent-stack]]: both llm

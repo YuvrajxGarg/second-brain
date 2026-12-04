@@ -25,3 +25,4 @@ https://x.com/akacronos/status/2127502791522316510?a=Illt4V0-DC6G8NDikE0&s=20
 - [[ship-mcp-server-tip]]: MCP setup tip
 - [[claude-code-agent-tree]]: multi-agent workflow
 - [[agents-md-eval-trim]]: both claude-code, workflow, agents
+- [[open-model-agent-stack]]: both workflow, agents
