@@ -110,7 +110,7 @@ _Last curated: 2026-11-15 (added pixel art in 3D: gaussian splat dioramas and sp
 
 ## Evidence (generated)
 
-_From 155 entries, 77 with style notes. Rebuilt on every filing._
+_From 156 entries, 78 with style notes. Rebuilt on every filing._
 
 ### What he saves, by kind
 
@@ -120,7 +120,7 @@ _From 155 entries, 77 with style notes. Rebuilt on every filing._
 - `website-ref`: 6
 - `game-ref`: 4
 - `tool`: 24
-- `technique`: 30
+- `technique`: 31
 - `advice`: 7
 - `idea`: 3
 - `thought`: 3
@@ -130,7 +130,7 @@ _From 155 entries, 77 with style notes. Rebuilt on every filing._
 
 ### Top tags
 
-#own-project (42), #inspiration (28), #to-try (28), #agents (27), #open-source (25), #claude (20), #ui (18), #desktop-app (17), #reference (17), #visual-design (16), #browser-game (13), #mcp (13), #pxlvzn (12), #3d-character (11), #blender (10), #vfx (10), #video-generation (10), #workflow (10), #revolio-labs (9), #pixel-art (8)
+#own-project (42), #inspiration (28), #to-try (28), #agents (27), #open-source (25), #claude (20), #ui (18), #desktop-app (17), #reference (17), #visual-design (16), #browser-game (14), #mcp (13), #pxlvzn (12), #3d-character (11), #blender (10), #vfx (10), #video-generation (10), #workflow (10), #revolio-labs (9), #threejs (9)
 
 ### Style notes and where they come from
 
@@ -166,8 +166,10 @@ _From 155 entries, 77 with style notes. Rebuilt on every filing._
 - **bold type**: [Ace Of Frames reel](topics/video-editing/ace-of-frames-reel.md)
 - **bottle green and marigold yellow**: [Sharma Sweets 3D style](topics/gamedev/sharma-sweets-3d-shopfront.md)
 - **bright multicolour on charcoal**: [Neural network data viz](topics/design/neural-network-data-viz.md)
+- **bright sunny skatepark palette**: [Shopify skate game](topics/gamedev/shopify-bfcm-skate-game.md)
 - **caricature character big head**: [Sharma Sweets 3D style](topics/gamedev/sharma-sweets-3d-shopfront.md)
 - **caricature indian characters**: [Munde Mode game](topics/revolio/munde-mode-game.md)
+- **checkerboard and zigzag patterns**: [Shopify skate game](topics/gamedev/shopify-bfcm-skate-game.md)
 - **chrome emblems**: [Stick It Up stickers](topics/design/stick-it-up-stickers.md)
 - **chunky armoured knights**: [Impossible Weapon animation](topics/animation/impossible-weapon-knight-animation.md)
 - **chunky flat pixel art**: [Captcha launch film](topics/design/captcha-launch-film.md)
@@ -176,6 +178,7 @@ _From 155 entries, 77 with style notes. Rebuilt on every filing._
 - **chunky pixel art tanks and props**: [Sprite stacking skill](topics/gamedev/sprite-stacking-canvas-skill.md)
 - **chunky props**: [Lastmaglab shooter style](topics/gamedev/lastmaglab-top-down-shooter.md)
 - **chunky skeuomorphic panel**: [Transition plugin idea](topics/video-editing/transition-plugin-idea.md)
+- **chunky stylised characters**: [Shopify skate game](topics/gamedev/shopify-bfcm-skate-game.md)
 - **cinematic letterbox grade**: [Escapement Blender film](topics/ai/escapement-blender-short-film.md)
 - **clean light card ui**: [Daily habits card](topics/design/daily-habits-card-ui.md)
 - **clean sans type**: [Revolio Labs](topics/revolio/revolio-labs.md)
@@ -258,7 +261,9 @@ _From 155 entries, 77 with style notes. Rebuilt on every filing._
 - **hand-drawn flowers growing on a dot grid**: [Blooming flowers site](topics/animation/mohamed-siddique-flower-site.md)
 - **hand-drawn grain**: [Claude video tools compared](topics/video-editing/claude-video-tools-compared.md)
 - **hand-drawn pastel stickers**: [Stick It Up stickers](topics/design/stick-it-up-stickers.md)
+- **hand-drawn toon outlines**: [Shopify skate game](topics/gamedev/shopify-bfcm-skate-game.md)
 - **hand-painted 3d look**: [Blender painterly leaf shader](topics/gamedev/blender-painterly-leaf-shader.md)
+- **hard cel shadows**: [Shopify skate game](topics/gamedev/shopify-bfcm-skate-game.md)
 - **hard window-blind light streaks**: [FiatLux video relighting](topics/video-editing/fiatlux-video-relighting.md)
 - **hatched bar charts with target line**: [Tessera dashboard UI](topics/design/tessera-dark-dashboard-ui.md)
 - **inline approve-deny cards**: [Yoji agent workspace](topics/design/yoji-agentic-workspace.md)
