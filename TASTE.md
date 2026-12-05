@@ -110,13 +110,13 @@ _Last curated: 2026-11-15 (added pixel art in 3D: gaussian splat dioramas and sp
 
 ## Evidence (generated)
 
-_From 165 entries, 83 with style notes. Rebuilt on every filing._
+_From 166 entries, 84 with style notes. Rebuilt on every filing._
 
 ### What he saves, by kind
 
 - `library`: 7
 - `asset-source`: 3
-- `style-ref`: 22
+- `style-ref`: 23
 - `website-ref`: 6
 - `game-ref`: 4
 - `tool`: 27
@@ -130,13 +130,14 @@ _From 165 entries, 83 with style notes. Rebuilt on every filing._
 
 ### Top tags
 
-#own-project (42), #agents (31), #inspiration (30), #to-try (30), #open-source (27), #claude (20), #ui (20), #reference (18), #visual-design (18), #desktop-app (17), #browser-game (14), #mcp (13), #pxlvzn (12), #workflow (12), #3d-character (11), #blender (10), #revolio-labs (10), #vfx (10), #video-generation (10), #pixel-art (9)
+#own-project (42), #agents (32), #inspiration (31), #to-try (30), #open-source (27), #ui (21), #claude (20), #visual-design (19), #reference (18), #desktop-app (17), #browser-game (14), #mcp (13), #pxlvzn (12), #workflow (12), #3d-character (11), #blender (10), #revolio-labs (10), #vfx (10), #video-generation (10), #pixel-art (9)
 
 ### Style notes and where they come from
 
 - **film grain** ×3: [Runaway Light Rig](topics/gamedev/runaway-light-rig.md), [NPCs on Strike](topics/gamedev/npcs-on-strike-concept.md), [Idea Archive site](topics/revolio/idea-archive-site.md)
 - **black and yellow** ×2: [Revolio Labs app](topics/revolio/revolio-labs-app.md), [Revolio Labs](topics/revolio/revolio-labs.md)
 - **dark teal and paper** ×2: [NPCs on Strike](topics/gamedev/npcs-on-strike-concept.md), [Meter Down concept](topics/gamedev/meter-down-concept.md)
+- **light and dark themes** ×2: [Prompt history UI](topics/design/prompt-history-branch-ui.md), [Agent issue stack](topics/design/agent-issue-stack-component.md)
 - **near-black surfaces** ×2: [PXLVZN label](topics/tech/pxlvzn-label.md), [PXL app hub](topics/tech/pxl-app-hub.md)
 - **pixel art** ×2: [Rohit Learns Ball](topics/revolio/rohit-learns-ball.md), [Pixel sprite search](topics/gamedev/pixel-search-sprite-database.md)
 - **r mark with animated eyes** ×2: [Revolio Labs app](topics/revolio/revolio-labs-app.md), [Revolio Labs](topics/revolio/revolio-labs.md)
@@ -191,6 +192,7 @@ _From 165 entries, 83 with style notes. Rebuilt on every filing._
 - **colour-coded categories**: [Storage scanner UI](topics/design/storage-scanner-ui.md)
 - **colour-coded keyframe tracks**: [Anime.js v5 editor](topics/animation/animejs-v5-animation-editor.md)
 - **comedy club poster**: [Punchline party game](topics/gamedev/punchline-party-game.md)
+- **compact prompt rows**: [Prompt history UI](topics/design/prompt-history-branch-ui.md)
 - **condensed ink serif**: [PEAKD game](topics/revolio/peakd-game.md)
 - **contact sheet of yaw angles**: [4DGS video test](topics/video-editing/4dgs-single-video-test.md)
 - **cork evidence wall**: [Cinematic film skill](topics/video-editing/cinematic-film-skill.md)
@@ -236,6 +238,7 @@ _From 165 entries, 83 with style notes. Rebuilt on every filing._
 - **faint grid background**: [Glowing orb nav](topics/revolio/glowing-orb-nav-bar.md)
 - **fake 3d from 2d slices**: [Sprite stacking technique](topics/gamedev/sprite-stacking-pixel-art.md)
 - **fake 3d from stacked 2d slices**: [Sprite stacking skill](topics/gamedev/sprite-stacking-canvas-skill.md)
+- **file chips with app icons**: [Prompt history UI](topics/design/prompt-history-branch-ui.md)
 - **floating castle islands**: [GLSL Studies library](topics/gamedev/glsl-studies-shader-library.md)
 - **floating islands on black**: [Pixel-art gaussian splats](topics/gamedev/pixel-art-gaussian-splats.md)
 - **four-panel side-by-side comparison**: [Claude video tools compared](topics/video-editing/claude-video-tools-compared.md)
@@ -244,6 +247,7 @@ _From 165 entries, 83 with style notes. Rebuilt on every filing._
 - **georgia serif**: [Wedding co-op game](topics/gamedev/wedding-co-op-game.md)
 - **ghostly pale cyan hooded wraith**: [Hollow Warden Blender repos](topics/animation/hollow-warden-blender-repos.md)
 - **giant planet skies**: [Lens focal length guide](topics/ai/lens-focal-length-guide.md)
+- **git-style branch lines**: [Prompt history UI](topics/design/prompt-history-branch-ui.md)
 - **glass panel ui**: [TV Stack toy](topics/gamedev/tv-stack-music-toy.md)
 - **glitch**: [Ladybug VFX app](topics/video-editing/ladybug-vfx-app.md)
 - **glossy abstract 3d**: [ARC 3D art dataset](topics/design/arc-3d-art-dataset.md)
@@ -282,7 +286,6 @@ _From 165 entries, 83 with style notes. Rebuilt on every filing._
 - **invented artist styles**: [Claude code paintings](topics/ai/claude-code-paintings.md)
 - **items sliding into done list**: [Daily habits card](topics/design/daily-habits-card-ui.md)
 - **launch film motion**: [Captcha launch film](topics/design/captcha-launch-film.md)
-- **light and dark themes**: [Agent issue stack](topics/design/agent-issue-stack-component.md)
 - **lime accent on dark**: [Punchline party game](topics/gamedev/punchline-party-game.md)
 - **lime green go button**: [Transition plugin idea](topics/video-editing/transition-plugin-idea.md)
 - **live sparkline with red failure markers**: [Agent test visualiser](topics/design/agent-test-run-visualiser.md)
@@ -403,6 +406,7 @@ _From 165 entries, 83 with style notes. Rebuilt on every filing._
 - **torn cloak strips**: [Hollow Warden Blender repos](topics/animation/hollow-warden-blender-repos.md)
 - **ui mockups in motion**: [Ace Of Frames reel](topics/video-editing/ace-of-frames-reel.md)
 - **unreal editor viewport**: [MetaHuman Maker addon](topics/gamedev/metahuman-maker-agent-addon.md)
+- **version pills**: [Prompt history UI](topics/design/prompt-history-branch-ui.md)
 - **volumetric steam and light shafts**: [Pixelcore pixel skill](topics/gamedev/pixelcore-pixel-skill.md)
 - **walkable stylised 3d city**: [People of Bengaluru](topics/design/people-of-bengaluru-site.md)
 - **warm film-like tones**: [Depth lens emulation app](topics/tech/depth-lens-emulation-app.md)
@@ -419,6 +423,7 @@ _From 165 entries, 83 with style notes. Rebuilt on every filing._
 
 ### Every reference with his reason
 
+- [Prompt history UI](topics/design/prompt-history-branch-ui.md) (`style-ref`): a prompt history where every edit becomes a branch instead of overwriting the last answer
 - [Open model agent stack](topics/ai/open-model-agent-stack.md) (`tool`): an all open-source coding agent setup that logs every trace so it can be distilled into a model later
 - [Instagram reel](inbox/2026-12-05-133526-instagram-reel-dgju1t.md) (`style-ref`): unknown yet
 - [GitHub CD-ROM ad](topics/business/github-cd-rom-ad.md) (`style-ref`): a deadpan joke brand ad, a good reference for funny short promo edits
