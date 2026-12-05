@@ -110,7 +110,7 @@ _Last curated: 2026-11-15 (added pixel art in 3D: gaussian splat dioramas and sp
 
 ## Evidence (generated)
 
-_From 167 entries, 85 with style notes. Rebuilt on every filing._
+_From 168 entries, 86 with style notes. Rebuilt on every filing._
 
 ### What he saves, by kind
 
@@ -120,7 +120,7 @@ _From 167 entries, 85 with style notes. Rebuilt on every filing._
 - `website-ref`: 6
 - `game-ref`: 4
 - `tool`: 28
-- `technique`: 33
+- `technique`: 34
 - `advice`: 7
 - `idea`: 3
 - `thought`: 3
@@ -130,7 +130,7 @@ _From 167 entries, 85 with style notes. Rebuilt on every filing._
 
 ### Top tags
 
-#own-project (42), #agents (32), #inspiration (31), #to-try (30), #open-source (27), #ui (21), #claude (20), #visual-design (19), #reference (18), #desktop-app (17), #browser-game (14), #mcp (13), #pxlvzn (12), #workflow (12), #3d-character (11), #blender (11), #vfx (11), #revolio-labs (10), #video-generation (10), #pixel-art (9)
+#own-project (42), #agents (32), #inspiration (31), #to-try (30), #open-source (27), #ui (21), #claude (20), #visual-design (19), #reference (18), #desktop-app (17), #browser-game (14), #mcp (14), #blender (12), #pxlvzn (12), #workflow (12), #3d-character (11), #vfx (11), #revolio-labs (10), #video-generation (10), #pixel-art (9)
 
 ### Style notes and where they come from
 
@@ -284,6 +284,7 @@ _From 167 entries, 85 with style notes. Rebuilt on every filing._
 - **hard cel shadows**: [Shopify skate game](topics/gamedev/shopify-bfcm-skate-game.md)
 - **hard window-blind light streaks**: [FiatLux video relighting](topics/video-editing/fiatlux-video-relighting.md)
 - **hatched bar charts with target line**: [Tessera dashboard UI](topics/design/tessera-dark-dashboard-ui.md)
+- **hazy warm backlight**: [Blender MCP vs CLI](topics/ai/blender-mcp-vs-cli.md)
 - **ink splash burst**: [Impact Frames asset](topics/gamedev/impact-frames-ue5-asset.md)
 - **inline approve-deny cards**: [Yoji agent workspace](topics/design/yoji-agentic-workspace.md)
 - **invented artist styles**: [Claude code paintings](topics/ai/claude-code-paintings.md)
@@ -311,6 +312,7 @@ _From 167 entries, 85 with style notes. Rebuilt on every filing._
 - **monospace type**: [Sleep alarm UI](topics/design/sleep-alarm-ui.md)
 - **moody night street plate**: [LTX compositing API](topics/video-editing/ltx-ai-compositing-api.md)
 - **moody teal swamp and warm sunset palettes**: [Pixelcore pixel skill](topics/gamedev/pixelcore-pixel-skill.md)
+- **muddy wasteland with puddles**: [Blender MCP vs CLI](topics/ai/blender-mcp-vs-cli.md)
 - **mumbai kaali-peeli illustration**: [Meter Down concept](topics/gamedev/meter-down-concept.md)
 - **node map of servers**: [Strawhat homelab dashboard](topics/design/strawhat-homelab-dashboard.md)
 - **node-based addon ui**: [AI texturing addon](topics/gamedev/ai-texturing-blender-addon.md)
@@ -357,6 +359,7 @@ _From 167 entries, 85 with style notes. Rebuilt on every filing._
 - **rolling counters**: [Cinematic film skill](topics/video-editing/cinematic-film-skill.md)
 - **rotatable mini 3d figures as list icons**: [Tiny 3D exercise animations](topics/tech/tiny-3d-exercise-animations.md)
 - **rounded white cards on light grey**: [Agentic toasts UI](topics/design/agentic-toasts-ui.md)
+- **rusted hippie van in fog**: [Blender MCP vs CLI](topics/ai/blender-mcp-vs-cli.md)
 - **sandy top-down battlefield**: [Sprite stacking skill](topics/gamedev/sprite-stacking-canvas-skill.md)
 - **scroll side-scroller**: [Revolio Labs site](topics/revolio/revolio-labs-site.md)
 - **scrubbable timeline**: [Sleep alarm UI](topics/design/sleep-alarm-ui.md)
@@ -408,6 +411,7 @@ _From 167 entries, 85 with style notes. Rebuilt on every filing._
 - **top-down pixel art**: [Procedural pixel snow scene](topics/gamedev/procedural-pixel-snow-scene.md)
 - **top-down racing track**: [Sprite stacking technique](topics/gamedev/sprite-stacking-pixel-art.md)
 - **torn cloak strips**: [Hollow Warden Blender repos](topics/animation/hollow-warden-blender-repos.md)
+- **two-tone cream and red-orange paint**: [Blender MCP vs CLI](topics/ai/blender-mcp-vs-cli.md)
 - **ui mockups in motion**: [Ace Of Frames reel](topics/video-editing/ace-of-frames-reel.md)
 - **unreal editor viewport**: [MetaHuman Maker addon](topics/gamedev/metahuman-maker-agent-addon.md)
 - **version pills**: [Prompt history UI](topics/design/prompt-history-branch-ui.md)
