@@ -110,12 +110,12 @@ _Last curated: 2026-11-15 (added pixel art in 3D: gaussian splat dioramas and sp
 
 ## Evidence (generated)
 
-_From 166 entries, 84 with style notes. Rebuilt on every filing._
+_From 167 entries, 85 with style notes. Rebuilt on every filing._
 
 ### What he saves, by kind
 
 - `library`: 7
-- `asset-source`: 3
+- `asset-source`: 4
 - `style-ref`: 23
 - `website-ref`: 6
 - `game-ref`: 4
@@ -130,7 +130,7 @@ _From 166 entries, 84 with style notes. Rebuilt on every filing._
 
 ### Top tags
 
-#own-project (42), #agents (32), #inspiration (31), #to-try (30), #open-source (27), #ui (21), #claude (20), #visual-design (19), #reference (18), #desktop-app (17), #browser-game (14), #mcp (13), #pxlvzn (12), #workflow (12), #3d-character (11), #blender (10), #revolio-labs (10), #vfx (10), #video-generation (10), #pixel-art (9)
+#own-project (42), #agents (32), #inspiration (31), #to-try (30), #open-source (27), #ui (21), #claude (20), #visual-design (19), #reference (18), #desktop-app (17), #browser-game (14), #mcp (13), #pxlvzn (12), #workflow (12), #3d-character (11), #vfx (11), #blender (10), #revolio-labs (10), #video-generation (10), #pixel-art (9)
 
 ### Style notes and where they come from
 
@@ -149,12 +149,14 @@ _From 166 entries, 84 with style notes. Rebuilt on every filing._
 - **acid green on near-black**: [Idea Archive site](topics/revolio/idea-archive-site.md)
 - **airy off-white layouts**: [Second brand identity](topics/design/ayush-soni-visual-design-post.md)
 - **animated snowfall**: [Claude Code reactive theme](topics/ai/claude-code-reactive-theme.md)
+- **anime impact frames**: [Impact Frames asset](topics/gamedev/impact-frames-ue5-asset.md)
 - **anton display type**: [Runaway Light Rig](topics/gamedev/runaway-light-rig.md)
 - **archive photos with red string**: [Cinematic film skill](topics/video-editing/cinematic-film-skill.md)
 - **ascii**: [Ladybug VFX app](topics/video-editing/ladybug-vfx-app.md)
 - **beak-nosed stick characters**: [Line art mocap workflow](topics/animation/line-art-mocap-workflow.md)
 - **big uppercase heading**: [People of Bengaluru](topics/design/people-of-bengaluru-site.md)
 - **big-head proportions**: [Blender storybook hero](topics/animation/blender-mcp-storybook-hero-workflow.md)
+- **black and white inverted flash**: [Impact Frames asset](topics/gamedev/impact-frames-ue5-asset.md)
 - **black minimal landing page**: [TapMac trackpad app](topics/design/tapmac-trackpad-app.md)
 - **black stage**: [TV Stack toy](topics/gamedev/tv-stack-music-toy.md)
 - **blocky segmented mannequins**: [Toyxyz retarget add-on](topics/animation/toyxyz-blender-retargeter.md)
@@ -282,6 +284,7 @@ _From 166 entries, 84 with style notes. Rebuilt on every filing._
 - **hard cel shadows**: [Shopify skate game](topics/gamedev/shopify-bfcm-skate-game.md)
 - **hard window-blind light streaks**: [FiatLux video relighting](topics/video-editing/fiatlux-video-relighting.md)
 - **hatched bar charts with target line**: [Tessera dashboard UI](topics/design/tessera-dark-dashboard-ui.md)
+- **ink splash burst**: [Impact Frames asset](topics/gamedev/impact-frames-ue5-asset.md)
 - **inline approve-deny cards**: [Yoji agent workspace](topics/design/yoji-agentic-workspace.md)
 - **invented artist styles**: [Claude code paintings](topics/ai/claude-code-paintings.md)
 - **items sliding into done list**: [Daily habits card](topics/design/daily-habits-card-ui.md)
@@ -294,6 +297,7 @@ _From 166 entries, 84 with style notes. Rebuilt on every filing._
 - **low-poly**: [Polyfork 3D assets](topics/gamedev/polyfork-3d-assets.md)
 - **macro cd drive close-up**: [GitHub CD-ROM ad](topics/business/github-cd-rom-ad.md)
 - **magenta accent**: [Yoji agent workspace](topics/design/yoji-agentic-workspace.md)
+- **manga speed lines**: [Impact Frames asset](topics/gamedev/impact-frames-ue5-asset.md)
 - **masked characters**: [Lens focal length guide](topics/ai/lens-focal-length-guide.md)
 - **metallic gold and rose gold**: [ARC 3D art dataset](topics/design/arc-3d-art-dataset.md)
 - **minimal dark sidebar filters**: [Flat Finder map](topics/design/flat-finder-map.md)
@@ -426,6 +430,7 @@ _From 166 entries, 84 with style notes. Rebuilt on every filing._
 - [Prompt history UI](topics/design/prompt-history-branch-ui.md) (`style-ref`): a prompt history where every edit becomes a branch instead of overwriting the last answer
 - [Open model agent stack](topics/ai/open-model-agent-stack.md) (`tool`): an all open-source coding agent setup that logs every trace so it can be distilled into a model later
 - [Instagram reel](inbox/2026-12-05-133526-instagram-reel-dgju1t.md) (`style-ref`): unknown yet
+- [Impact Frames asset](topics/gamedev/impact-frames-ue5-asset.md) (`asset-source`): anime-style impact frames that make attacks in a fighting game land harder
 - [GitHub CD-ROM ad](topics/business/github-cd-rom-ad.md) (`style-ref`): a deadpan joke brand ad, a good reference for funny short promo edits
 - [Easel artifacts app](topics/ai/easel-artifacts-app.md) (`tool`): an open, model-agnostic stand-in for Claude artifacts that works with any agent
 - [Pixelcore pixel skill](topics/gamedev/pixelcore-pixel-skill.md) (`tool`): agent skill that builds live pixel-art animations and games in the browser
