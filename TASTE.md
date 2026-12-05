@@ -116,10 +116,10 @@ _From 167 entries, 85 with style notes. Rebuilt on every filing._
 
 - `library`: 7
 - `asset-source`: 4
-- `style-ref`: 23
+- `style-ref`: 22
 - `website-ref`: 6
 - `game-ref`: 4
-- `tool`: 27
+- `tool`: 28
 - `technique`: 33
 - `advice`: 7
 - `idea`: 3
@@ -130,7 +130,7 @@ _From 167 entries, 85 with style notes. Rebuilt on every filing._
 
 ### Top tags
 
-#own-project (42), #agents (32), #inspiration (31), #to-try (30), #open-source (27), #ui (21), #claude (20), #visual-design (19), #reference (18), #desktop-app (17), #browser-game (14), #mcp (13), #pxlvzn (12), #workflow (12), #3d-character (11), #vfx (11), #blender (10), #revolio-labs (10), #video-generation (10), #pixel-art (9)
+#own-project (42), #agents (32), #inspiration (31), #to-try (30), #open-source (27), #ui (21), #claude (20), #visual-design (19), #reference (18), #desktop-app (17), #browser-game (14), #mcp (13), #pxlvzn (12), #workflow (12), #3d-character (11), #blender (11), #vfx (11), #revolio-labs (10), #video-generation (10), #pixel-art (9)
 
 ### Style notes and where they come from
 
@@ -429,7 +429,7 @@ _From 167 entries, 85 with style notes. Rebuilt on every filing._
 
 - [Prompt history UI](topics/design/prompt-history-branch-ui.md) (`style-ref`): a prompt history where every edit becomes a branch instead of overwriting the last answer
 - [Open model agent stack](topics/ai/open-model-agent-stack.md) (`tool`): an all open-source coding agent setup that logs every trace so it can be distilled into a model later
-- [Instagram reel](inbox/2026-12-05-133526-instagram-reel-dgju1t.md) (`style-ref`): unknown yet
+- [MHFRT lip sync addon](topics/animation/mhfrt-lip-sync-addon.md) (`tool`): automatic lip sync from a voice file for talking characters in Blender
 - [Impact Frames asset](topics/gamedev/impact-frames-ue5-asset.md) (`asset-source`): anime-style impact frames that make attacks in a fighting game land harder
 - [GitHub CD-ROM ad](topics/business/github-cd-rom-ad.md) (`style-ref`): a deadpan joke brand ad, a good reference for funny short promo edits
 - [Easel artifacts app](topics/ai/easel-artifacts-app.md) (`tool`): an open, model-agnostic stand-in for Claude artifacts that works with any agent

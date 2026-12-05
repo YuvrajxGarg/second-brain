@@ -96,9 +96,8 @@ design        ███ 25
 tech          ███ 25
 revolio       ██ 16
 video-editing ██ 16
-animation     █ 12
+animation     ██ 13
 business      █ 3
-inbox         █ 1
 productivity  █ 1
 learning      █ 1
 health        █ 1
@@ -110,10 +109,10 @@ life          █ 1
 ```
 library       █ 7
 asset-source  █ 4
-style-ref     ███ 23
+style-ref     ███ 22
 website-ref   █ 6
 game-ref      █ 4
-tool          ███ 27
+tool          ███ 28
 technique     ████ 33
 advice        █ 7
 idea          █ 3

@@ -30,3 +30,4 @@ I said in a game.
 - Related: [[line-art-mocap-workflow]] (another mocap animation workflow)
 - [[cascadeur-2026-3-release]]: mocap and retargeting tool
 - [[claude-blender-samurai-build]]: Blender rig to retarget onto
+- [[mhfrt-lip-sync-addon]]: both rigging, blender

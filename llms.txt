@@ -26,7 +26,7 @@ Read TASTE.md first for the gist, then the catalog for what you need. Live graph
 
 - [Prompt history UI](https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/topics/design/prompt-history-branch-ui.md): `style-ref` · design · a prompt history where every edit becomes a branch instead of overwriting the last answer
 - [Open model agent stack](https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/topics/ai/open-model-agent-stack.md): `tool` · ai · an all open-source coding agent setup that logs every trace so it can be distilled into a model later
-- [Instagram reel](https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/inbox/2026-12-05-133526-instagram-reel-dgju1t.md): `style-ref` · inbox · unknown yet
+- [MHFRT lip sync addon](https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/topics/animation/mhfrt-lip-sync-addon.md): `tool` · animation · automatic lip sync from a voice file for talking characters in Blender
 - [Impact Frames asset](https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/topics/gamedev/impact-frames-ue5-asset.md): `asset-source` · gamedev · anime-style impact frames that make attacks in a fighting game land harder
 - [GitHub CD-ROM ad](https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/topics/business/github-cd-rom-ad.md): `style-ref` · business · a deadpan joke brand ad, a good reference for funny short promo edits
 - [Easel artifacts app](https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/topics/ai/easel-artifacts-app.md): `tool` · ai · an open, model-agnostic stand-in for Claude artifacts that works with any agent
