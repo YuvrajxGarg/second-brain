@@ -110,13 +110,13 @@ _Last curated: 2026-11-15 (added pixel art in 3D: gaussian splat dioramas and sp
 
 ## Evidence (generated)
 
-_From 164 entries, 83 with style notes. Rebuilt on every filing._
+_From 165 entries, 83 with style notes. Rebuilt on every filing._
 
 ### What he saves, by kind
 
 - `library`: 7
 - `asset-source`: 3
-- `style-ref`: 21
+- `style-ref`: 22
 - `website-ref`: 6
 - `game-ref`: 4
 - `tool`: 27
@@ -420,6 +420,7 @@ _From 164 entries, 83 with style notes. Rebuilt on every filing._
 ### Every reference with his reason
 
 - [Open model agent stack](topics/ai/open-model-agent-stack.md) (`tool`): an all open-source coding agent setup that logs every trace so it can be distilled into a model later
+- [Instagram reel](inbox/2026-12-05-133526-instagram-reel-dgju1t.md) (`style-ref`): unknown yet
 - [GitHub CD-ROM ad](topics/business/github-cd-rom-ad.md) (`style-ref`): a deadpan joke brand ad, a good reference for funny short promo edits
 - [Easel artifacts app](topics/ai/easel-artifacts-app.md) (`tool`): an open, model-agnostic stand-in for Claude artifacts that works with any agent
 - [Pixelcore pixel skill](topics/gamedev/pixelcore-pixel-skill.md) (`tool`): agent skill that builds live pixel-art animations and games in the browser

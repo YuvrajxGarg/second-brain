@@ -25,6 +25,7 @@ Read TASTE.md first for the gist, then the catalog for what you need. Live graph
 ## Notes
 
 - [Open model agent stack](https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/topics/ai/open-model-agent-stack.md): `tool` · ai · an all open-source coding agent setup that logs every trace so it can be distilled into a model later
+- [Instagram reel](https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/inbox/2026-12-05-133526-instagram-reel-dgju1t.md): `style-ref` · inbox · unknown yet
 - [GitHub CD-ROM ad](https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/topics/business/github-cd-rom-ad.md): `style-ref` · business · a deadpan joke brand ad, a good reference for funny short promo edits
 - [Easel artifacts app](https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/topics/ai/easel-artifacts-app.md): `tool` · ai · an open, model-agnostic stand-in for Claude artifacts that works with any agent
 - [Agent harness roadmap](https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/topics/ai/agent-harness-roadmap.md): `technique` · ai · what to learn, in order, to build agent harnesses
