@@ -31,3 +31,4 @@ try w this link in a new thread'
 - [[unity-bodycam-ik-hands]]: IK-driven arms and hands
 - [[ai-tween-paint-harness]]: AI helping with animation work
 - [[cascadeur-2026-3-release]]: rigging and IK tool
+- [[godot-foot-ik-als]]: both rigging

@@ -110,7 +110,7 @@ _Last curated: 2026-11-15 (added pixel art in 3D: gaussian splat dioramas and sp
 
 ## Evidence (generated)
 
-_From 175 entries, 93 with style notes. Rebuilt on every filing._
+_From 176 entries, 94 with style notes. Rebuilt on every filing._
 
 ### What he saves, by kind
 
@@ -120,7 +120,7 @@ _From 175 entries, 93 with style notes. Rebuilt on every filing._
 - `website-ref`: 6
 - `game-ref`: 4
 - `tool`: 30
-- `technique`: 39
+- `technique`: 40
 - `advice`: 7
 - `idea`: 3
 - `thought`: 3
@@ -172,6 +172,7 @@ _From 175 entries, 93 with style notes. Rebuilt on every filing._
 - **bottle green and marigold yellow**: [Sharma Sweets 3D style](topics/gamedev/sharma-sweets-3d-shopfront.md)
 - **bright multicolour on charcoal**: [Neural network data viz](topics/design/neural-network-data-viz.md)
 - **bright sunny skatepark palette**: [Shopify skate game](topics/gamedev/shopify-bfcm-skate-game.md)
+- **brown ramp**: [Godot foot IK](topics/gamedev/godot-foot-ik-als.md)
 - **card grid of page previews**: [Easel artifacts app](topics/ai/easel-artifacts-app.md)
 - **caricature character big head**: [Sharma Sweets 3D style](topics/gamedev/sharma-sweets-3d-shopfront.md)
 - **caricature indian characters**: [Munde Mode game](topics/revolio/munde-mode-game.md)
@@ -278,6 +279,7 @@ _From 175 entries, 93 with style notes. Rebuilt on every filing._
 - **green screen studio capture**: [4DGS video test](topics/video-editing/4dgs-single-video-test.md)
 - **grey clay mannequin**: [AC9 Cloth Sim agent](topics/gamedev/ac9-cloth-sim-agent.md)
 - **grey grid test level**: [LiquiGen blood flipbooks](topics/gamedev/liquigen-blood-flipbooks.md)
+- **grey prototype level**: [Godot foot IK](topics/gamedev/godot-foot-ik-als.md)
 - **grid of category cards with counts**: [Tabworthy site directory](topics/tech/tabworthy-site-directory.md)
 - **gritty scarred skin detail**: [MetaHuman Maker addon](topics/gamedev/metahuman-maker-agent-addon.md)
 - **grounded contact shadows**: [LTX compositing API](topics/video-editing/ltx-ai-compositing-api.md)
@@ -453,6 +455,7 @@ _From 175 entries, 93 with style notes. Rebuilt on every filing._
 - **wobbly hand-drawn black line art**: [Line art mocap workflow](topics/animation/line-art-mocap-workflow.md)
 - **wooden sign hud**: [Claude Code reactive theme](topics/ai/claude-code-reactive-theme.md)
 - **yellow accent**: [SLANGDAQ game](topics/revolio/slangdaq-game.md)
+- **yellow crash test dummy character**: [Godot foot IK](topics/gamedev/godot-foot-ik-als.md)
 
 ### Every reference with his reason
 
