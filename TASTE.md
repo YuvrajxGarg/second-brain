@@ -110,7 +110,7 @@ _Last curated: 2026-11-15 (added pixel art in 3D: gaussian splat dioramas and sp
 
 ## Evidence (generated)
 
-_From 168 entries, 86 with style notes. Rebuilt on every filing._
+_From 169 entries, 87 with style notes. Rebuilt on every filing._
 
 ### What he saves, by kind
 
@@ -120,7 +120,7 @@ _From 168 entries, 86 with style notes. Rebuilt on every filing._
 - `website-ref`: 6
 - `game-ref`: 4
 - `tool`: 28
-- `technique`: 34
+- `technique`: 35
 - `advice`: 7
 - `idea`: 3
 - `thought`: 3
@@ -130,7 +130,7 @@ _From 168 entries, 86 with style notes. Rebuilt on every filing._
 
 ### Top tags
 
-#own-project (42), #agents (32), #inspiration (31), #to-try (30), #open-source (27), #ui (21), #claude (20), #visual-design (19), #reference (18), #desktop-app (17), #browser-game (14), #mcp (14), #blender (12), #pxlvzn (12), #workflow (12), #3d-character (11), #vfx (11), #revolio-labs (10), #video-generation (10), #pixel-art (9)
+#own-project (42), #agents (32), #inspiration (31), #to-try (30), #open-source (28), #claude (21), #ui (21), #visual-design (19), #reference (18), #desktop-app (17), #browser-game (14), #mcp (14), #blender (13), #3d-character (12), #pxlvzn (12), #workflow (12), #vfx (11), #revolio-labs (10), #video-generation (10), #pixel-art (9)
 
 ### Style notes and where they come from
 
@@ -160,6 +160,7 @@ _From 168 entries, 86 with style notes. Rebuilt on every filing._
 - **black minimal landing page**: [TapMac trackpad app](topics/design/tapmac-trackpad-app.md)
 - **black stage**: [TV Stack toy](topics/gamedev/tv-stack-music-toy.md)
 - **blocky segmented mannequins**: [Toyxyz retarget add-on](topics/animation/toyxyz-blender-retargeter.md)
+- **blue off-shoulder sweatshirt**: [AC9 Cloth Sim agent](topics/gamedev/ac9-cloth-sim-agent.md)
 - **blue primary button**: [DIT offload checker](topics/video-editing/dit-offload-checker-idea.md)
 - **bodycam first person view**: [Unity bodycam hands](topics/animation/unity-bodycam-ik-hands.md)
 - **bold display type**: [Punchline party game](topics/gamedev/punchline-party-game.md)
@@ -269,6 +270,7 @@ _From 168 entries, 86 with style notes. Rebuilt on every filing._
 - **green and red on charcoal**: [Agent test visualiser](topics/design/agent-test-run-visualiser.md)
 - **green checkmark accents**: [Daily habits card](topics/design/daily-habits-card-ui.md)
 - **green screen studio capture**: [4DGS video test](topics/video-editing/4dgs-single-video-test.md)
+- **grey clay mannequin**: [AC9 Cloth Sim agent](topics/gamedev/ac9-cloth-sim-agent.md)
 - **grid of category cards with counts**: [Tabworthy site directory](topics/tech/tabworthy-site-directory.md)
 - **gritty scarred skin detail**: [MetaHuman Maker addon](topics/gamedev/metahuman-maker-agent-addon.md)
 - **grounded contact shadows**: [LTX compositing API](topics/video-editing/ltx-ai-compositing-api.md)
@@ -382,6 +384,7 @@ _From 168 entries, 86 with style notes. Rebuilt on every filing._
 - **soft inner-shadow buttons**: [Glowing orb nav](topics/revolio/glowing-orb-nav-bar.md)
 - **soft serif headline**: [Blooming flowers site](topics/animation/mohamed-siddique-flower-site.md)
 - **soft shadow cards**: [Agent issue stack](topics/design/agent-issue-stack-component.md)
+- **soft studio render**: [AC9 Cloth Sim agent](topics/gamedev/ac9-cloth-sim-agent.md)
 - **soft tinted paper shadows**: [Papercraft agent skill](topics/gamedev/papercraft-agent-skill.md)
 - **splat performer in blender viewport**: [4DGS video test](topics/video-editing/4dgs-single-video-test.md)
 - **spray paint type**: [Bonk Court game](topics/gamedev/bonk-court-game.md)

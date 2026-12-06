@@ -40,3 +40,4 @@ https://x.com/semichenkko/status/2125295328861511851?a=vWyTF9Ih9JEiL4LxHR8&s=20
 - [[cascadeur-2026-3-release]]: AI-assisted character animation tool saved the same day
 - [[hollow-warden-blender-repos]]: Claude Code character pipeline in Blender
 - [[blender-mcp-vs-cli]]: Claude scripting Blender with Python
+- [[ac9-cloth-sim-agent]]: both 3d-character, blender

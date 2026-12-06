@@ -25,6 +25,7 @@ Read TASTE.md first for the gist, then the catalog for what you need. Live graph
 ## Notes
 
 - [Blender MCP vs CLI](https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/topics/ai/blender-mcp-vs-cli.md): `technique` · ai · Claude building a full 3D scene in Blender two ways (MCP vs CLI with bpy scripts), with the full prompt to reuse
+- [AC9 Cloth Sim agent](https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/topics/gamedev/ac9-cloth-sim-agent.md): `technique` · gamedev · Claude running a Blender cloth sim to dress an AI-generated character, using the free AC9 Cloth Sim addon
 - [Prompt history UI](https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/topics/design/prompt-history-branch-ui.md): `style-ref` · design · a prompt history where every edit becomes a branch instead of overwriting the last answer
 - [Open model agent stack](https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/topics/ai/open-model-agent-stack.md): `tool` · ai · an all open-source coding agent setup that logs every trace so it can be distilled into a model later
 - [MHFRT lip sync addon](https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/topics/animation/mhfrt-lip-sync-addon.md): `tool` · animation · automatic lip sync from a voice file for talking characters in Blender

@@ -25,3 +25,4 @@ https://x.com/djhuang322/status/2127491200546381920
 - [[unreal-november-learning]]: stylized MetaHumans to dress
 - [[terzi-photo-to-garments]]: garment photo to 3D, both research
 - [[proteus-clothed-human-dataset]]: research on clothed 3D characters
+- [[ac9-cloth-sim-agent]]: both cloth-sim, 3d-character
