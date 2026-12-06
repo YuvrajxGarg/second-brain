@@ -73,7 +73,7 @@
   // remembered UI choices (collapsed panels, toggles); per browser
   const UI_KEY = "sb-ui";
   const ui = (() => {
-    const def = { collapsed: { topics: isMobile(), filters: true, controls: isMobile() }, signals: !reduceMotion, labels: true, hud: true };
+    const def = { collapsed: { topics: isMobile(), filters: true, refine: true, controls: isMobile() }, signals: !reduceMotion, labels: true, hud: true };
     try { const v = JSON.parse(localStorage.getItem(UI_KEY) || "null"); return v ? { ...def, ...v, collapsed: { ...def.collapsed, ...(v.collapsed || {}) } } : def; } catch { return def; }
   })();
   const saveUi = () => { try { localStorage.setItem(UI_KEY, JSON.stringify(ui)); } catch {} };
@@ -109,6 +109,13 @@
     return out;
   }
   let showSignals = ui.signals, showLabels = ui.labels, showQuality = !!ui.quality;
+  // graph view upgrade (2026-12-06): cluster-by-topic toggle, size by importance,
+  // semantic zoom, filter chips + time slider, hover preview cards
+  let clustered = !!ui.cluster, sizeImp = ui.sizeImp !== false, clusterA = clustered ? 1 : 0;
+  const clusterC = new Map(); // topic -> island centre (cluster mode)
+  const filt = { kinds: new Set(), tags: new Set(), since: null, until: null };
+  let filterTopics = null;    // topics that still have a note passing the filters
+  let zoomLevel = 1;          // 0 far (hubs) · 1 mid (short titles) · 2 near (thumbnails)
   let introStart = 0;
   let mouse = { x: -1, y: -1, inside: false };
   const signals = [];
@@ -143,10 +150,23 @@
     }
   }
 
-  const radius = (n) => look.nodeSize * (
-    n.kind === "topic" ? 6 + Math.sqrt(n.count) * 1.6 :
-    n.kind === "note" ? 3.6 + Math.min(4, Math.sqrt(n.deg) * 0.55) :
-    1.7 + Math.sqrt(n.count) * 0.9);
+  // Importance: [[slug]] links in and out count most, then tags, things he made, and
+  // recent activity (new notes, project logs, playtests). Hubs get big, orphans hollow.
+  const DAY = 86400000;
+  const daysAgo = (d) => (Date.now() - Date.parse(d || "2000-01-01")) / DAY;
+  function importance(n) {
+    if (n.kind === "topic") return n.count + 2 * (n.recent || 0);
+    if (n.kind !== "note") return n.count || 1;
+    const lk = new Set([...(n.related || []), ...(n.backlinks || [])]).size;
+    n.links = lk;
+    return lk * 1.6 + (n.tags || []).length * 0.25 +
+      (n.noteKind === "project" || n.noteKind === "org" ? 2 : 0) + (n.vault ? 1 : 0) + (n.playtests ? 1.5 : 0) +
+      (daysAgo(n.added) < 14 ? 1 : 0);
+  }
+  const radius = (n) => { n.imp = importance(n); return look.nodeSize * (
+    n.kind === "topic" ? 6 + Math.sqrt(n.count) * 1.6 + (sizeImp ? Math.min(6, Math.sqrt(n.recent || 0) * 1.4) : 0) :
+    n.kind === "note" ? (sizeImp ? 2.6 + Math.min(8, Math.sqrt(n.imp) * 1.55) : 3.6 + Math.min(4, Math.sqrt(n.deg) * 0.55)) :
+    1.7 + Math.sqrt(n.count) * 0.9); };
 
   // ---------- data ----------
   async function load() {
@@ -170,6 +190,7 @@
       const a = (i / topics.length) * Math.PI * 2 - Math.PI / 2;
       t.x = Math.cos(a) * R * 0.7; t.y = Math.sin(a) * R * 0.7;
     });
+    for (const t of topics) t.recent = nodes.filter((m) => m.kind === "note" && m.topic === t.topic && daysAgo(m.added) < 14).length;
     for (const n of nodes) {
       n.orphan = n.kind === "note" && !(n.related || []).length && !(n.backlinks || []).length;
       n.deg = adj.get(n.id).size;
@@ -187,6 +208,8 @@
       }
       n.search = [n.label, n.kind === "note" ? n.tags.join(" ") + " " + n.topic + " " + n.type + " " + (n.noteKind || "") + " " + (n.why || "") + " " + (n.style || []).join(" ") + " " + (n.body || "") : ""].join(" ").toLowerCase();
     }
+    markHubs();
+    for (const n of nodes) if (n.kind === "note") n.thumb = thumbOf(n);
     // stagger the bloom from the centre outwards
     const maxD = Math.max(1, ...nodes.map((n) => Math.hypot(n.x, n.y)));
     for (const n of nodes) n.delay = (Math.hypot(n.x, n.y) / maxD) * 700 + (n.kind === "topic" ? 0 : 120) + Math.random() * 200;
@@ -225,9 +248,53 @@
     sim.alpha(0.12).restart();
   }
 
+  // Cluster mode: every topic gets an island on a ring, sized by its note count.
+  function layoutIslands() {
+    clusterC.clear();
+    const ts = nodes.filter((n) => n.kind === "topic" && !n.deleted).sort((a, b) => b.count - a.count);
+    const rad = (t) => (70 + Math.sqrt(t.count) * 34) * look.spread;
+    const gap = 110 * look.spread;
+    const circ = ts.reduce((s, t) => s + rad(t) * 2 + gap, 0);
+    const R = Math.max(220, circ / (2 * Math.PI));
+    let a = -Math.PI / 2;
+    for (const t of ts) {
+      const half = (rad(t) + gap / 2) / R;
+      a += half;
+      clusterC.set(t.topic, { x: Math.cos(a) * R, y: Math.sin(a) * R });
+      a += half;
+    }
+  }
+  function anchorOf(d) {
+    if (d.kind === "tag") {
+      // tags sit between the islands of the notes that use them
+      let x = 0, y = 0, c = 0;
+      for (const m of adj.get(d.id) || []) { const p = clusterC.get(byId.get(m)?.topic); if (p) { x += p.x; y += p.y; c++; } }
+      return c ? { x: x / c, y: y / c } : { x: 0, y: 0 };
+    }
+    return clusterC.get(d.topic) || { x: 0, y: 0 };
+  }
   function applyForces(kick = true) {
     if (!sim) return;
     const sp = look.spread;
+    if (clustered) {
+      layoutIslands();
+      // small topics hold their few notes tighter, so islands stay round
+      const tc = (d) => byId.get("t:" + d.topic)?.count || 1;
+      const sx = (d) => (d.kind === "topic" ? 0.5 : d.kind === "note" ? 0.18 + 0.4 / Math.sqrt(tc(d)) : 0.05) * look.gravity;
+      sim.force("x").x((d) => anchorOf(d).x).strength(sx);
+      sim.force("y").y((d) => anchorOf(d).y).strength(sx);
+      sim.force("link").strength((l) => {
+        const s = l.source, t = l.target, cross = s.topic && t.topic && s.topic !== t.topic;
+        return l.kind === "topic" ? 0.35 : l.kind === "wiki" ? (cross ? 0.01 : 0.2) : 0.03;
+      });
+      sim.force("link").distance((l) => (l.kind === "topic" ? 45 : l.kind === "wiki" ? 80 : 110) * sp);
+      sim.force("charge").strength((d) => (d.kind === "topic" ? -140 : d.kind === "note" ? -150 : -50) * sp * sp).distanceMax(400 * sp);
+      sim.force("collide").radius((d) => d.r + (d.kind === "tag" ? 6 : 12));
+      if (kick) sim.alpha(0.8).restart();
+      return;
+    }
+    sim.force("x").x(0); sim.force("y").y(0);
+    sim.force("link").strength((l) => (l.kind === "tag" ? 0.35 : l.kind === "wiki" ? 0.2 : 0.28));
     sim.force("link").distance((l) => (l.kind === "topic" ? 180 : l.kind === "wiki" ? 130 : 100) * sp);
     sim.force("charge").strength((d) => (d.kind === "topic" ? -1200 : d.kind === "note" ? -460 : -200) * sp * sp).distanceMax(1100 * sp);
     sim.force("collide").radius((d) => d.r + (d.kind === "tag" ? 10 : 18));
@@ -307,10 +374,18 @@
     // a note's focus also lights its topic siblings faintly via tags: keep it tight, 1 hop
     return s;
   }
+  const filtering = () => filt.kinds.size || filt.tags.size || filt.since || filt.until;
+  function passes(n) {
+    if (filt.kinds.size && !filt.kinds.has(n.noteKind || "other")) return false;
+    if (filt.tags.size && !(n.tags || []).some((t) => filt.tags.has(t))) return false;
+    if (filt.since && (n.added || "") < filt.since) return false;
+    if (filt.until && (n.added || "") > filt.until) return false;
+    return true;
+  }
   function visible(n) {
     if (n.deleted) return false;
-    if (n.kind === "note") return !hiddenTopics.has(n.topic) && !hiddenGroups.has(groupOf(n));
-    if (n.kind === "topic") return !hiddenTopics.has(n.topic);
+    if (n.kind === "note") return !hiddenTopics.has(n.topic) && !hiddenGroups.has(groupOf(n)) && passes(n);
+    if (n.kind === "topic") return !hiddenTopics.has(n.topic) && (!filterTopics || filterTopics.has(n.topic));
     for (const m of adj.get(n.id)) { const x = byId.get(m); if (x.kind === "note" && visible(x)) return true; }
     return false;
   }
@@ -322,6 +397,10 @@
     const tIntro = now - introStart;
     const F = focusSet();
     const k = transform.k;
+    zoomLevel = k < 0.6 ? 0 : k < 1.6 ? 1 : 2;
+    // semantic zoom: far out, only topic hubs and the most-linked notes stay bright
+    const far = clamp((0.62 - k) / 0.22, 0, 1);
+    clusterA += ((clustered ? 1 : 0) - clusterA) * Math.min(1, dt * 0.004);
 
     ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
     ctx.fillStyle = look.bg;
@@ -334,6 +413,7 @@
       let target = n.deleted ? 0 : vis ? 1 : 0.035;
       if (vis && F) target = F.has(n.id) ? 1 : 0.1;
       if (vis && searchSet) target = searchSet.has(n.id) ? 1 : Math.min(target, 0.12);
+      if (vis && far && !F && !searchSet && n.kind !== "topic") target *= 1 - far * (n.kind === "tag" ? 0.85 : n.hub ? 0 : 0.55);
       n.a += (target - n.a) * Math.min(1, dt * 0.012);
       const hot = n.id === hoverId || n.id === selectedId || (searchSet && searchSet.has(n.id)) ? 1 : F && F.has(n.id) ? 0.45 : 0;
       n.h += (hot - n.h) * Math.min(1, dt * 0.012);
@@ -347,6 +427,8 @@
     ctx.save();
     ctx.translate(transform.x, transform.y);
     ctx.scale(k, k);
+
+    if (clusterA > 0.02) drawIslands(k, now);
 
     // links
     const hair = (0.75 / k) * look.lineWidth;
@@ -382,7 +464,8 @@
     for (const n of nodes) {
       if (n.p <= 0 || n.a < 0.02 || n.kind === "tag") continue;
       if (!look.glow) break;
-      const gs = (n.r * (n.kind === "topic" ? 9 : 6)) * (1 + n.h * 0.8) * look.glow;
+      if (sizeImp && n.orphan && n.h < 0.2) continue;
+      const gs = (n.r * (n.kind === "topic" ? 9 : n.hub && sizeImp ? 7.5 : 6)) * (1 + n.h * 0.8) * look.glow;
       ctx.globalAlpha = n.a * (0.55 + 0.25 * Math.sin(now * 0.002 + n.phase)) * n.p;
       ctx.drawImage(glow(n.color), n.dx - gs / 2, n.dy - gs / 2, gs, gs);
     }
@@ -394,10 +477,29 @@
       if (n.kind === "tag") {
         ctx.fillStyle = n.h > 0.3 ? "#ffffff" : "rgba(220,220,220,0.85)";
         ctx.beginPath(); ctx.arc(n.dx, n.dy, r, 0, 6.2832); ctx.fill();
+      } else if (sizeImp && n.orphan) {
+        // orphans (no [[links]] in or out): hollow, dashed, drifting on their own
+        ctx.strokeStyle = n.color; ctx.lineWidth = 1.2 / k;
+        ctx.setLineDash([2.5 / k, 2 / k]); ctx.lineDashOffset = -now * 0.004 / k;
+        ctx.fillStyle = hexA(n.color, 0.12);
+        shapePath(n.dx, n.dy, r, look.shape);
+        ctx.fill(); ctx.stroke();
+        ctx.setLineDash([]); ctx.lineDashOffset = 0;
       } else {
         ctx.fillStyle = n.color;
         shapePath(n.dx, n.dy, r, look.shape);
         ctx.fill();
+        if (n.hub && sizeImp) {
+          // hubs: a slow orbit with one satellite per few links
+          const o = r + 5 + Math.min(10, n.links), sats = Math.min(4, Math.max(1, Math.round(n.links / 3)));
+          ctx.strokeStyle = hexA(n.color, 0.28); ctx.lineWidth = 0.8 / k;
+          ctx.beginPath(); ctx.arc(n.dx, n.dy, o, 0, 6.2832); ctx.stroke();
+          ctx.fillStyle = n.color;
+          for (let i = 0; i < sats; i++) {
+            const a = now * 0.0006 * (1 + (n.phase % 1) * 0.6) + n.phase + (i * 6.2832) / sats, ss = 1.6 / Math.sqrt(k) + 0.6;
+            ctx.fillRect(n.dx + Math.cos(a) * o - ss / 2, n.dy + Math.sin(a) * o - ss / 2, ss, ss);
+          }
+        }
         if (n.kind === "topic") {
           const o = r + 4 + Math.sin(now * 0.0025 + n.phase) * 1.2;
           ctx.strokeStyle = hexA(n.color, 0.7);
@@ -437,6 +539,49 @@
 
     if (showLabels) drawLabels(now, F);
     requestAnimationFrame(frame);
+  }
+
+  // ---------- islands (cluster mode) ----------
+  function hull(pts) {
+    pts.sort((a, b) => a[0] - b[0] || a[1] - b[1]);
+    const cr = (o, a, b) => (a[0] - o[0]) * (b[1] - o[1]) - (a[1] - o[1]) * (b[0] - o[0]);
+    const lo = [], up = [];
+    for (const p of pts) { while (lo.length >= 2 && cr(lo[lo.length - 2], lo[lo.length - 1], p) <= 0) lo.pop(); lo.push(p); }
+    for (let i = pts.length - 1; i >= 0; i--) { const p = pts[i]; while (up.length >= 2 && cr(up[up.length - 2], up[up.length - 1], p) <= 0) up.pop(); up.push(p); }
+    up.pop(); lo.pop();
+    return lo.concat(up);
+  }
+  function drawIslands(k, now) {
+    const groups = new Map();
+    for (const n of nodes) {
+      if (n.kind === "tag" || n.a < 0.25 || n.p < 0.5) continue;
+      if (!groups.has(n.topic)) groups.set(n.topic, []);
+      const pad = n.r + 16, g = groups.get(n.topic);
+      for (let i = 0; i < 10; i++) { const a = (i / 10) * 6.2832; g.push([n.dx + Math.cos(a) * pad, n.dy + Math.sin(a) * pad]); }
+    }
+    for (const [topic, pts] of groups) {
+      const t = byId.get("t:" + topic);
+      if (!t || pts.length < 3) continue;
+      const h = hull(pts);
+      if (h.length < 3) continue;
+      // smooth blob through the hull's edge midpoints
+      ctx.beginPath();
+      const mid = (i) => { const a = h[i % h.length], b = h[(i + 1) % h.length]; return [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2]; };
+      let m = mid(h.length - 1);
+      ctx.moveTo(m[0], m[1]);
+      for (let i = 0; i < h.length; i++) { m = mid(i); ctx.quadraticCurveTo(h[i][0], h[i][1], m[0], m[1]); }
+      ctx.closePath();
+      const hot = hoverId === t.id || selectedId === t.id;
+      ctx.globalAlpha = clusterA * Math.max(0.35, t.a);
+      ctx.fillStyle = hexA(t.color, hot ? 0.09 : 0.045);
+      ctx.fill();
+      ctx.strokeStyle = hexA(t.color, hot ? 0.6 : 0.3);
+      ctx.lineWidth = 1 / k;
+      ctx.setLineDash([6 / k, 5 / k]); ctx.lineDashOffset = -now * 0.006 / k;
+      ctx.stroke();
+      ctx.setLineDash([]); ctx.lineDashOffset = 0;
+    }
+    ctx.globalAlpha = 1;
   }
 
   // Link Doctor overlay: green = strong link, amber = ok, red = weak (see LINKS.md)
@@ -538,6 +683,7 @@
       const rr = n.r * k + 2;
       placed.push({ x: n.dx * k + transform.x - rr, y: n.dy * k + transform.y - rr, w: rr * 2, h: rr * 2, node: n.id, dot: n.kind === "tag" });
     }
+    if (zoomLevel === 2) drawThumbs(k, placed);
     const primary = hoverId || selectedId;
     ctx.textBaseline = "middle";
     for (const n of order) {
@@ -545,16 +691,18 @@
       const focused = n.h > 0.2;
       const show =
         focused || n.kind === "topic" ||
-        (n.kind === "note" && k > 1.1) ||
+        (n.kind === "note" && (zoomLevel >= 1 || n.hub)) ||
         (n.kind === "tag" && k > 2.6);
       if (!show) continue;
       const sx = n.dx * k + transform.x, sy = n.dy * k + transform.y;
       if (sx < -200 || sx > W + 50 || sy < -20 || sy > H + 20) continue;
 
       const big = n.kind === "topic";
-      const fs = (big ? 11 : n.kind === "note" ? 10.5 : 9.5) * look.labelSize;
+      const fs = (big ? (zoomLevel === 0 ? 13 : 11) : n.kind === "note" ? 10.5 : 9.5) * look.labelSize;
       const kick = n.kind === "topic" ? n.label.toUpperCase() : n.code;
-      const main = n.kind === "topic" ? pad(n.count, 2) : n.kind === "tag" ? n.label : trunc(n.label, isMobile() ? (focused ? 28 : 18) : focused ? 60 : 34);
+      // semantic zoom: short titles at mid zoom, full titles up close
+      const room = focused ? (isMobile() ? 28 : 60) : zoomLevel === 2 ? (isMobile() ? 18 : 34) : zoomLevel === 1 ? (isMobile() ? 12 : 16) : 22;
+      const main = n.kind === "topic" ? pad(n.count, 2) : n.kind === "tag" ? n.label : trunc(n.label, room);
       ctx.font = `${big ? 500 : 400} ${fs}px ${MONO}`;
       const kw = ctx.measureText(kick).width;
       const mw = ctx.measureText(main).width;
@@ -587,6 +735,49 @@
     ctx.globalAlpha = 1;
   }
 
+  // ---------- thumbnails (zoomed in) ----------
+  const IMG_RE = /!\[[^\]]*\]\((data\/media\/[^)\s]+\.(?:png|jpe?g|gif|webp|svg))\)/i;
+  function thumbOf(n) { const m = IMG_RE.exec(n.body || ""); return m ? m[1] : null; }
+  const imgCache = new Map();
+  function img(src) {
+    let im = imgCache.get(src);
+    if (!im) { im = new Image(); im.decoding = "async"; im.src = src; imgCache.set(src, im); }
+    return im;
+  }
+  function drawThumbs(k, placed) {
+    const z = clamp((k - 1.6) / 0.5, 0, 1); // fade in as you cross into close-up
+    let drawn = 0;
+    for (const n of nodes) {
+      if (n.kind !== "note" || !n.thumb || n.a < 0.3 || n.p < 0.8) continue;
+      const sx = n.dx * k + transform.x, sy = n.dy * k + transform.y;
+      if (sx < -80 || sx > W + 80 || sy < -80 || sy > H + 80) continue;
+      const im = img(n.thumb);
+      if (!im.complete || !im.naturalWidth) continue;
+      if (++drawn > 60) break;
+      const w = Math.min(96, 46 + (k - 1.6) * 30), h = Math.min(w * 0.75, w * (im.naturalHeight / im.naturalWidth));
+      const x = sx - w / 2, y = sy + n.r * k + 6;
+      ctx.globalAlpha = n.a * z;
+      ctx.fillStyle = look.bg; ctx.fillRect(x - 2, y - 2, w + 4, h + 4);
+      // cover-crop into the box
+      const ir = im.naturalWidth / im.naturalHeight, br = w / h;
+      let cw = im.naturalWidth, ch = im.naturalHeight, cx = 0, cy = 0;
+      if (ir > br) { cw = ch * br; cx = (im.naturalWidth - cw) / 2; } else { ch = cw / br; cy = (im.naturalHeight - ch) / 2; }
+      ctx.drawImage(im, cx, cy, cw, ch, x, y, w, h);
+      ctx.strokeStyle = hexA(n.color, 0.8); ctx.lineWidth = 1;
+      ctx.strokeRect(x - 0.5, y - 0.5, w + 1, h + 1);
+      placed.push({ x: x - 2, y: y - 2, w: w + 4, h: h + 4, node: n.id });
+    }
+    ctx.globalAlpha = 1;
+  }
+
+  // ---------- hubs ----------
+  // the most-linked notes stay visible and labelled when zoomed far out
+  function markHubs() {
+    const ns = nodes.filter((n) => n.kind === "note" && !n.deleted).sort((a, b) => b.imp - a.imp);
+    const cut = Math.max(6, Math.round(ns.length * 0.08));
+    ns.forEach((n, i) => { n.hub = i < cut && (n.links || 0) >= 3; n.rank = i; });
+  }
+
   // ---------- interaction ----------
   function worldAt(px, py) { return transform.invert([px, py]); }
   function nodeAt(px, py) {
@@ -614,18 +805,56 @@
     }
   }
 
-  function showTip(n, px, py) {
-    if (!n) { tip.hidden = true; return; }
-    let html;
-    if (n.kind === "note") html = `<span class="t-k">${esc(typeLabel(n).toUpperCase())}</span>${esc(n.topic.toUpperCase())} · ${esc(n.added)}`;
-    else if (n.kind === "tag") html = `<span class="t-k">TAG</span>${n.count} NOTE${n.count === 1 ? "" : "S"}`;
-    else html = `<span class="t-k">TOPIC</span>${n.count} NOTE${n.count === 1 ? "" : "S"}`;
-    tip.innerHTML = html;
-    tip.hidden = false;
-    tip.style.left = px + "px";
-    tip.style.top = py + "px";
+  // ---------- hover preview card ----------
+  // thumbnail, summary, tags and link count, so a note rarely needs opening
+  const peek = document.createElement("div");
+  peek.className = "peek mono"; peek.hidden = true;
+  document.body.appendChild(peek);
+  let peekId = null;
+  function summaryOf(n) {
+    const body = n.body || "";
+    const sec = /^## Summary[ \t]*\n([\s\S]*?)(?=^## |(?![\s\S]))/m.exec(body);
+    const text = (sec ? sec[1] : body)
+      .replace(/!\[[^\]]*\]\([^)]*\)/g, "")
+      .replace(/\[([^\]]+)\]\([^)]*\)/g, "$1")
+      .replace(/[*_`>#]/g, "")
+      .split(/\n\s*\n/).map((x) => x.replace(/\s+/g, " ").trim()).find((x) => x.length > 20) || "";
+    return trunc(text || n.why || "", 230);
   }
-
+  function peekHtml(n) {
+    if (n.kind === "note") {
+      const sum = n.peekSum ?? (n.peekSum = summaryOf(n));
+      const badge = n.orphan ? `<span class="pk-b orphan">ORPHAN · NO LINKS</span>` : n.hub ? `<span class="pk-b hub">HUB · ${n.links} LINKS</span>` : "";
+      return `<i class="pk-bar" style="background:${n.color}"></i>
+        ${n.thumb ? `<div class="pk-img"><img src="${esc(n.thumb)}" alt=""></div>` : ""}
+        <div class="pk-k"><span style="color:${n.color}">${esc(typeLabel(n).toUpperCase())}</span> · ${esc(n.topic.toUpperCase())} · ${esc(n.added || "")}</div>
+        <div class="pk-t">${esc(n.label)}</div>
+        ${n.why && n.why !== sum ? `<div class="pk-w">${esc(trunc(n.why, 120))}</div>` : ""}
+        ${sum ? `<div class="pk-s">${esc(sum)}</div>` : ""}
+        <div class="pk-tags">${(n.tags || []).map((t) => `<span>#${esc(t)}</span>`).join("")}</div>
+        <div class="pk-f">${badge}<span>${n.links || 0} LINK${n.links === 1 ? "" : "S"}</span><span>${n.status ? esc(n.status.toUpperCase()) : ""}</span><span class="pk-hint">CLICK TO OPEN</span></div>`;
+    }
+    if (n.kind === "topic") {
+      const top = nodes.filter((m) => m.kind === "note" && m.topic === n.topic && !m.deleted).sort((a, b) => b.imp - a.imp).slice(0, 4);
+      return `<i class="pk-bar" style="background:${n.color}"></i>
+        <div class="pk-k"><span style="color:${n.color}">TOPIC</span> · ${n.count} NOTES${n.recent ? ` · ${n.recent} THIS FORTNIGHT` : ""}</div>
+        <div class="pk-t">${esc(n.label)}</div>
+        <div class="pk-s">Most linked: ${top.map((m) => esc(m.label)).join(", ")}</div>`;
+    }
+    const top = [...adj.get(n.id)].map((id) => byId.get(id)).filter((m) => m && m.kind === "note").sort((a, b) => b.imp - a.imp).slice(0, 4);
+    return `<div class="pk-k">TAG · ${n.count} NOTE${n.count === 1 ? "" : "S"}</div><div class="pk-t">#${esc(n.label)}</div>
+      <div class="pk-s">${top.map((m) => esc(m.label)).join(", ")}</div>`;
+  }
+  function showTip(n, px, py) {
+    tip.hidden = true;
+    if (!n || (n.id === selectedId && panel.classList.contains("open"))) { peek.hidden = true; peekId = null; return; }
+    if (peekId !== n.id) { peek.innerHTML = peekHtml(n); peek.classList.toggle("small", n.kind === "tag"); peekId = n.id; }
+    peek.hidden = false;
+    const w = peek.offsetWidth, h = peek.offsetHeight;
+    const x = px + 18 + w > W - 8 ? px - 18 - w : px + 18;
+    const y = clamp(py + 18 + h > H - 8 ? py - 18 - h : py + 18, 8, H - h - 8);
+    peek.style.transform = `translate(${Math.max(8, x)}px, ${y}px)`;
+  }
   function setupInteraction() {
     zoom = d3.zoom()
       .scaleExtent([0.12, 6])
@@ -671,6 +900,8 @@
       updateCoords();
     });
     canvas.addEventListener("pointerleave", () => { setHover(null); showTip(null); mouse.inside = false; });
+    canvas.addEventListener("pointerdown", () => showTip(null));
+    canvas.addEventListener("wheel", () => showTip(null), { passive: true });
     canvas.addEventListener("click", (e) => {
       const n = nodeAt(e.clientX, e.clientY);
       if (n) go(n);
@@ -686,6 +917,8 @@
     $("b-signals").addEventListener("click", toggleSignals);
     $("b-labels").addEventListener("click", toggleLabels);
     $("b-quality").addEventListener("click", toggleQuality);
+    $("b-cluster").addEventListener("click", toggleCluster);
+    $("b-size").addEventListener("click", toggleSize);
     $("b-doctor").addEventListener("click", openDoctor);
     syncToggles();
     if (graph.linkHealth != null) $("doctor-n").textContent = graph.linkHealth;
@@ -711,6 +944,9 @@
       else if (e.key === "s" || e.key === "S") toggleSignals();
       else if (e.key === "l" || e.key === "L") toggleLabels();
       else if (e.key === "q" || e.key === "Q") toggleQuality();
+      else if (e.key === "g" || e.key === "G") toggleCluster();
+      else if (e.key === "z" || e.key === "Z") toggleSize();
+      else if (e.key === "f" || e.key === "F") toggleDock("refine");
       else if (e.key === "d" || e.key === "D") openDoctor();
       else if (e.key === "n" || e.key === "N") randomNote();
       else if (e.key === "h" || e.key === "H") toggleHud();
@@ -884,7 +1120,23 @@
     showQuality = !showQuality; ui.quality = showQuality; saveUi(); syncToggles(); sfx.play("toggle", showQuality);
     if (showQuality) toast(`LINK QUALITY · <span style="color:#5ae68c">strong</span> · <span style="color:#ffbe50">ok</span> · <span style="color:#ff5f6d">weak</span> · red rings = orphans`, 4500);
   }
-  function syncToggles() { $("b-signals").classList.toggle("on", showSignals); $("b-labels").classList.toggle("on", showLabels); $("b-quality").classList.toggle("on", showQuality); }
+  function syncToggles() {
+    $("b-signals").classList.toggle("on", showSignals); $("b-labels").classList.toggle("on", showLabels); $("b-quality").classList.toggle("on", showQuality);
+    $("b-cluster").classList.toggle("on", clustered); $("b-size").classList.toggle("on", sizeImp);
+  }
+  function toggleCluster() {
+    clustered = !clustered; ui.cluster = clustered; saveUi(); syncToggles(); sfx.play("toggle", clustered);
+    applyForces(true);
+    clearTimeout(toggleCluster.t);
+    toggleCluster.t = setTimeout(() => { if (!selectedId) fit(1200); }, 900);
+    toast(clustered ? "CLUSTER ON · notes gather on topic islands. G to switch back." : "CLUSTER OFF · back to the free layout.", 2600);
+  }
+  function toggleSize() {
+    sizeImp = !sizeImp; ui.sizeImp = sizeImp; saveUi(); syncToggles(); sfx.play("toggle", sizeImp);
+    for (const n of nodes) n.r = radius(n);
+    applyForces(true);
+    if (sizeImp) toast(`SIZE BY IMPORTANCE · links, activity and things you made make nodes bigger · orbits = hubs · hollow = orphans`, 4000);
+  }
 
   function randomNote() {
     const pool = nodes.filter((n) => n.kind === "note" && visible(n) && n.id !== selectedId);
@@ -902,6 +1154,8 @@
       ["/", "Search notes, tags and topics"], ["Esc", "Close the note or clear search"], ["N", "Open a random note"],
       ["R", "Reset the view"], ["T", "Collapse or expand topics"], ["H", "Hide or show all panels"],
       ["S", "Signals on or off"], ["L", "Labels on or off"], ["E", "Edit mode"],
+      ["G", "Cluster by topic on or off (islands)"], ["Z", "Size by importance on or off"], ["F", "Filters: kind, tag, date, time slider"],
+      ["Zoom", "Out: hubs only · mid: short titles · in: thumbnails"], ["Hover", "Preview card: picture, summary, tags"],
       ["Q", "Link quality colours"], ["D", "Link Doctor review"], ["Ctrl/⌘ K", "Command palette: jump anywhere"],
       ["C", "Customise the look"], ["X", "Shake the graph"], ["P", "Tour: hop between random notes"],
       ["I", "Save the view as an image"], ["M", "Sound on or off"],
@@ -916,7 +1170,8 @@
   function updateCoords() {
     const [x, y] = mouse.inside ? worldAt(mouse.x, mouse.y) : [0, 0];
     const f = (v) => (v < 0 ? "-" : " ") + Math.abs(v).toFixed(2).padStart(6, "0");
-    $("coords").textContent = `X${f(x)} · Y${f(y)} · Z ${transform.k.toFixed(2)}`;
+    const lv = transform.k < 0.6 ? "HUBS" : transform.k < 1.6 ? "TITLES" : "DETAIL";
+    $("coords").textContent = `X${f(x)} · Y${f(y)} · Z ${transform.k.toFixed(2)} · ${lv}`;
   }
 
   // ---------- camera ----------
@@ -1333,6 +1588,7 @@
         return `[${label || (t ? t.label : s)}](#/n/${encodeURIComponent(s.trim())})`;
       });
     n.search = [n.label, n.tags.join(" "), n.topic, n.type, n.noteKind || "", n.why || "", n.style.join(" "), n.body].join(" ").toLowerCase();
+    n.thumb = thumbOf(n); n.peekSum = undefined; peekId = null;
     scrambles.set(n.id, performance.now());
     renderGroups();
   }
@@ -2072,11 +2328,13 @@
     }).join("");
     $("filters-n").textContent = hiddenGroups.size ? `${GROUPS.length - hiddenGroups.size}/${GROUPS.length}` : "ALL";
   }
-  function afterFilter() {
-    renderLegend(); renderGroups();
+  function afterFilter(noFit) {
+    filterTopics = filtering() ? new Set(nodes.filter((n) => n.kind === "note" && !n.deleted && passes(n)).map((n) => n.topic)) : null;
+    renderLegend(); renderGroups(); renderRefine();
     const sel = selectedId && byId.get(selectedId);
     if (sel && !visible(sel)) go(null);
     if (q.value.trim()) onSearch();
+    if (noFit === true) return;
     clearTimeout(afterFilter.t);
     afterFilter.t = setTimeout(() => fit(900), 250);
   }
@@ -2107,6 +2365,79 @@
     setHover(li ? byId.get("t:" + li.dataset.topic) : null);
   });
   $("legend").addEventListener("mouseleave", () => setHover(null));
+
+  // ---------- filters: kind, tag, date chips and a time slider ----------
+  // chips in one row widen (OR), rows narrow each other (AND); topics are the TOPICS dock
+  const DATE_CHIPS = [["7D", 7], ["30D", 30], ["90D", 90]];
+  let tagsOpen = false, playT = null;
+  const dayStr = (t) => new Date(t).toISOString().slice(0, 10);
+  function dateSpan() {
+    const ds = nodes.filter((n) => n.kind === "note" && !n.deleted && n.added).map((n) => Date.parse(n.added)).filter((x) => !isNaN(x));
+    const a = Math.min(...ds), b = Math.max(...ds, Date.now() - (Date.now() % DAY));
+    return { a, days: Math.max(1, Math.round((b - a) / DAY)) };
+  }
+  function renderRefine() {
+    const box = $("refine");
+    if (!box) return;
+    const notes = nodes.filter((n) => n.kind === "note" && !n.deleted);
+    const count = (f) => notes.filter(f).length;
+    const kinds = [...new Set(notes.map((n) => n.noteKind || "other"))].sort((a, b) => count((n) => (n.noteKind || "other") === b) - count((n) => (n.noteKind || "other") === a));
+    const tagN = new Map();
+    for (const n of notes) for (const t of n.tags || []) tagN.set(t, (tagN.get(t) || 0) + 1);
+    const tags = [...tagN.entries()].sort((a, b) => b[1] - a[1]);
+    const shownTags = [...new Set([...tags.slice(0, tagsOpen ? 40 : 12).map((t) => t[0]), ...filt.tags])];
+    const sp = dateSpan();
+    const untilIdx = filt.until ? Math.round((Date.parse(filt.until) - sp.a) / DAY) : sp.days;
+    const sinceDays = filt.since ? Math.round((Date.now() - Date.parse(filt.since)) / DAY) : null;
+    const chip = (attr, val, label, on, n) => `<button type="button" class="chip${on ? " on" : ""}" ${attr}="${esc(val)}">${esc(label)}${n != null ? `<i>${n}</i>` : ""}</button>`;
+    box.innerHTML = `
+      <div class="rf-row"><span class="rf-k">KIND</span>${kinds.map((k) => chip("data-kind", k, k, filt.kinds.has(k), count((n) => (n.noteKind || "other") === k))).join("")}</div>
+      <div class="rf-row"><span class="rf-k">TAG</span>${shownTags.map((t) => chip("data-tag", t, "#" + t, filt.tags.has(t), tagN.get(t) || 0)).join("")}<button type="button" class="chip more" data-more="1">${tagsOpen ? "LESS" : "MORE"}</button></div>
+      <div class="rf-row"><span class="rf-k">WHEN</span>${DATE_CHIPS.map(([l, d]) => chip("data-since", d, l, sinceDays === d)).join("")}${chip("data-since", 0, "ALL", !filt.since)}</div>
+      <div class="rf-row rf-time"><button type="button" class="chip play${playT ? " on" : ""}" data-play="1" title="Replay how the brain grew">${playT ? "■" : "▶"}</button>
+        <input type="range" id="f-time" min="0" max="${sp.days}" value="${untilIdx}" aria-label="Show notes added up to this day">
+        <span class="rf-v">${filt.until ? "TO " + filt.until.slice(5) : "TODAY"}</span></div>
+      <div class="rf-foot"><span>${filtering() ? `${count(passes)}/${notes.length} NOTES` : "ALL NOTES"}</span>${filtering() ? `<button type="button" class="chip" data-clear="1">CLEAR</button>` : ""}</div>`;
+    $("refine-n").textContent = filtering() ? `${count(passes)}/${notes.length}` : "";
+  }
+  function stopPlay() { clearInterval(playT); playT = null; }
+  $("refine").addEventListener("click", (e) => {
+    const b = e.target.closest("button");
+    if (!b) return;
+    if (b.dataset.kind) { filt.kinds.has(b.dataset.kind) ? filt.kinds.delete(b.dataset.kind) : filt.kinds.add(b.dataset.kind); }
+    else if (b.dataset.tag) { filt.tags.has(b.dataset.tag) ? filt.tags.delete(b.dataset.tag) : filt.tags.add(b.dataset.tag); }
+    else if (b.dataset.more) { tagsOpen = !tagsOpen; renderRefine(); return; }
+    else if (b.dataset.since != null) { const d = +b.dataset.since; filt.since = d ? dayStr(Date.now() - d * DAY) : null; }
+    else if (b.dataset.clear) { stopPlay(); filt.kinds.clear(); filt.tags.clear(); filt.since = filt.until = null; }
+    else if (b.dataset.play) {
+      if (playT) { stopPlay(); renderRefine(); return; }
+      // replay: grow the brain day by day from the first note
+      const sp = dateSpan(); let i = 0; filt.since = null;
+      sfx.play("toggle", true);
+      playT = setInterval(() => {
+        i += Math.max(1, Math.round(sp.days / 60));
+        filt.until = i >= sp.days ? null : dayStr(sp.a + i * DAY);
+        if (i >= sp.days) stopPlay();
+        afterFilter(true);
+      }, 110);
+      afterFilter(true);
+      return;
+    }
+    sfx.play("toggle", true);
+    afterFilter();
+  });
+  $("refine").addEventListener("input", (e) => {
+    if (e.target.id !== "f-time") return;
+    stopPlay();
+    const sp = dateSpan(), v = +e.target.value;
+    filt.until = v >= sp.days ? null : dayStr(sp.a + v * DAY);
+    filterTopics = filtering() ? new Set(nodes.filter((n) => n.kind === "note" && !n.deleted && passes(n)).map((n) => n.topic)) : null;
+    // keep the slider under the finger: update the label, not the whole dock
+    e.target.parentElement.querySelector(".rf-v").textContent = filt.until ? "TO " + filt.until.slice(5) : "TODAY";
+    const notes = nodes.filter((n) => n.kind === "note" && !n.deleted);
+    $("refine-n").textContent = filtering() ? `${notes.filter(passes).length}/${notes.length}` : "";
+  });
+  $("refine").addEventListener("change", (e) => { if (e.target.id === "f-time") afterFilter(true); });
 
   // collapsible panels, remembered per browser
   function syncDocks() {
@@ -2146,6 +2477,7 @@
   function setupHud() {
     renderLegend();
     renderGroups();
+    renderRefine();
     const c = graph.counts;
     countUp($("s-notes"), c.notes);
     countUp($("s-tags"), c.tags);

@@ -479,6 +479,18 @@ push other branches expecting a preview. Note-only pushes are batched; see "Batc
 Every page links `site/base.css` first (colour/font tokens, thin dark scrollbars, focus,
 brand, view tabs; Yuvraj's ask 2026-11-26: one consistent UI). Don't redefine those per page,
 and link it from any new page.
+Graph view tools (Yuvraj's ask 2026-12-06), all in `site/app.js`, no build changes:
+**CLUSTER** (key G, remembered per browser) pulls notes onto one island per topic with
+soft dashed outlines; off = the free layout. **SIZE** (Z) sizes nodes by importance
+(`importance()`: wiki links in and out, tags, things he made, recent activity); the
+most-linked notes are hubs with an orbit, orphans are hollow dashed squares.
+**Semantic zoom** (the HUBS / TITLES / DETAIL readout by the coordinates): far out only
+topics and hubs stay bright, mid zoom shows short titles, close up shows full titles and
+each note's first image as a thumbnail. **FILTER** dock (F): KIND, TAG and WHEN chips
+(OR within a row, AND across rows; topics stay in the TOPICS dock), a time slider and ▶
+to replay how the brain grew. **Hover** a node for a preview card (first image, Summary,
+why, tags, link count). Thumbnails and summaries come from the note body, so put an
+image and a `## Summary` in notes to make the card useful.
 Starter topics have colours in `PALETTE` at the top of `site/app.js`; categories made
 from busy tags get theirs from `categories.json` (`colors`, picked on promotion, change
 the hex there to recolour one). Anything else gets a fallback colour automatically.
