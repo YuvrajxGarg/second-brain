@@ -1,0 +1,496 @@
+{
+  "nodes": [
+    {
+      "id": "g-50",
+      "type": "group",
+      "label": "HIS OWN SHIPPED LOOKS",
+      "x": 0,
+      "y": 3771,
+      "width": 1780,
+      "height": 380,
+      "color": "5"
+    },
+    {
+      "id": "g-48",
+      "type": "group",
+      "label": "IMAGE EFFECTS AS A LOOK",
+      "x": 0,
+      "y": 3493,
+      "width": 880,
+      "height": 198
+    },
+    {
+      "id": "g-44",
+      "type": "group",
+      "label": "GENERATIVE DATA VIZ AS BRANDING",
+      "x": 1240,
+      "y": 2959,
+      "width": 880,
+      "height": 454,
+      "color": "5"
+    },
+    {
+      "id": "g-38",
+      "type": "group",
+      "label": "HAND-DRAWN LINE ART IN MOTION",
+      "x": 0,
+      "y": 2959,
+      "width": 1180,
+      "height": 454,
+      "color": "5"
+    },
+    {
+      "id": "g-32",
+      "type": "group",
+      "label": "POLISHED DARK UTILITY UI",
+      "x": 940,
+      "y": 2256,
+      "width": 1180,
+      "height": 522,
+      "color": "5"
+    },
+    {
+      "id": "g-28",
+      "type": "group",
+      "label": "PAINTERLY STYLISED 3D ANIMATION",
+      "x": 0,
+      "y": 2256,
+      "width": 880,
+      "height": 623,
+      "color": "5"
+    },
+    {
+      "id": "g-22",
+      "type": "group",
+      "label": "STYLISED CARTOON 3D, DESI SETTING",
+      "x": 940,
+      "y": 1504,
+      "width": 1180,
+      "height": 672,
+      "color": "5"
+    },
+    {
+      "id": "g-20",
+      "type": "group",
+      "label": "CLEAN STYLISED 3D",
+      "x": 0,
+      "y": 1504,
+      "width": 880,
+      "height": 255
+    },
+    {
+      "id": "g-18",
+      "type": "group",
+      "label": "BOLD PRODUCT-LAUNCH MOTION",
+      "x": 940,
+      "y": 752,
+      "width": 880,
+      "height": 217
+    },
+    {
+      "id": "g-14",
+      "type": "group",
+      "label": "TEXTURED, PAINTERLY ILLUSTRATION",
+      "x": 0,
+      "y": 752,
+      "width": 880,
+      "height": 672,
+      "color": "5"
+    },
+    {
+      "id": "g-8",
+      "type": "group",
+      "label": "PIXEL ART IN 3D",
+      "x": 1240,
+      "y": 0,
+      "width": 1180,
+      "height": 672,
+      "color": "5"
+    },
+    {
+      "id": "g-2",
+      "type": "group",
+      "label": "CHUNKY, FLAT PIXEL ART",
+      "x": 0,
+      "y": 0,
+      "width": 1180,
+      "height": 653,
+      "color": "5"
+    },
+    {
+      "id": "t-1",
+      "type": "text",
+      "text": "# Taste profile\n\nThe looks he keeps saving, from the curated part of TASTE.md. Each group: the look, the notes that show it, and a palette measured from their images.\n\n_Rebuild: `python3 scripts/taste_canvas.py profile`_",
+      "x": 0,
+      "y": -260,
+      "width": 900,
+      "height": 200,
+      "color": "6"
+    },
+    {
+      "id": "t-3",
+      "type": "text",
+      "text": "Chunky, flat pixel art with a tight two or three colour palette (orange, blue, periwinkle), pixel cursors and UI bits. See the Captcha launch film and the pixel mascots in the Ace Of Frames reel.\n\n<div><div style=\"display:inline-block;width:88px;margin:0 8px 8px 0;vertical-align:top\"><div style=\"height:56px;border-radius:6px;background:#f4a633;border:1px solid #8884\"></div><div style=\"font:11px/1.3 monospace;margin-top:4px\">#f4a633<br>10%</div></div><div style=\"display:inline-block;width:88px;margin:0 8px 8px 0;vertical-align:top\"><div style=\"height:56px;border-radius:6px;background:#030708;border:1px solid #8884\"></div><div style=\"font:11px/1.3 monospace;margin-top:4px\">#030708<br>10%</div></div><div style=\"display:inline-block;width:88px;margin:0 8px 8px 0;vertical-align:top\"><div style=\"height:56px;border-radius:6px;background:#0750c1;border:1px solid #8884\"></div><div style=\"font:11px/1.3 monospace;margin-top:4px\">#0750c1<br>9%</div></div><div style=\"display:inline-block;width:88px;margin:0 8px 8px 0;vertical-align:top\"><div style=\"height:56px;border-radius:6px;background:#efeee9;border:1px solid #8884\"></div><div style=\"font:11px/1.3 monospace;margin-top:4px\">#efeee9<br>8%</div></div><div style=\"display:inline-block;width:88px;margin:0 8px 8px 0;vertical-align:top\"><div style=\"height:56px;border-radius:6px;background:#494347;border:1px solid #8884\"></div><div style=\"font:11px/1.3 monospace;margin-top:4px\">#494347<br>7%</div></div><div style=\"display:inline-block;width:88px;margin:0 8px 8px 0;vertical-align:top\"><div style=\"height:56px;border-radius:6px;background:#e2bf96;border:1px solid #8884\"></div><div style=\"font:11px/1.3 monospace;margin-top:4px\">#e2bf96<br>6%</div></div></div>",
+      "x": 40,
+      "y": 60,
+      "width": 460,
+      "height": 553
+    },
+    {
+      "id": "f-4",
+      "type": "file",
+      "file": "topics/design/captcha-launch-film.md",
+      "x": 540,
+      "y": 60,
+      "width": 280,
+      "height": 260
+    },
+    {
+      "id": "f-6",
+      "type": "file",
+      "file": "topics/video-editing/ace-of-frames-reel.md",
+      "x": 840,
+      "y": 60,
+      "width": 280,
+      "height": 260
+    },
+    {
+      "id": "t-9",
+      "type": "text",
+      "text": "Pixel art in 3D: small floating dioramas on black, each in one hue with a single accent, that stay crisp pixel art while the camera orbits (Pixel-art gaussian splats), and pixel sprites turned to any angle by stacking slices (Sprite stacking technique).\n\n<div><div style=\"display:inline-block;width:88px;margin:0 8px 8px 0;vertical-align:top\"><div style=\"height:56px;border-radius:6px;background:#000908;border:1px solid #8884\"></div><div style=\"font:11px/1.3 monospace;margin-top:4px\">#000908<br>26%</div></div><div style=\"display:inline-block;width:88px;margin:0 8px 8px 0;vertical-align:top\"><div style=\"height:56px;border-radius:6px;background:#ffffff;border:1px solid #8884\"></div><div style=\"font:11px/1.3 monospace;margin-top:4px\">#ffffff<br>25%</div></div><div style=\"display:inline-block;width:88px;margin:0 8px 8px 0;vertical-align:top\"><div style=\"height:56px;border-radius:6px;background:#2d5a34;border:1px solid #8884\"></div><div style=\"font:11px/1.3 monospace;margin-top:4px\">#2d5a34<br>8%</div></div><div style=\"display:inline-block;width:88px;margin:0 8px 8px 0;vertical-align:top\"><div style=\"height:56px;border-radius:6px;background:#52a34e;border:1px solid #8884\"></div><div style=\"font:11px/1.3 monospace;margin-top:4px\">#52a34e<br>4%</div></div><div style=\"display:inline-block;width:88px;margin:0 8px 8px 0;vertical-align:top\"><div style=\"height:56px;border-radius:6px;background:#0e2b18;border:1px solid #8884\"></div><div style=\"font:11px/1.3 monospace;margin-top:4px\">#0e2b18<br>3%</div></div><div style=\"display:inline-block;width:88px;margin:0 8px 8px 0;vertical-align:top\"><div style=\"height:56px;border-radius:6px;background:#264381;border:1px solid #8884\"></div><div style=\"font:11px/1.3 monospace;margin-top:4px\">#264381<br>2%</div></div></div>",
+      "x": 1280,
+      "y": 60,
+      "width": 460,
+      "height": 572
+    },
+    {
+      "id": "f-10",
+      "type": "file",
+      "file": "topics/gamedev/pixel-art-gaussian-splats.md",
+      "x": 1780,
+      "y": 60,
+      "width": 280,
+      "height": 260
+    },
+    {
+      "id": "f-12",
+      "type": "file",
+      "file": "topics/gamedev/sprite-stacking-pixel-art.md",
+      "x": 2080,
+      "y": 60,
+      "width": 280,
+      "height": 260
+    },
+    {
+      "id": "t-15",
+      "type": "text",
+      "text": "Textured, painterly illustration: loose oil-pastel brushwork in warm sky blue, orange, ochre, olive and peach, set against calm off-white layouts with a bold grotesk wordmark and elegant serif copy (Second brand identity). Also code-made paintings with real brush strokes.\n\n<div><div style=\"display:inline-block;width:88px;margin:0 8px 8px 0;vertical-align:top\"><div style=\"height:56px;border-radius:6px;background:#ffffff;border:1px solid #8884\"></div><div style=\"font:11px/1.3 monospace;margin-top:4px\">#ffffff<br>19%</div></div><div style=\"display:inline-block;width:88px;margin:0 8px 8px 0;vertical-align:top\"><div style=\"height:56px;border-radius:6px;background:#b39e37;border:1px solid #8884\"></div><div style=\"font:11px/1.3 monospace;margin-top:4px\">#b39e37<br>13%</div></div><div style=\"display:inline-block;width:88px;margin:0 8px 8px 0;vertical-align:top\"><div style=\"height:56px;border-radius:6px;background:#d6dbdb;border:1px solid #8884\"></div><div style=\"font:11px/1.3 monospace;margin-top:4px\">#d6dbdb<br>13%</div></div><div style=\"display:inline-block;width:88px;margin:0 8px 8px 0;vertical-align:top\"><div style=\"height:56px;border-radius:6px;background:#e39b4b;border:1px solid #8884\"></div><div style=\"font:11px/1.3 monospace;margin-top:4px\">#e39b4b<br>13%</div></div><div style=\"display:inline-block;width:88px;margin:0 8px 8px 0;vertical-align:top\"><div style=\"height:56px;border-radius:6px;background:#485213;border:1px solid #8884\"></div><div style=\"font:11px/1.3 monospace;margin-top:4px\">#485213<br>12%</div></div><div style=\"display:inline-block;width:88px;margin:0 8px 8px 0;vertical-align:top\"><div style=\"height:56px;border-radius:6px;background:#91772a;border:1px solid #8884\"></div><div style=\"font:11px/1.3 monospace;margin-top:4px\">#91772a<br>12%</div></div></div>",
+      "x": 40,
+      "y": 812,
+      "width": 460,
+      "height": 572
+    },
+    {
+      "id": "f-16",
+      "type": "file",
+      "file": "topics/design/ayush-soni-visual-design-post.md",
+      "x": 540,
+      "y": 812,
+      "width": 280,
+      "height": 260
+    },
+    {
+      "id": "t-19",
+      "type": "text",
+      "text": "Bold product-launch motion: big type, UI mockups animating, glowing cards, playful mascots, fast cuts. Launch films are a recurring save.",
+      "x": 980,
+      "y": 812,
+      "width": 460,
+      "height": 117
+    },
+    {
+      "id": "t-21",
+      "type": "text",
+      "text": "Clean stylised 3D: low-poly or simple stylised models, readable top-down cameras, dark neutral floors with chunky coloured props, minimal HUDs (Lastmaglab shooter, Polyfork kits). Storybook proportions for characters (big head, small body, trailing scarf).",
+      "x": 40,
+      "y": 1564,
+      "width": 460,
+      "height": 155
+    },
+    {
+      "id": "t-23",
+      "type": "text",
+      "text": "Stylised cartoon 3D, desi setting: caricature Indian characters (big moustache, Gandhi cap, Nehru jacket) and everyday Indian street shopfronts in bottle green and marigold yellow with warm light (Sharma Sweets 3D style, the look for his Tukaram Munde game).\n\n<div><div style=\"display:inline-block;width:88px;margin:0 8px 8px 0;vertical-align:top\"><div style=\"height:56px;border-radius:6px;background:#cac4b5;border:1px solid #8884\"></div><div style=\"font:11px/1.3 monospace;margin-top:4px\">#cac4b5<br>17%</div></div><div style=\"display:inline-block;width:88px;margin:0 8px 8px 0;vertical-align:top\"><div style=\"height:56px;border-radius:6px;background:#1c1918;border:1px solid #8884\"></div><div style=\"font:11px/1.3 monospace;margin-top:4px\">#1c1918<br>12%</div></div><div style=\"display:inline-block;width:88px;margin:0 8px 8px 0;vertical-align:top\"><div style=\"height:56px;border-radius:6px;background:#9f541b;border:1px solid #8884\"></div><div style=\"font:11px/1.3 monospace;margin-top:4px\">#9f541b<br>12%</div></div><div style=\"display:inline-block;width:88px;margin:0 8px 8px 0;vertical-align:top\"><div style=\"height:56px;border-radius:6px;background:#ebeceb;border:1px solid #8884\"></div><div style=\"font:11px/1.3 monospace;margin-top:4px\">#ebeceb<br>11%</div></div><div style=\"display:inline-block;width:88px;margin:0 8px 8px 0;vertical-align:top\"><div style=\"height:56px;border-radius:6px;background:#2b6955;border:1px solid #8884\"></div><div style=\"font:11px/1.3 monospace;margin-top:4px\">#2b6955<br>11%</div></div><div style=\"display:inline-block;width:88px;margin:0 8px 8px 0;vertical-align:top\"><div style=\"height:56px;border-radius:6px;background:#b59e76;border:1px solid #8884\"></div><div style=\"font:11px/1.3 monospace;margin-top:4px\">#b59e76<br>10%</div></div></div>",
+      "x": 980,
+      "y": 1564,
+      "width": 460,
+      "height": 572
+    },
+    {
+      "id": "f-24",
+      "type": "file",
+      "file": "topics/gamedev/sharma-sweets-3d-shopfront.md",
+      "x": 1480,
+      "y": 1564,
+      "width": 280,
+      "height": 260
+    },
+    {
+      "id": "f-26",
+      "type": "file",
+      "file": "topics/gamedev/tukaram-munde-game.md",
+      "x": 1780,
+      "y": 1564,
+      "width": 280,
+      "height": 260
+    },
+    {
+      "id": "t-29",
+      "type": "text",
+      "text": "Painterly stylised 3D animation: animated-feature look with chunky armoured characters, misty desaturated scenes, red ink outlines and bold red/blue accents (Impossible Weapon animation, made with Krea AI).\n\n<div><div style=\"display:inline-block;width:88px;margin:0 8px 8px 0;vertical-align:top\"><div style=\"height:56px;border-radius:6px;background:#afb1ad;border:1px solid #8884\"></div><div style=\"font:11px/1.3 monospace;margin-top:4px\">#afb1ad<br>17%</div></div><div style=\"display:inline-block;width:88px;margin:0 8px 8px 0;vertical-align:top\"><div style=\"height:56px;border-radius:6px;background:#555655;border:1px solid #8884\"></div><div style=\"font:11px/1.3 monospace;margin-top:4px\">#555655<br>13%</div></div><div style=\"display:inline-block;width:88px;margin:0 8px 8px 0;vertical-align:top\"><div style=\"height:56px;border-radius:6px;background:#3c3432;border:1px solid #8884\"></div><div style=\"font:11px/1.3 monospace;margin-top:4px\">#3c3432<br>12%</div></div><div style=\"display:inline-block;width:88px;margin:0 8px 8px 0;vertical-align:top\"><div style=\"height:56px;border-radius:6px;background:#cdcfce;border:1px solid #8884\"></div><div style=\"font:11px/1.3 monospace;margin-top:4px\">#cdcfce<br>10%</div></div><div style=\"display:inline-block;width:88px;margin:0 8px 8px 0;vertical-align:top\"><div style=\"height:56px;border-radius:6px;background:#91918c;border:1px solid #8884\"></div><div style=\"font:11px/1.3 monospace;margin-top:4px\">#91918c<br>8%</div></div></div>",
+      "x": 40,
+      "y": 2316,
+      "width": 460,
+      "height": 523
+    },
+    {
+      "id": "f-30",
+      "type": "file",
+      "file": "topics/animation/impossible-weapon-knight-animation.md",
+      "x": 540,
+      "y": 2316,
+      "width": 280,
+      "height": 260
+    },
+    {
+      "id": "t-33",
+      "type": "text",
+      "text": "Polished dark utility UI: a single compact dark card, glowing dot-matrix data viz, colour-coded categories, plain-language copy and playful particle feedback (Storage scanner UI). Also monospace caps, one blue accent and a scrubbable timeline over dot-matrix bands (Sleep alarm UI).\n\n<div><div style=\"display:inline-block;width:88px;margin:0 8px 8px 0;vertical-align:top\"><div style=\"height:56px;border-radius:6px;background:#0b100c;border:1px solid #8884\"></div><div style=\"font:11px/1.3 monospace;margin-top:4px\">#0b100c<br>38%</div></div><div style=\"display:inline-block;width:88px;margin:0 8px 8px 0;vertical-align:top\"><div style=\"height:56px;border-radius:6px;background:#fefffd;border:1px solid #8884\"></div><div style=\"font:11px/1.3 monospace;margin-top:4px\">#fefffd<br>24%</div></div><div style=\"display:inline-block;width:88px;margin:0 8px 8px 0;vertical-align:top\"><div style=\"height:56px;border-radius:6px;background:#3c4241;border:1px solid #8884\"></div><div style=\"font:11px/1.3 monospace;margin-top:4px\">#3c4241<br>2%</div></div><div style=\"display:inline-block;width:88px;margin:0 8px 8px 0;vertical-align:top\"><div style=\"height:56px;border-radius:6px;background:#686967;border:1px solid #8884\"></div><div style=\"font:11px/1.3 monospace;margin-top:4px\">#686967<br>2%</div></div></div>",
+      "x": 980,
+      "y": 2316,
+      "width": 460,
+      "height": 422
+    },
+    {
+      "id": "f-34",
+      "type": "file",
+      "file": "topics/design/storage-scanner-ui.md",
+      "x": 1480,
+      "y": 2316,
+      "width": 280,
+      "height": 260
+    },
+    {
+      "id": "f-36",
+      "type": "file",
+      "file": "topics/design/sleep-alarm-ui.md",
+      "x": 1780,
+      "y": 2316,
+      "width": 280,
+      "height": 260
+    },
+    {
+      "id": "t-39",
+      "type": "text",
+      "text": "Hand-drawn line art in motion: wobbly black-ink stick characters on cream paper, animated from mocap (Line art mocap workflow). For prototypes he likes blocky segmented mannequins in one flat pastel colour each (Toyxyz retarget add-on).\n\n<div><div style=\"display:inline-block;width:88px;margin:0 8px 8px 0;vertical-align:top\"><div style=\"height:56px;border-radius:6px;background:#373737;border:1px solid #8884\"></div><div style=\"font:11px/1.3 monospace;margin-top:4px\">#373737<br>26%</div></div><div style=\"display:inline-block;width:88px;margin:0 8px 8px 0;vertical-align:top\"><div style=\"height:56px;border-radius:6px;background:#f1e9d6;border:1px solid #8884\"></div><div style=\"font:11px/1.3 monospace;margin-top:4px\">#f1e9d6<br>11%</div></div><div style=\"display:inline-block;width:88px;margin:0 8px 8px 0;vertical-align:top\"><div style=\"height:56px;border-radius:6px;background:#b1aa9f;border:1px solid #8884\"></div><div style=\"font:11px/1.3 monospace;margin-top:4px\">#b1aa9f<br>5%</div></div></div>",
+      "x": 40,
+      "y": 3019,
+      "width": 460,
+      "height": 354
+    },
+    {
+      "id": "f-40",
+      "type": "file",
+      "file": "topics/animation/line-art-mocap-workflow.md",
+      "x": 540,
+      "y": 3019,
+      "width": 280,
+      "height": 260
+    },
+    {
+      "id": "f-42",
+      "type": "file",
+      "file": "topics/animation/toyxyz-blender-retargeter.md",
+      "x": 840,
+      "y": 3019,
+      "width": 280,
+      "height": 260
+    },
+    {
+      "id": "t-45",
+      "type": "text",
+      "text": "Generative data viz as branding: dense grids of tiny dots, squares and crosses that animate into networks, swirls and treemaps, either bright multicolour on charcoal or one blue on white, with a serif title underneath (Neural network data viz).\n\n<div><div style=\"display:inline-block;width:88px;margin:0 8px 8px 0;vertical-align:top\"><div style=\"height:56px;border-radius:6px;background:#222421;border:1px solid #8884\"></div><div style=\"font:11px/1.3 monospace;margin-top:4px\">#222421<br>40%</div></div><div style=\"display:inline-block;width:88px;margin:0 8px 8px 0;vertical-align:top\"><div style=\"height:56px;border-radius:6px;background:#5a483b;border:1px solid #8884\"></div><div style=\"font:11px/1.3 monospace;margin-top:4px\">#5a483b<br>12%</div></div><div style=\"display:inline-block;width:88px;margin:0 8px 8px 0;vertical-align:top\"><div style=\"height:56px;border-radius:6px;background:#7f6f5d;border:1px solid #8884\"></div><div style=\"font:11px/1.3 monospace;margin-top:4px\">#7f6f5d<br>10%</div></div></div>",
+      "x": 1280,
+      "y": 3019,
+      "width": 460,
+      "height": 354
+    },
+    {
+      "id": "f-46",
+      "type": "file",
+      "file": "topics/design/neural-network-data-viz.md",
+      "x": 1780,
+      "y": 3019,
+      "width": 280,
+      "height": 260
+    },
+    {
+      "id": "t-49",
+      "type": "text",
+      "text": "Image effects as a look: halftone, ASCII, dither, glitch, glow (Ladybug).",
+      "x": 40,
+      "y": 3553,
+      "width": 460,
+      "height": 98
+    },
+    {
+      "id": "t-51",
+      "type": "text",
+      "text": "His own shipped looks (from what he built): dark near-black UI with a single lime or yellow accent and hairline strokes (PXLVZN, PXL app hub, Revolio Labs, Punchline); cream-paper editorial with condensed ink serif (PEAKD); poster and stock-ticker typography (SLANGDAQ); film grain on dark teal and paper (Meter Down, NPCs on Strike); cozy golden-hour 3D dioramas (Revolio Labs site, Munde Mode).",
+      "x": 40,
+      "y": 3831,
+      "width": 460,
+      "height": 193
+    },
+    {
+      "id": "f-52",
+      "type": "file",
+      "file": "topics/revolio/revolio-labs-site.md",
+      "x": 540,
+      "y": 3831,
+      "width": 280,
+      "height": 260
+    },
+    {
+      "id": "f-54",
+      "type": "file",
+      "file": "topics/gamedev/npcs-on-strike-concept.md",
+      "x": 840,
+      "y": 3831,
+      "width": 280,
+      "height": 260
+    },
+    {
+      "id": "f-56",
+      "type": "file",
+      "file": "topics/revolio/revolio-labs.md",
+      "x": 1140,
+      "y": 3831,
+      "width": 280,
+      "height": 260
+    },
+    {
+      "id": "f-58",
+      "type": "file",
+      "file": "topics/tech/pxl-app-hub.md",
+      "x": 1440,
+      "y": 3831,
+      "width": 280,
+      "height": 260
+    }
+  ],
+  "edges": [
+    {
+      "id": "e-5",
+      "fromNode": "t-3",
+      "toNode": "f-4",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e-7",
+      "fromNode": "t-3",
+      "toNode": "f-6",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e-11",
+      "fromNode": "t-9",
+      "toNode": "f-10",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e-13",
+      "fromNode": "t-9",
+      "toNode": "f-12",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e-17",
+      "fromNode": "t-15",
+      "toNode": "f-16",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e-25",
+      "fromNode": "t-23",
+      "toNode": "f-24",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e-27",
+      "fromNode": "t-23",
+      "toNode": "f-26",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e-31",
+      "fromNode": "t-29",
+      "toNode": "f-30",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e-35",
+      "fromNode": "t-33",
+      "toNode": "f-34",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e-37",
+      "fromNode": "t-33",
+      "toNode": "f-36",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e-41",
+      "fromNode": "t-39",
+      "toNode": "f-40",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e-43",
+      "fromNode": "t-39",
+      "toNode": "f-42",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e-47",
+      "fromNode": "t-45",
+      "toNode": "f-46",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e-53",
+      "fromNode": "t-51",
+      "toNode": "f-52",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e-55",
+      "fromNode": "t-51",
+      "toNode": "f-54",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e-57",
+      "fromNode": "t-51",
+      "toNode": "f-56",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e-59",
+      "fromNode": "t-51",
+      "toNode": "f-58",
+      "toEnd": "arrow"
+    }
+  ]
+}

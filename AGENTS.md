@@ -39,6 +39,10 @@ generic defaults.
 6. **Moodboards** in `canvases/*.canvas` (JSON Canvas: cards point at note paths, with
    his own text cards and arrows) and **saved views** in `views/*.json` (filters he uses
    to slice the brain). A moodboard is the clearest picture of a look he is going for.
+7. **Taste sections**: some style-ref notes carry a `## Taste` section (Rules, Palette with
+   hex codes, Fonts, Type scale, Signature, Elements, Motion, Application), measured from
+   the source. When building in one of those looks, follow its Rules and values exactly.
+   `canvases/taste-profile.canvas` and `canvases/taste-<slug>.canvas` draw them as boards.
 
 Other entry points: [llms.txt](llms.txt) (index in llmstxt.org format),
 `llms-full.txt` (everything in one file, generated), [INDEX.md](INDEX.md) by

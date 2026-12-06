@@ -110,7 +110,7 @@ _Last curated: 2026-11-15 (added pixel art in 3D: gaussian splat dioramas and sp
 
 ## Evidence (generated)
 
-_From 172 entries, 90 with style notes. Rebuilt on every filing._
+_From 175 entries, 93 with style notes. Rebuilt on every filing._
 
 ### What he saves, by kind
 
@@ -119,8 +119,8 @@ _From 172 entries, 90 with style notes. Rebuilt on every filing._
 - `style-ref`: 22
 - `website-ref`: 6
 - `game-ref`: 4
-- `tool`: 29
-- `technique`: 37
+- `tool`: 30
+- `technique`: 39
 - `advice`: 7
 - `idea`: 3
 - `thought`: 3
@@ -130,7 +130,7 @@ _From 172 entries, 90 with style notes. Rebuilt on every filing._
 
 ### Top tags
 
-#own-project (42), #agents (32), #inspiration (31), #to-try (30), #open-source (28), #claude (21), #ui (21), #visual-design (19), #reference (18), #desktop-app (17), #mcp (15), #browser-game (14), #3d-character (13), #blender (13), #pxlvzn (12), #vfx (12), #workflow (12), #revolio-labs (10), #video-generation (10), #pixel-art (9)
+#own-project (42), #agents (32), #inspiration (32), #to-try (30), #open-source (28), #claude (21), #ui (21), #visual-design (19), #reference (18), #desktop-app (17), #mcp (15), #browser-game (14), #3d-character (13), #blender (13), #vfx (13), #pxlvzn (12), #workflow (12), #revolio-labs (10), #video-generation (10), #claude-code (9)
 
 ### Style notes and where they come from
 
@@ -149,6 +149,7 @@ _From 172 entries, 90 with style notes. Rebuilt on every filing._
 - **acid green on near-black**: [Idea Archive site](topics/revolio/idea-archive-site.md)
 - **airy off-white layouts**: [Second brand identity](topics/design/ayush-soni-visual-design-post.md)
 - **animated snowfall**: [Claude Code reactive theme](topics/ai/claude-code-reactive-theme.md)
+- **anime impact frame flash**: [Procedural impact frame](topics/gamedev/procedural-impact-frame-vfx.md)
 - **anime impact frames**: [Impact Frames asset](topics/gamedev/impact-frames-ue5-asset.md)
 - **anton display type**: [Runaway Light Rig](topics/gamedev/runaway-light-rig.md)
 - **archive photos with red string**: [Cinematic film skill](topics/video-editing/cinematic-film-skill.md)
@@ -176,6 +177,7 @@ _From 172 entries, 90 with style notes. Rebuilt on every filing._
 - **caricature indian characters**: [Munde Mode game](topics/revolio/munde-mode-game.md)
 - **centred white logo overlay**: [GitHub CD-ROM ad](topics/business/github-cd-rom-ad.md)
 - **checkerboard and zigzag patterns**: [Shopify skate game](topics/gamedev/shopify-bfcm-skate-game.md)
+- **checkerboard test floor**: [Procedural impact frame](topics/gamedev/procedural-impact-frame-vfx.md)
 - **chromatic aberration glitch**: [Dither waves UI](topics/design/dither-waves-card-transition.md)
 - **chrome emblems**: [Stick It Up stickers](topics/design/stick-it-up-stickers.md)
 - **chunky armoured knights**: [Impossible Weapon animation](topics/animation/impossible-weapon-knight-animation.md)
@@ -292,11 +294,13 @@ _From 172 entries, 90 with style notes. Rebuilt on every filing._
 - **hard window-blind light streaks**: [FiatLux video relighting](topics/video-editing/fiatlux-video-relighting.md)
 - **hatched bar charts with target line**: [Tessera dashboard UI](topics/design/tessera-dark-dashboard-ui.md)
 - **hazy warm backlight**: [Blender MCP vs CLI](topics/ai/blender-mcp-vs-cli.md)
+- **infinite canvas of labelled specimen cards**: [Extract-taste skill](topics/design/extract-taste-skill.md)
 - **ink splash burst**: [Impact Frames asset](topics/gamedev/impact-frames-ue5-asset.md)
 - **inline approve-deny cards**: [Yoji agent workspace](topics/design/yoji-agentic-workspace.md)
 - **invented artist styles**: [Claude code paintings](topics/ai/claude-code-paintings.md)
 - **items sliding into done list**: [Daily habits card](topics/design/daily-habits-card-ui.md)
 - **launch film motion**: [Captcha launch film](topics/design/captcha-launch-film.md)
+- **light grey board**: [Extract-taste skill](topics/design/extract-taste-skill.md)
 - **lime accent on dark**: [Punchline party game](topics/gamedev/punchline-party-game.md)
 - **lime green go button**: [Transition plugin idea](topics/video-editing/transition-plugin-idea.md)
 - **live sparkline with red failure markers**: [Agent test visualiser](topics/design/agent-test-run-visualiser.md)
@@ -305,6 +309,7 @@ _From 172 entries, 90 with style notes. Rebuilt on every filing._
 - **low-poly**: [Polyfork 3D assets](topics/gamedev/polyfork-3d-assets.md)
 - **macro cd drive close-up**: [GitHub CD-ROM ad](topics/business/github-cd-rom-ad.md)
 - **magenta accent**: [Yoji agent workspace](topics/design/yoji-agentic-workspace.md)
+- **magenta and violet energy slash**: [Procedural impact frame](topics/gamedev/procedural-impact-frame-vfx.md)
 - **manga speed lines**: [Impact Frames asset](topics/gamedev/impact-frames-ue5-asset.md)
 - **masked characters**: [Lens focal length guide](topics/ai/lens-focal-length-guide.md)
 - **metallic gold and rose gold**: [ARC 3D art dataset](topics/design/arc-3d-art-dataset.md)
@@ -333,6 +338,7 @@ _From 172 entries, 90 with style notes. Rebuilt on every filing._
 - **painterly brushwork**: [Claude code paintings](topics/ai/claude-code-paintings.md)
 - **painterly landscape backdrop**: [Blooming flowers site](topics/animation/mohamed-siddique-flower-site.md)
 - **painterly stylised 3d**: [Impossible Weapon animation](topics/animation/impossible-weapon-knight-animation.md)
+- **palette type scale and component swatches**: [Extract-taste skill](topics/design/extract-taste-skill.md)
 - **particle dissolve on delete**: [Storage scanner UI](topics/design/storage-scanner-ui.md)
 - **pastel blocks**: [ARC 3D art dataset](topics/design/arc-3d-art-dataset.md)
 - **pastel layered garments on grey mannequins**: [NeDO physics solver](topics/gamedev/nedo-neural-cloth-solver.md)
@@ -357,6 +363,8 @@ _From 172 entries, 90 with style notes. Rebuilt on every filing._
 - **product launch video**: [Ace Of Frames reel](topics/video-editing/ace-of-frames-reel.md)
 - **property inspector side panel**: [Anime.js v5 editor](topics/animation/animejs-v5-animation-editor.md)
 - **puffy cartoon clouds**: [Claude video tools compared](topics/video-editing/claude-video-tools-compared.md)
+- **radial speed streaks**: [Procedural impact frame](topics/gamedev/procedural-impact-frame-vfx.md)
+- **rainbow contact heatmap**: [Deformable splats sim](topics/gamedev/deformable-gaussian-splats-sim.md)
 - **rainbow halftone dither wave**: [Dither waves UI](topics/design/dither-waves-card-transition.md)
 - **real lens bokeh**: [Depth lens emulation app](topics/tech/depth-lens-emulation-app.md)
 - **real people as characters**: [People of Bengaluru](topics/design/people-of-bengaluru-site.md)
@@ -371,6 +379,7 @@ _From 172 entries, 90 with style notes. Rebuilt on every filing._
 - **rusted hippie van in fog**: [Blender MCP vs CLI](topics/ai/blender-mcp-vs-cli.md)
 - **rusted red and black metal**: [Gemini Tripo characters](topics/gamedev/gemini-tripo-character-pipeline.md)
 - **sandy top-down battlefield**: [Sprite stacking skill](topics/gamedev/sprite-stacking-canvas-skill.md)
+- **scanned rose as gaussian splat**: [Deformable splats sim](topics/gamedev/deformable-gaussian-splats-sim.md)
 - **scroll side-scroller**: [Revolio Labs site](topics/revolio/revolio-labs-site.md)
 - **scrubbable timeline**: [Sleep alarm UI](topics/design/sleep-alarm-ui.md)
 - **sea of clouds**: [GLSL Studies library](topics/gamedev/glsl-studies-shader-library.md)
@@ -394,6 +403,7 @@ _From 172 entries, 90 with style notes. Rebuilt on every filing._
 - **soft shadow cards**: [Agent issue stack](topics/design/agent-issue-stack-component.md)
 - **soft studio render**: [AC9 Cloth Sim agent](topics/gamedev/ac9-cloth-sim-agent.md)
 - **soft tinted paper shadows**: [Papercraft agent skill](topics/gamedev/papercraft-agent-skill.md)
+- **sparkle glints**: [Procedural impact frame](topics/gamedev/procedural-impact-frame-vfx.md)
 - **splat performer in blender viewport**: [4DGS video test](topics/video-editing/4dgs-single-video-test.md)
 - **spray paint type**: [Bonk Court game](topics/gamedev/bonk-court-game.md)
 - **stack and cycle toggle**: [Agent issue stack](topics/design/agent-issue-stack-component.md)
@@ -438,6 +448,7 @@ _From 172 entries, 90 with style notes. Rebuilt on every filing._
 - **warm sunlit haze**: [GLSL Studies library](topics/gamedev/glsl-studies-shader-library.md)
 - **warm toy diorama 3d**: [Munde Mode game](topics/revolio/munde-mode-game.md)
 - **white mannequin character**: [LiquiGen blood flipbooks](topics/gamedev/liquigen-blood-flipbooks.md)
+- **white robot fingers on black**: [Deformable splats sim](topics/gamedev/deformable-gaussian-splats-sim.md)
 - **wine red accent**: [Wedding co-op game](topics/gamedev/wedding-co-op-game.md)
 - **wobbly hand-drawn black line art**: [Line art mocap workflow](topics/animation/line-art-mocap-workflow.md)
 - **wooden sign hud**: [Claude Code reactive theme](topics/ai/claude-code-reactive-theme.md)
@@ -446,6 +457,7 @@ _From 172 entries, 90 with style notes. Rebuilt on every filing._
 ### Every reference with his reason
 
 - [NeDO physics solver](topics/gamedev/nedo-neural-cloth-solver.md) (`tool`): a tiny neural solver for cloth, soft bodies and fracture that runs in real time on a laptop or phone
+- [Extract-taste skill](topics/design/extract-taste-skill.md) (`tool`): study how things I like are designed and pull that taste onto canvas boards in my brain
 - [Prompt history UI](topics/design/prompt-history-branch-ui.md) (`style-ref`): a prompt history where every edit becomes a branch instead of overwriting the last answer
 - [Open model agent stack](topics/ai/open-model-agent-stack.md) (`tool`): an all open-source coding agent setup that logs every trace so it can be distilled into a model later
 - [MHFRT lip sync addon](topics/animation/mhfrt-lip-sync-addon.md) (`tool`): automatic lip sync from a voice file for talking characters in Blender

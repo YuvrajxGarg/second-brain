@@ -30,3 +30,4 @@ https://x.com/AnkaHeChen/status/2129458926328639587
 
 - [[ac9-cloth-sim-agent]]: another new cloth sim, as a Blender addon
 - [[omnifabric-garment-to-3d]]: sim-ready garments that need a solver like this
+- [[deformable-gaussian-splats-sim]]: both physics, research

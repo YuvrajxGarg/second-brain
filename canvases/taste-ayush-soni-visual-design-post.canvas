@@ -1,0 +1,133 @@
+{
+  "nodes": [
+    {
+      "id": "t-1",
+      "type": "text",
+      "text": "**Second brand identity** · taste\n\ntextured pastel brushwork, warm painterly palette, serif plus grotesk type, airy off-white layouts",
+      "x": 0,
+      "y": -200,
+      "width": 880,
+      "height": 120,
+      "color": "6"
+    },
+    {
+      "id": "f-2",
+      "type": "file",
+      "file": "topics/design/ayush-soni-visual-design-post.md",
+      "x": 0,
+      "y": 0,
+      "width": 880,
+      "height": 420
+    },
+    {
+      "id": "t-4",
+      "type": "text",
+      "text": "#### Rules\n\n1. Painting is the ground, never decoration: crayon/oil-pastel texture runs full bleed, edge to edge, with no flat fills anywhere behind the UI.\n2. UI sits on it as one plain white card (#ffffff, ~4px radius, no shadow, no border), about 45% of the frame wide, centred.\n3. Two faces only: a heavy grotesk for the one-word wordmark, a book serif for every sentence. Never a third face, never bold serif.\n4. Copy is centred, short and calm: one headline line, one 2-3 line paragraph, lots of empty white between them (about 2x the paragraph height).\n5. Tiny hand-ruled dashes (about 80px, 1px, slightly wobbly) mark the top and bottom of the text block instead of borders.\n6. Painting colours stay warm and dusty; the only cool colour is the sky blue at the top, plus a rare teal fleck as an accent.",
+      "x": 960,
+      "y": 0,
+      "width": 420,
+      "height": 440,
+      "color": "2"
+    },
+    {
+      "id": "t-6",
+      "type": "text",
+      "text": "#### Signature\n\nA white card floating on a full-bleed pastel landscape, the painting peeking out on all four sides.\n\n<div style=\"position:relative;height:300px;border-radius:4px;overflow:hidden;background:linear-gradient(180deg,#8dc3d9 0 22%,#d6dbdb 22% 30%,#b39e37 30% 52%,#485213 52% 58%,#e39b4b 58% 66%,#f08b5d 66% 84%,#91772a 84%)\"><div style=\"position:absolute;inset:0;background:repeating-linear-gradient(100deg,#0000 0 7px,#ffffff22 7px 9px,#0000 9px 15px),repeating-linear-gradient(80deg,#0000 0 11px,#00000014 11px 12px)\"></div><div style=\"position:absolute;left:27%;right:27%;top:22%;bottom:14%;background:#fff;border-radius:4px;text-align:center;padding-top:22px\"><div style=\"font:700 30px/1 'Inter Tight',Inter,Helvetica,sans-serif;letter-spacing:-.03em;color:#111\">Second</div><div style=\"width:40px;border-top:1px solid #111;margin:12px auto\"></div><div style=\"font:400 13px/1.35 'EB Garamond',Georgia,serif;color:#111;margin-top:56px\">Never explain yourself twice.</div></div></div>",
+      "x": 960,
+      "y": 480,
+      "width": 580,
+      "height": 534,
+      "color": "1"
+    },
+    {
+      "id": "t-7",
+      "type": "text",
+      "text": "#### Palette\n\n<div><div style=\"display:inline-block;width:88px;margin:0 8px 8px 0;vertical-align:top\"><div style=\"height:56px;border-radius:6px;background:#ffffff;border:1px solid #8884\"></div><div style=\"font:11px/1.3 monospace;margin-top:4px\">#ffffff<br>card: the only flat colour</div></div><div style=\"display:inline-block;width:88px;margin:0 8px 8px 0;vertical-align:top\"><div style=\"height:56px;border-radius:6px;background:#111111;border:1px solid #8884\"></div><div style=\"font:11px/1.3 monospace;margin-top:4px\">#111111<br>ink: wordmark and serif copy</div></div><div style=\"display:inline-block;width:88px;margin:0 8px 8px 0;vertical-align:top\"><div style=\"height:56px;border-radius:6px;background:#8dc3d9;border:1px solid #8884\"></div><div style=\"font:11px/1.3 monospace;margin-top:4px\">#8dc3d9<br>sky: top of every painting</div></div><div style=\"display:inline-block;width:88px;margin:0 8px 8px 0;vertical-align:top\"><div style=\"height:56px;border-radius:6px;background:#b39e37;border:1px solid #8884\"></div><div style=\"font:11px/1.3 monospace;margin-top:4px\">#b39e37<br>olive field: the big middle </div></div><div style=\"display:inline-block;width:88px;margin:0 8px 8px 0;vertical-align:top\"><div style=\"height:56px;border-radius:6px;background:#485213;border:1px solid #8884\"></div><div style=\"font:11px/1.3 monospace;margin-top:4px\">#485213<br>deep olive: shadows in the g</div></div><div style=\"display:inline-block;width:88px;margin:0 8px 8px 0;vertical-align:top\"><div style=\"height:56px;border-radius:6px;background:#e39b4b;border:1px solid #8884\"></div><div style=\"font:11px/1.3 monospace;margin-top:4px\">#e39b4b<br>ochre: crayon strokes over t</div></div><div style=\"display:inline-block;width:88px;margin:0 8px 8px 0;vertical-align:top\"><div style=\"height:56px;border-radius:6px;background:#f08b5d;border:1px solid #8884\"></div><div style=\"font:11px/1.3 monospace;margin-top:4px\">#f08b5d<br>salmon: the warm lower band</div></div><div style=\"display:inline-block;width:88px;margin:0 8px 8px 0;vertical-align:top\"><div style=\"height:56px;border-radius:6px;background:#f5d4b7;border:1px solid #8884\"></div><div style=\"font:11px/1.3 monospace;margin-top:4px\">#f5d4b7<br>peach: paper showing through</div></div></div>",
+      "x": 1580,
+      "y": 0,
+      "width": 420,
+      "height": 632,
+      "color": "5"
+    },
+    {
+      "id": "t-8",
+      "type": "text",
+      "text": "#### Elements\n\n- **Card:** #ffffff, radius 4px, no shadow, padding about 48px top, text centred, a 40px 1px dash under the wordmark and above the bottom edge.\n- **Stacked cards (web hero):** painted cards offset like a fanned deck, each its own little landscape.\n- **Handwritten notes:** faint pencil script (Mon-Fri times) beside a painting, about 40% opacity, the only informal type.",
+      "x": 1580,
+      "y": 672,
+      "width": 420,
+      "height": 250,
+      "color": "4"
+    },
+    {
+      "id": "t-9",
+      "type": "text",
+      "text": "#### Fonts\n\n**Wordmark:** heavy neo-grotesk, tight spacing (open substitute: Inter Tight 700, letter-spacing -0.03em).\n**Text:** classic book serif, regular, slightly condensed (open substitute: EB Garamond 400).\n\n<div style=\"font:700 44px/1 'Inter Tight',Inter,Helvetica,Arial,sans-serif;letter-spacing:-.03em\">Second</div>\n<div style=\"font:400 20px/1.35 'EB Garamond',Garamond,Georgia,serif;margin-top:10px\">Never explain yourself twice.</div>",
+      "x": 2200,
+      "y": 0,
+      "width": 420,
+      "height": 291,
+      "color": "6"
+    },
+    {
+      "id": "t-10",
+      "type": "text",
+      "text": "#### Type scale\n\n<div style=\"font:700 56px/1 'Inter Tight',Inter,Helvetica,sans-serif;letter-spacing:-.03em\">Second</div><div style=\"font:11px monospace;opacity:.6\">wordmark · 56/56 · 700 · -0.03em</div>\n<div style=\"font:400 22px/1.3 'EB Garamond',Georgia,serif;margin-top:12px\">Never explain yourself twice.</div><div style=\"font:11px monospace;opacity:.6\">headline · 22/29 · 400 serif</div>\n<div style=\"font:400 18px/1.35 'EB Garamond',Georgia,serif;margin-top:12px\">Second keeps the context of your work, so every project starts where you left off.</div><div style=\"font:11px monospace;opacity:.6\">body · 18/24 · 400 serif · centred</div>",
+      "x": 2200,
+      "y": 331,
+      "width": 420,
+      "height": 392,
+      "color": "6"
+    },
+    {
+      "id": "t-11",
+      "type": "text",
+      "text": "#### Motion\n\nNone seen in the saved images. If animated: let the painting drift slowly (a 20-30s pan), and the card stay still.",
+      "x": 2200,
+      "y": 763,
+      "width": 420,
+      "height": 136,
+      "color": "3"
+    },
+    {
+      "id": "t-12",
+      "type": "text",
+      "text": "#### Application\n\nA Revolio Labs waitlist card in this voice: full-bleed pastel field painting, white card, \"Revolio Labs\" set as the grotesk wordmark, one serif line (\"Make the thing you keep thinking about.\") and an email field drawn as a plain 1px underline with a serif placeholder. No buttons with fills: the submit is a serif word with an arrow.",
+      "x": 2200,
+      "y": 939,
+      "width": 580,
+      "height": 193,
+      "color": "2"
+    },
+    {
+      "id": "f-13",
+      "type": "file",
+      "file": "topics/design/chris-nijhof-ui-designer.md",
+      "x": 0,
+      "y": 480,
+      "width": 280,
+      "height": 240
+    }
+  ],
+  "edges": [
+    {
+      "id": "e-3",
+      "fromNode": "t-1",
+      "toNode": "f-2",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e-5",
+      "fromNode": "t-4",
+      "toNode": "f-2",
+      "toEnd": "arrow",
+      "label": "rules for"
+    },
+    {
+      "id": "e-14",
+      "fromNode": "f-2",
+      "toNode": "f-13",
+      "toEnd": "arrow"
+    }
+  ]
+}

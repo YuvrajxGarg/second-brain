@@ -27,3 +27,4 @@ https://x.com/unity3dvfx/status/2126206036075806942?a=FWAMysNd32ZmshGm2xI&s=46
 - [[lastmaglab-top-down-shooter]]: combat game with punchy hit effects
 - [[unreal-november-learning]]: Unreal Engine learning
 - [[liquigen-blood-flipbooks]]: both unreal-engine, vfx
+- [[procedural-impact-frame-vfx]]: both combat, vfx

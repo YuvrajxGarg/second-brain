@@ -45,6 +45,9 @@ scripts/health_report.py weekly health report: links, deploys, MCP cost, vault s
 scripts/mcp_cost.mjs    measures MCP output size in tokens against the local brain.json
 health/                 latest.md + history.jsonl from the Sunday health report (see its README)
 tools/mistakes-to-checks/  the skill that turns repeat agent mistakes into checks
+tools/extract-taste/   the skill: a visual ref -> `## Taste` section on its note + a canvas board
+scripts/taste_canvas.py note <slug> | profile | all: taste boards in canvases/ (Pillow for palettes)
+scripts/taste_measure.mjs <url> <out>: screenshots + measured fonts/colours/radii/motion of a site
 tools/capture-to-brain/    the skill that files notes from ANY chat (MCP capture / GitHub / shell)
 tools/inbox-sort/       steps for the twice-daily Inbox sort scheduled task
 tools/quick-capture/    browser extension that drops captures into inbox/
@@ -526,6 +529,24 @@ from the GRAPH / BOARD / TIMELINE tabs at the top (`site/views.js` + `views.css`
 
 New views go in the `VIEWS` list in `site/views.js` and the nav in `site/index.html`.
 `build_graph.mjs` copies `canvases/` and `views/` to `site/data/canvases.json` and `views.json`.
+
+## Taste boards (Yuvraj's ask 2026-12-06)
+
+"Extract taste to canvas boards" (from the note [[extract-taste-skill]], Ibelick's skill). When he
+says extract the taste, taste board, break down this look or study this design, follow
+`tools/extract-taste/SKILL.md`:
+
+- The taste is **text in the note**: a `## Taste` section (above `## Raw`) with `###` Rules,
+  Palette (`- #hex role: use`), Fonts, Type scale, Signature, Elements, Motion, Layout,
+  Application, measured not guessed (`scripts/taste_measure.mjs` for sites, Pillow for images).
+  Small inline-styled HTML specimens are fine there; nothing else.
+- The board is generated from it: `python3 scripts/taste_canvas.py note <slug>` writes
+  `canvases/taste-<slug>.canvas`; `profile` writes `canvases/taste-profile.canvas`, one group
+  per look in the curated part of TASTE.md with its notes and a measured palette. Rerun
+  `profile` whenever the curated Visual taste changes; `all` redoes every board.
+- Boards show in the site's CANVAS view and open in Obsidian. Hand edits saved from the site
+  are overwritten the next time the script runs for that board.
+- Commit as `taste: <title>`. First example: Second brand identity.
 
 ## Editing from the site
 
