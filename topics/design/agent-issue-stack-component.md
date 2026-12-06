@@ -26,7 +26,7 @@ https://x.com/flohoeller/status/2126273476830875663?a=fbcTpb8TTI6JzyCk1mo&s=20
 - [[tessera-dark-dashboard-ui]]: work-item cards and status pills in a project dashboard
 - [[astryx-design-system]]: component kit built for agent UIs
 - [[vzn-agent-handoff-board]]: UI reference for showing what agents are working on
-- [[yoji-agentic-workspace]]: both ui, agents
-- [[deployment-deck-cards]]: both visual-design, ui
-- [[agent-test-run-visualiser]]: both visual-design, ui
-- [[prompt-history-branch-ui]]: both visual-design, ui, agents
+- [[yoji-agentic-workspace]]: UI for agent tasks
+- [[deployment-deck-cards]]: stacked card decks for progress
+- [[agent-test-run-visualiser]]: showing agent work as UI
+- [[prompt-history-branch-ui]]: same designer, agent UI components

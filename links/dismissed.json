@@ -5,6 +5,8 @@
     "cinematic-film-skill|try-orchestrator-workflow": "judge: a video skill vs a workflow test, only share claude/agents",
     "claude-video-edit|try-orchestrator-workflow": "judge: a video edit vs a workflow test, only share claude/agents",
     "claude-code-reactive-theme|try-orchestrator-workflow": "judge: a terminal theme vs a workflow test, only share claude",
-    "revolio-website|tabworthy-site-directory": "judge: only share the website tag"
+    "revolio-website|tabworthy-site-directory": "judge: only share the website tag",
+    "agent-mistakes-to-checks|try-orchestrator-workflow": "judge: a PR-review prompt vs a workflow test, only share claude/agents",
+    "deployment-deck-cards|sleep-alarm-ui": "judge: an alarm screen vs a deploy widget, only share visual-design/ui"
   }
 }

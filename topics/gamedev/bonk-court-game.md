@@ -21,4 +21,4 @@ Bonk Court: a street-court basketball shooter. Drag up and release to shoot into
 (Imported from his GitHub and Vercel accounts on 2026-11-12, after he asked: "add all the projects that I've already made ... from my GitHub and my Vercel account ... for the context of the second brain and for the agents to pick from.")
 
 ## Notes
-- [[shopify-bfcm-skate-game]]: both threejs, browser-game
+- [[shopify-bfcm-skate-game]]: three.js browser sports games

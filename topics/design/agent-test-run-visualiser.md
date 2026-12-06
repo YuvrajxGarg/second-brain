@@ -25,4 +25,4 @@ https://x.com/zzzzshawn/status/2119398278337073555?a=Qcvq5X3Zx_Z6MIPVy8Y&s=20
 - [[agentic-toasts-ui]]: same idea of showing agent test and build state as tiny data visuals
 - [[deployment-deck-cards]]: build progress as segmented dot bars on dark cards
 - [[agent-issue-stack-component]]: another UI for showing what a coding agent is doing
-- [[dither-waves-card-transition]]: both visual-design, ui
+- [[dither-waves-card-transition]]: dark animated UI cards

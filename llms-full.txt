@@ -205,7 +205,7 @@ https://x.com/art_zucker/status/2128467099198935489?a=KkWs00JLTcDOIrGl2G8&s=46
 ## Notes
 - [[colab-glm-launcher]]: another way to run open models behind coding agents
 - [[agent-config-sync-setup]]: managing several agent harnesses and sessions
-- [[easel-artifacts-app]]: both agents
+- [[easel-artifacts-app]]: agent tools not tied to one model
 
 ============================================================
 MHFRT lip sync addon  (topics/animation/mhfrt-lip-sync-addon.md)
@@ -520,7 +520,7 @@ https://x.com/zzzzshawn/status/2119398278337073555?a=Qcvq5X3Zx_Z6MIPVy8Y&s=20
 - [[agentic-toasts-ui]]: same idea of showing agent test and build state as tiny data visuals
 - [[deployment-deck-cards]]: build progress as segmented dot bars on dark cards
 - [[agent-issue-stack-component]]: another UI for showing what a coding agent is doing
-- [[dither-waves-card-transition]]: both visual-design, ui
+- [[dither-waves-card-transition]]: dark animated UI cards
 
 ============================================================
 SSH post-quantum check  (topics/tech/ssh-post-quantum-check.md)
@@ -628,7 +628,7 @@ https://x.com/machinedelusion/status/2127888722012037334?a=ZNpHM0cOftaLnsv6y8M&s
 ## Notes
 - Post (@Machinedelusion): "One photo in. Separate 3D garments out, ready for any body. TERZI from Imperial College builds each piece of clothing as its own mesh and can refit it from size M up to 6XL without simulation. Weights are non-commercial." https://github.com/emirhanbilgic/TERZI
 - [[omnifabric-garment-to-3d]]: same job (photo to 3D clothing), saved a day earlier; TERZI splits garments and refits sizes
-- [[proteus-clothed-human-dataset]]: both research, 3d-character
+- [[proteus-clothed-human-dataset]]: research on clothed 3D humans
 
 ============================================================
 Proteus human dataset  (topics/gamedev/proteus-clothed-human-dataset.md)
@@ -682,7 +682,7 @@ https://x.com/machinedelusion/status/2127970259457954232?a=IbuiW0sAAqNsBR4mhbY&s
 - Post (@Machinedelusion): "FiatLux from Tencent relights existing video by letting you place and animate lights on a 3D proxy of the scene. A real-time preview drives a video model that adds, removes or replaces the light. Paper only for now." https://jasongzy.github.io/FiatLux/
 - [[ladybug-vfx-app]]: another AI VFX pass on real footage
 - [[depth-lens-emulation-app]]: same idea of fixing the look after capture from a 3D/depth read of the scene
-- [[ltx-ai-compositing-api]]: both vfx, video-generation
+- [[ltx-ai-compositing-api]]: AI tools for matching light in footage
 
 ============================================================
 Depth lens emulation app  (topics/tech/depth-lens-emulation-app.md)
@@ -764,7 +764,7 @@ https://x.com/rhyshanak/status/2127455504540815637?a=mS2c8O1VvzL8dsqkAZQ&s=20
 - [[vzn-agent-handoff-board]]: same idea of agents handing work to each other on one board
 - [[agent-issue-stack-component]]: agent-status UI reference
 - [[agentic-toasts-ui]]: agent notifications UI
-- [[easel-artifacts-app]]: both agent-ui, agents
+- [[easel-artifacts-app]]: open-source apps for working with agents
 
 ============================================================
 Unreal November tutorials  (topics/gamedev/unreal-november-learning.md)
@@ -817,8 +817,8 @@ https://x.com/djhuang322/status/2127491200546381920
 ## Notes
 - [[metahuman-maker-agent-addon]]: also about making 3D characters
 - [[unreal-november-learning]]: stylized MetaHumans to dress
-- [[terzi-photo-to-garments]]: both research, cloth-sim, 3d-character
-- [[proteus-clothed-human-dataset]]: both research, 3d-character
+- [[terzi-photo-to-garments]]: garment photo to 3D, both research
+- [[proteus-clothed-human-dataset]]: research on clothed 3D characters
 
 ============================================================
 Deployment deck cards  (topics/design/deployment-deck-cards.md)
@@ -846,8 +846,8 @@ https://x.com/stoicdesignn/status/2127646050039267684?a=3y1IU6BTTjLF-y1gW9o&s=20
 - [[agent-issue-stack-component]]: same stacked-card status UI
 - [[agentic-toasts-ui]]: animated status notifications
 - [[tessera-dark-dashboard-ui]]: dark dashboard look
-- [[agent-test-run-visualiser]]: both visual-design, ui
-- [[dither-waves-card-transition]]: both visual-design, ui
+- [[agent-test-run-visualiser]]: live dev progress as cards
+- [[dither-waves-card-transition]]: cards that animate state changes
 
 ============================================================
 Daily habits card  (topics/design/daily-habits-card-ui.md)
@@ -902,7 +902,7 @@ https://x.com/witcheer/status/2127455367021973700?a=k3iiSB3sgSwpOAhYO_g&s=20
 - [[obsidian-hermes-agent-workflow]]: the original post this follows up
 - [[agent-mistakes-to-checks]]: same goal, keeping agent corrections from going bad
 - [[second-brain-repo]]: this brain already stages captures in inbox/ and checks frontmatter (check_notes.py)
-- [[agents-md-eval-trim]]: both workflow, agents
+- [[agents-md-eval-trim]]: keeping agent setups lean over time
 
 ============================================================
 Agent config sync  (topics/ai/agent-config-sync-setup.md)
@@ -930,8 +930,8 @@ https://x.com/akacronos/status/2127502791522316510?a=Illt4V0-DC6G8NDikE0&s=20
 - [[skillsync-skills-marketplace]]: also about sharing skills between agents
 - [[ship-mcp-server-tip]]: MCP setup tip
 - [[claude-code-agent-tree]]: multi-agent workflow
-- [[agents-md-eval-trim]]: both claude-code, workflow, agents
-- [[open-model-agent-stack]]: both workflow, agents
+- [[agents-md-eval-trim]]: tidy agent config files
+- [[open-model-agent-stack]]: two people's agent setups
 
 ============================================================
 VZN smart project memory  (topics/tech/vzn-smart-project-memory.md)
@@ -1026,7 +1026,7 @@ smart project memory also should do , log all this as to dos in my brain
 - [[agent-issue-stack-component]]: UI reference for showing what agents are working on
 - [[agentic-toasts-ui]]: status UI reference for agent events
 - 2026-11-30: 2026-11-30: code already exists on branch claude/project-thread-c0xf2o (vzn/VznHandoffBoard.tsx). Check the Activity UI and Agents-tab preview before building.
-- [[yoji-agentic-workspace]]: both agent-ui
+- [[yoji-agentic-workspace]]: UI for managing agent tasks
 
 ============================================================
 Procedural pixel snow scene  (topics/gamedev/procedural-pixel-snow-scene.md)
@@ -1084,7 +1084,7 @@ https://x.com/gokayfem/status/2127102138211876910?a=4qLuKw2TIOAYpsBsWWs&s=46
 
 ## Notes
 - [[anyvfx-shader-skill]]: same author, also agent + GLSL shader work
-- [[shopify-bfcm-skate-game]]: both shader
+- [[shopify-bfcm-skate-game]]: real-time graphics for the browser
 
 ============================================================
 Delegate crew handoffs  (topics/ai/delegate-crew-handoffs.md)
@@ -1154,7 +1154,7 @@ https://x.com/xikhar/status/2126470165609222301?a=Bsc7z2xLb-57VfY6-VY&s=46
 - [[cinematic-film-skill]]: another agent skill that turns a prompt into a finished, styled film
 - [[pixel-art-gaussian-splats]]: also small AI-built 3D diorama worlds with one strong look
 - [[munde-mode-game]]: same warm toy-diorama 3D feel I'm going for there
-- [[shopify-bfcm-skate-game]]: both game-inspiration, threejs
+- [[shopify-bfcm-skate-game]]: three.js game look inspiration
 - [[pixelcore-pixel-skill]]: same idea: an agent skill that bakes one game look into builds
 
 ============================================================
@@ -1186,7 +1186,7 @@ https://x.com/witcheer/status/2126390853027443001?a=DHbC-_fV20U6WadtUKQ&s=46
 - [[agent-mistakes-to-checks]]: same idea of turning corrections into durable skills and checks
 - [[try-orchestrator-workflow]]: also about parallel subagents bringing back summaries
 - [[vzn-smart-project-memory]]: agent plus vault memory setup
-- [[agent-skill-drift-habits]]: both knowledge-base, workflow, agents
+- [[agent-skill-drift-habits]]: witcheer's follow-up to this workflow
 
 ============================================================
 Colab GLM launcher  (topics/ai/colab-glm-launcher.md)
@@ -1219,7 +1219,7 @@ Also add an explaination on the note and here in chat lia5
 - Repo: https://github.com/alesha-pro/tools/tree/main/colab-g4-glm53 (`./start.sh`, `./stop.sh`)
 - Worth checking before use: Colab's terms on long-running SSH/tunnel use, and that it's a third-party uncensored model, so its output quality isn't the same as Claude's.
 - [[model-routing-orchestrator-prompt]]: another way to route coding work to cheaper models
-- [[open-model-agent-stack]]: both llm
+- [[open-model-agent-stack]]: running open models yourself
 
 ============================================================
 Claptrap agent app  (topics/ai/claptrap-agent-app.md)
@@ -1306,7 +1306,7 @@ https://x.com/yasirahmadnoori/status/2126184712376848740?a=bucbUEoBzZ_fGlSVdXA&s
 - [[storage-scanner-ui]]: dark compact utility UI with colour-coded bars
 - [[agentic-toasts-ui]]: same AI-in-the-UI touch as the "Your week, summarized" card
 - [[agent-issue-stack-component]]: card-based app UI reference
-- [[deployment-deck-cards]]: both visual-design, ui
+- [[deployment-deck-cards]]: dark dashboard UI refs
 
 ============================================================
 Hollow Warden Blender repos  (topics/animation/hollow-warden-blender-repos.md)
@@ -1427,7 +1427,7 @@ https://x.com/semichenkko/status/2125295328861511851?a=vWyTF9Ih9JEiL4LxHR8&s=20
 - [[toyxyz-blender-retargeter]]: another free Blender retargeting add-on, like ReNim
 - [[cascadeur-2026-3-release]]: AI-assisted character animation tool saved the same day
 - [[hollow-warden-blender-repos]]: Claude Code character pipeline in Blender
-- [[blender-mcp-vs-cli]]: both claude-code, blender
+- [[blender-mcp-vs-cli]]: Claude scripting Blender with Python
 
 ============================================================
 Chris Nijhof designer  (topics/design/chris-nijhof-ui-designer.md)
@@ -1512,7 +1512,7 @@ Note: Vfx with ai
 - [[revolio-labs-vfx-feature]]: AI-made VFX, the same goal from another angle
 - [[godot-waterfall-texture-array-shader]]: stylised game effect done in a shader
 - [[ladybug-vfx-app]]: another VFX tool to compare against
-- [[glsl-studies-shader-library]]: both shader, agents
+- [[glsl-studies-shader-library]]: same author, GLSL shader work
 
 ============================================================
 Agentic toasts UI  (topics/design/agentic-toasts-ui.md)
@@ -1543,12 +1543,12 @@ https://x.com/pitus_/status/2125962627822100496
 - [[tessera-dark-dashboard-ui]]: polished dark app UI reference
 - [[agent-issue-stack-component]]: UI for showing agent work
 - [[vzn-agent-handoff-board]]: status UI reference for agent events
-- [[yoji-agentic-workspace]]: both ui, agents
-- [[deployment-deck-cards]]: both visual-design, ui
-- [[daily-habits-card-ui]]: both visual-design, ui
-- [[agent-test-run-visualiser]]: both visual-design, ui
-- [[glowing-orb-nav-bar]]: both visual-design, ui
-- [[dither-waves-card-transition]]: both visual-design, ui
+- [[yoji-agentic-workspace]]: UI for agent events
+- [[deployment-deck-cards]]: status cards for dev events
+- [[daily-habits-card-ui]]: small polished status cards
+- [[agent-test-run-visualiser]]: showing agent work as UI
+- [[glowing-orb-nav-bar]]: polished dark UI details
+- [[dither-waves-card-transition]]: animated dark UI cards
 
 ============================================================
 Agent issue stack  (topics/design/agent-issue-stack-component.md)
@@ -1578,10 +1578,10 @@ https://x.com/flohoeller/status/2126273476830875663?a=fbcTpb8TTI6JzyCk1mo&s=20
 - [[tessera-dark-dashboard-ui]]: work-item cards and status pills in a project dashboard
 - [[astryx-design-system]]: component kit built for agent UIs
 - [[vzn-agent-handoff-board]]: UI reference for showing what agents are working on
-- [[yoji-agentic-workspace]]: both ui, agents
-- [[deployment-deck-cards]]: both visual-design, ui
-- [[agent-test-run-visualiser]]: both visual-design, ui
-- [[prompt-history-branch-ui]]: both visual-design, ui, agents
+- [[yoji-agentic-workspace]]: UI for agent tasks
+- [[deployment-deck-cards]]: stacked card decks for progress
+- [[agent-test-run-visualiser]]: showing agent work as UI
+- [[prompt-history-branch-ui]]: same designer, agent UI components
 
 ============================================================
 AI texturing addon  (topics/gamedev/ai-texturing-blender-addon.md)
@@ -1945,7 +1945,7 @@ https://x.com/joshuajohnsonai/status/2122836076515799287?a=tpNaFMTm4-1G6dSP2vc&s
 
 ## Notes
 Related: [[blender-mcp-storybook-hero-workflow]] (another agent-driven Blender character workflow).
-- [[unreal-november-learning]]: both 3d-character, mcp
+- [[unreal-november-learning]]: MetaHumans and agents in Unreal
 
 ============================================================
 Claude video edit  (topics/video-editing/claude-video-edit.md)
@@ -2026,10 +2026,10 @@ Start a fresh subagent (not a fork) as the judge. Give it the table and the diff
 A table: mistake, times seen, examples, fix type, the CLAUDE.md lines to delete. Then the diffs. Stop and wait for my yes.
 </output>
 ```
-- [[ai-group-shot-retouch]]: names this note; both workflow, claude
+- [[ai-group-shot-retouch]]: a job whose corrections became rules
 - [[obsidian-hermes-agent-workflow]]: another way to run agents on a shared vault
-- [[agent-skill-drift-habits]]: both workflow, agents
-- [[agents-md-eval-trim]]: both prompting, workflow, agents
+- [[agent-skill-drift-habits]]: stopping agents from drifting
+- [[agents-md-eval-trim]]: turn rules into checks, trim the file
 
 ============================================================
 Strawhat homelab dashboard  (topics/design/strawhat-homelab-dashboard.md)
@@ -2181,8 +2181,8 @@ The frame shows the full 15-item list next to the speaker, with a code card read
 https://www.instagram.com/reel/Dfvvp0DtB_W/?exln=MWl0N2VuZXMwZDVkdg==
 
 ## Notes
-- [[agent-secret-swap-proxy]]: both security
-- [[ssh-post-quantum-check]]: both security
+- [[agent-secret-swap-proxy]]: keeping API keys safe
+- [[ssh-post-quantum-check]]: quick security checks
 
 ============================================================
 Unslop UI skill  (topics/design/unslop-ui-skill.md)
@@ -2237,7 +2237,7 @@ https://x.com/asynkimo/status/2121716250820964431
 Related: [[pixel-search-sprite-database]], [[godot-waterfall-texture-array-shader]]
 - [[pixel-art-gaussian-splats]]: pixel art that turns in 3D
 - [[sprite-stacking-canvas-skill]]: named here; both sprites, pixel-art
-- [[procedural-pixel-snow-scene]]: both pixel-art
+- [[procedural-pixel-snow-scene]]: pixel art with depth and motion
 
 ============================================================
 Raea render engine  (topics/ai/raea-render-engine.md)
@@ -2376,7 +2376,7 @@ This is a cool 3D short film skill. It also has a link of the repo in the captio
 Repo: https://github.com/Leonxlnx/escapement
 - [[raea-render-engine]]: agents writing code that renders video
 - [[claude-video-tools-compared]]: Claude making 3D video scenes
-- [[blender-mcp-vs-cli]]: both 3d-art, blender
+- [[blender-mcp-vs-cli]]: Blender work done with AI
 
 ============================================================
 Viggle Remake model  (topics/video-editing/viggle-remake-open-model.md)
@@ -2470,7 +2470,7 @@ I said in a game.
 - Related: [[line-art-mocap-workflow]] (another mocap animation workflow)
 - [[cascadeur-2026-3-release]]: mocap and retargeting tool
 - [[claude-blender-samurai-build]]: Blender rig to retarget onto
-- [[mhfrt-lip-sync-addon]]: both rigging, blender
+- [[mhfrt-lip-sync-addon]]: Blender add-ons for character animation
 
 ============================================================
 Stick It Up stickers  (topics/design/stick-it-up-stickers.md)
@@ -2522,7 +2522,7 @@ https://x.com/PostiauxCharles/status/2121248954260267411?a=dqYMENsunRd2qlnudcQ&s
 ## Notes
 - Read via Social Reader (single post + video frames).
 - Related: [[storage-scanner-ui]] (same dark dot-matrix data-viz look)
-- [[daily-habits-card-ui]]: both visual-design, ui
+- [[daily-habits-card-ui]]: daily tracking UI concepts
 
 ============================================================
 RelayVSR video upscaler  (topics/video-editing/relayvsr-video-upscaler.md)
@@ -2709,7 +2709,7 @@ https://x.com/msiddique26/status/2120936635856752710?a=GwvEyei1_uCW0hST4Sg&s=20
 ## Notes
 - Post text: "Experimenting with different styles. Let's see what blooms! 🌸"
 - Related: [[people-of-bengaluru-site]]
-- [[animejs-v5-animation-editor]]: both website
+- [[animejs-v5-animation-editor]]: animated web motion
 
 ============================================================
 pxlengine 3D engine  (topics/tech/pxlengine-3d-engine.md)
@@ -3053,10 +3053,10 @@ This second brain: every link, idea and reference he dumps in chat filed as one 
 (Imported from his GitHub and Vercel accounts on 2026-11-12, after he asked: "add all the projects that I've already made ... from my GitHub and my Vercel account ... for the context of the second brain and for the agents to pick from.")
 
 ## Notes
-- [[social-reader-mcp]]: names this note; both mcp, agents
+- [[social-reader-mcp]]: reads the social links filed here
 - [[pxlvzn-label]]: a PXLVZN side project
 - [[obsidian-hermes-agent-workflow]]: another agent-ready knowledge vault
-- [[agent-skill-drift-habits]]: both knowledge-base, agents
+- [[agent-skill-drift-habits]]: same notes-in-git agent setup
 
 ============================================================
 Saturday off tracker  (topics/revolio/saturday-off-tracker.md)
@@ -3295,7 +3295,7 @@ games.revolio.media: the Revolio Labs home as a scroll-driven three.js side-scro
 
 ## Notes
 - Company: [[revolio-labs]].
-- [[animejs-v5-animation-editor]]: both creative-coding
+- [[animejs-v5-animation-editor]]: web animation for the Labs site
 
 ============================================================
 Revolio Labs app  (topics/revolio/revolio-labs-app.md)
@@ -3322,7 +3322,7 @@ Also for context, you can add like what Rivolio is, where it's a company that I 
 - Repo is private: keep its code, prompts, providers and model routing out of public notes.
 - Previous version: [[revolio-studio-v1]]. Company: [[revolio-labs]].
 - Wanted feature: [[revolio-labs-vfx-feature]].
-- [[glowing-orb-nav-bar]]: both revolio-labs
+- [[glowing-orb-nav-bar]]: UI look for the Labs app
 
 ============================================================
 Revolio Labs  (topics/revolio/revolio-labs.md)
@@ -3645,7 +3645,7 @@ https://www.instagram.com/reel/DfnLpaPoNIf/?exln=NGpjOXc5NGVnaTB4
 - Caption: "Comment LENS and I'll send you my lens cheat sheet. #aivideo #seedance #aifilm #promptengineering #cinematography"
 - Read via Social Reader (caption + 4 video frames). No comment from Yuvraj, so filed as a technique.
 - Related: [[impossible-weapon-knight-animation]]
-- [[depth-lens-emulation-app]]: both cinematography
+- [[depth-lens-emulation-app]]: how lenses shape a shot
 
 ============================================================
 Impossible Weapon animation  (topics/animation/impossible-weapon-knight-animation.md)
@@ -3939,7 +3939,7 @@ Bonk Court: a street-court basketball shooter. Drag up and release to shoot into
 (Imported from his GitHub and Vercel accounts on 2026-11-12, after he asked: "add all the projects that I've already made ... from my GitHub and my Vercel account ... for the context of the second brain and for the agents to pick from.")
 
 ## Notes
-- [[shopify-bfcm-skate-game]]: both threejs, browser-game
+- [[shopify-bfcm-skate-game]]: three.js browser sports games
 
 ============================================================
 TikTok slideshow playbook  (topics/business/tiktok-slideshow-app-marketing.md)
@@ -4084,7 +4084,7 @@ https://x.com/voxyz_ai/status/2120199820887593304?a=b908V0171pUheO52HyM&s=46
 - Read via Social Reader (single post + image).
 - Related: [[ship-mcp-server-tip]]
 - [[claude-live-ui-comments]]: another Claude Code working habit
-- [[agent-config-sync-setup]]: both workflow, agents
+- [[agent-config-sync-setup]]: ways to set up coding agents
 
 ============================================================
 Captcha launch film  (topics/design/captcha-launch-film.md)
@@ -4247,7 +4247,7 @@ https://x.com/joncphillips/status/2119849328776819015?a=Z3l5nVctRmqPxIZ0jaM&s=46
 
 ## Notes
 Related: [[patch-gamedev-platform]] (ships its tools as a CLI and MCP).
-- [[agent-config-sync-setup]]: both mcp, agents
+- [[agent-config-sync-setup]]: practical agent tooling tips
 
 ============================================================
 Roboflow re-ID tool  (topics/ai/roboflow-reid-tool.md)
@@ -4423,7 +4423,7 @@ https://x.com/jkeatn/status/2119874007382299087?a=qmaQJLw2n-8etCxrBCc&s=46
 
 ## Notes
 Idea worth trying for game art: procedural, code-placed brush strokes instead of image models.
-- [[procedural-pixel-snow-scene]]: both creative-coding
+- [[procedural-pixel-snow-scene]]: art made entirely in code
 
 ============================================================
 Astryx design system  (topics/design/astryx-design-system.md)

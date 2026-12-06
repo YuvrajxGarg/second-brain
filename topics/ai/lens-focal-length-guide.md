@@ -26,4 +26,4 @@ https://www.instagram.com/reel/DfnLpaPoNIf/?exln=NGpjOXc5NGVnaTB4
 - Caption: "Comment LENS and I'll send you my lens cheat sheet. #aivideo #seedance #aifilm #promptengineering #cinematography"
 - Read via Social Reader (caption + 4 video frames). No comment from Yuvraj, so filed as a technique.
 - Related: [[impossible-weapon-knight-animation]]
-- [[depth-lens-emulation-app]]: both cinematography
+- [[depth-lens-emulation-app]]: how lenses shape a shot

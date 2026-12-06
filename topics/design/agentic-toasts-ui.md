@@ -27,9 +27,9 @@ https://x.com/pitus_/status/2125962627822100496
 - [[tessera-dark-dashboard-ui]]: polished dark app UI reference
 - [[agent-issue-stack-component]]: UI for showing agent work
 - [[vzn-agent-handoff-board]]: status UI reference for agent events
-- [[yoji-agentic-workspace]]: both ui, agents
-- [[deployment-deck-cards]]: both visual-design, ui
-- [[daily-habits-card-ui]]: both visual-design, ui
-- [[agent-test-run-visualiser]]: both visual-design, ui
-- [[glowing-orb-nav-bar]]: both visual-design, ui
-- [[dither-waves-card-transition]]: both visual-design, ui
+- [[yoji-agentic-workspace]]: UI for agent events
+- [[deployment-deck-cards]]: status cards for dev events
+- [[daily-habits-card-ui]]: small polished status cards
+- [[agent-test-run-visualiser]]: showing agent work as UI
+- [[glowing-orb-nav-bar]]: polished dark UI details
+- [[dither-waves-card-transition]]: animated dark UI cards

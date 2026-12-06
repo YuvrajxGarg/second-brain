@@ -29,4 +29,4 @@ Note: Vfx with ai
 - [[revolio-labs-vfx-feature]]: AI-made VFX, the same goal from another angle
 - [[godot-waterfall-texture-array-shader]]: stylised game effect done in a shader
 - [[ladybug-vfx-app]]: another VFX tool to compare against
-- [[glsl-studies-shader-library]]: both shader, agents
+- [[glsl-studies-shader-library]]: same author, GLSL shader work

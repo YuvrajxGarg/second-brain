@@ -24,4 +24,4 @@ https://x.com/gokayfem/status/2127102138211876910?a=4qLuKw2TIOAYpsBsWWs&s=46
 
 ## Notes
 - [[anyvfx-shader-skill]]: same author, also agent + GLSL shader work
-- [[shopify-bfcm-skate-game]]: both shader
+- [[shopify-bfcm-skate-game]]: real-time graphics for the browser

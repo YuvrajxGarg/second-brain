@@ -24,5 +24,5 @@ https://x.com/akacronos/status/2127502791522316510?a=Illt4V0-DC6G8NDikE0&s=20
 - [[skillsync-skills-marketplace]]: also about sharing skills between agents
 - [[ship-mcp-server-tip]]: MCP setup tip
 - [[claude-code-agent-tree]]: multi-agent workflow
-- [[agents-md-eval-trim]]: both claude-code, workflow, agents
-- [[open-model-agent-stack]]: both workflow, agents
+- [[agents-md-eval-trim]]: tidy agent config files
+- [[open-model-agent-stack]]: two people's agent setups

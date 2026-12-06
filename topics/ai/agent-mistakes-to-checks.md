@@ -51,7 +51,7 @@ Start a fresh subagent (not a fork) as the judge. Give it the table and the diff
 A table: mistake, times seen, examples, fix type, the CLAUDE.md lines to delete. Then the diffs. Stop and wait for my yes.
 </output>
 ```
-- [[ai-group-shot-retouch]]: names this note; both workflow, claude
+- [[ai-group-shot-retouch]]: a job whose corrections became rules
 - [[obsidian-hermes-agent-workflow]]: another way to run agents on a shared vault
-- [[agent-skill-drift-habits]]: both workflow, agents
-- [[agents-md-eval-trim]]: both prompting, workflow, agents
+- [[agent-skill-drift-habits]]: stopping agents from drifting
+- [[agents-md-eval-trim]]: turn rules into checks, trim the file

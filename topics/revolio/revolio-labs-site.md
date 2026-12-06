@@ -22,4 +22,4 @@ games.revolio.media: the Revolio Labs home as a scroll-driven three.js side-scro
 
 ## Notes
 - Company: [[revolio-labs]].
-- [[animejs-v5-animation-editor]]: both creative-coding
+- [[animejs-v5-animation-editor]]: web animation for the Labs site

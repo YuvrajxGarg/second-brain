@@ -28,5 +28,5 @@ https://x.com/xikhar/status/2126470165609222301?a=Bsc7z2xLb-57VfY6-VY&s=46
 - [[cinematic-film-skill]]: another agent skill that turns a prompt into a finished, styled film
 - [[pixel-art-gaussian-splats]]: also small AI-built 3D diorama worlds with one strong look
 - [[munde-mode-game]]: same warm toy-diorama 3D feel I'm going for there
-- [[shopify-bfcm-skate-game]]: both game-inspiration, threejs
+- [[shopify-bfcm-skate-game]]: three.js game look inspiration
 - [[pixelcore-pixel-skill]]: same idea: an agent skill that bakes one game look into builds

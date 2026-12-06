@@ -20,7 +20,7 @@ This second brain: every link, idea and reference he dumps in chat filed as one 
 (Imported from his GitHub and Vercel accounts on 2026-11-12, after he asked: "add all the projects that I've already made ... from my GitHub and my Vercel account ... for the context of the second brain and for the agents to pick from.")
 
 ## Notes
-- [[social-reader-mcp]]: names this note; both mcp, agents
+- [[social-reader-mcp]]: reads the social links filed here
 - [[pxlvzn-label]]: a PXLVZN side project
 - [[obsidian-hermes-agent-workflow]]: another agent-ready knowledge vault
-- [[agent-skill-drift-habits]]: both knowledge-base, agents
+- [[agent-skill-drift-habits]]: same notes-in-git agent setup

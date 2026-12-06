@@ -23,5 +23,5 @@ https://x.com/djhuang322/status/2127491200546381920
 ## Notes
 - [[metahuman-maker-agent-addon]]: also about making 3D characters
 - [[unreal-november-learning]]: stylized MetaHumans to dress
-- [[terzi-photo-to-garments]]: both research, cloth-sim, 3d-character
-- [[proteus-clothed-human-dataset]]: both research, 3d-character
+- [[terzi-photo-to-garments]]: garment photo to 3D, both research
+- [[proteus-clothed-human-dataset]]: research on clothed 3D characters

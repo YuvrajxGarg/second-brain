@@ -25,4 +25,4 @@ https://x.com/witcheer/status/2127455367021973700?a=k3iiSB3sgSwpOAhYO_g&s=20
 - [[obsidian-hermes-agent-workflow]]: the original post this follows up
 - [[agent-mistakes-to-checks]]: same goal, keeping agent corrections from going bad
 - [[second-brain-repo]]: this brain already stages captures in inbox/ and checks frontmatter (check_notes.py)
-- [[agents-md-eval-trim]]: both workflow, agents
+- [[agents-md-eval-trim]]: keeping agent setups lean over time

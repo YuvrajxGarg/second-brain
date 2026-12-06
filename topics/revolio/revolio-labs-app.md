@@ -26,4 +26,4 @@ Also for context, you can add like what Rivolio is, where it's a company that I 
 - Repo is private: keep its code, prompts, providers and model routing out of public notes.
 - Previous version: [[revolio-studio-v1]]. Company: [[revolio-labs]].
 - Wanted feature: [[revolio-labs-vfx-feature]].
-- [[glowing-orb-nav-bar]]: both revolio-labs
+- [[glowing-orb-nav-bar]]: UI look for the Labs app

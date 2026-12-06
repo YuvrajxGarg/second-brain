@@ -24,4 +24,4 @@ https://x.com/voxyz_ai/status/2120199820887593304?a=b908V0171pUheO52HyM&s=46
 - Read via Social Reader (single post + image).
 - Related: [[ship-mcp-server-tip]]
 - [[claude-live-ui-comments]]: another Claude Code working habit
-- [[agent-config-sync-setup]]: both workflow, agents
+- [[agent-config-sync-setup]]: ways to set up coding agents

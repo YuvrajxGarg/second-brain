@@ -24,5 +24,5 @@ https://x.com/stoicdesignn/status/2127646050039267684?a=3y1IU6BTTjLF-y1gW9o&s=20
 - [[agent-issue-stack-component]]: same stacked-card status UI
 - [[agentic-toasts-ui]]: animated status notifications
 - [[tessera-dark-dashboard-ui]]: dark dashboard look
-- [[agent-test-run-visualiser]]: both visual-design, ui
-- [[dither-waves-card-transition]]: both visual-design, ui
+- [[agent-test-run-visualiser]]: live dev progress as cards
+- [[dither-waves-card-transition]]: cards that animate state changes

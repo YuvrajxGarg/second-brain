@@ -27,4 +27,4 @@ https://x.com/witcheer/status/2126390853027443001?a=DHbC-_fV20U6WadtUKQ&s=46
 - [[agent-mistakes-to-checks]]: same idea of turning corrections into durable skills and checks
 - [[try-orchestrator-workflow]]: also about parallel subagents bringing back summaries
 - [[vzn-smart-project-memory]]: agent plus vault memory setup
-- [[agent-skill-drift-habits]]: both knowledge-base, workflow, agents
+- [[agent-skill-drift-habits]]: witcheer's follow-up to this workflow
