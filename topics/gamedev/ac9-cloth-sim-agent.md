@@ -29,3 +29,4 @@ https://x.com/goguma_93/status/2129213680026075566?a=uLgV0TgwTd4P-Q3sUWc&s=46
 - [[omnifabric-garment-to-3d]]: another way to get sim-ready 3D garments
 - [[terzi-photo-to-garments]]: photo to refittable 3D garments
 - [[claude-blender-samurai-build]]: Claude driving Blender for a 3D character
+- [[nedo-neural-cloth-solver]]: both cloth-sim

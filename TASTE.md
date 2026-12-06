@@ -110,7 +110,7 @@ _Last curated: 2026-11-15 (added pixel art in 3D: gaussian splat dioramas and sp
 
 ## Evidence (generated)
 
-_From 169 entries, 87 with style notes. Rebuilt on every filing._
+_From 171 entries, 89 with style notes. Rebuilt on every filing._
 
 ### What he saves, by kind
 
@@ -119,8 +119,8 @@ _From 169 entries, 87 with style notes. Rebuilt on every filing._
 - `style-ref`: 22
 - `website-ref`: 6
 - `game-ref`: 4
-- `tool`: 28
-- `technique`: 35
+- `tool`: 29
+- `technique`: 36
 - `advice`: 7
 - `idea`: 3
 - `thought`: 3
@@ -130,7 +130,7 @@ _From 169 entries, 87 with style notes. Rebuilt on every filing._
 
 ### Top tags
 
-#own-project (42), #agents (32), #inspiration (31), #to-try (30), #open-source (28), #claude (21), #ui (21), #visual-design (19), #reference (18), #desktop-app (17), #browser-game (14), #mcp (14), #blender (13), #3d-character (12), #pxlvzn (12), #workflow (12), #vfx (11), #revolio-labs (10), #video-generation (10), #pixel-art (9)
+#own-project (42), #agents (32), #inspiration (31), #to-try (30), #open-source (28), #claude (21), #ui (21), #visual-design (19), #reference (18), #desktop-app (17), #browser-game (14), #mcp (14), #blender (13), #3d-character (12), #pxlvzn (12), #vfx (12), #workflow (12), #revolio-labs (10), #video-generation (10), #pixel-art (9)
 
 ### Style notes and where they come from
 
@@ -190,6 +190,7 @@ _From 169 entries, 87 with style notes. Rebuilt on every filing._
 - **clean light card ui**: [Daily habits card](topics/design/daily-habits-card-ui.md)
 - **clean sans type**: [Revolio Labs](topics/revolio/revolio-labs.md)
 - **clean stylised 3d**: [Lastmaglab shooter style](topics/gamedev/lastmaglab-top-down-shooter.md)
+- **clean white studio**: [NeDO physics solver](topics/gamedev/nedo-neural-cloth-solver.md)
 - **cold teal grade**: [GitHub CD-ROM ad](topics/business/github-cd-rom-ad.md)
 - **colour per build stage**: [Deployment deck cards](topics/design/deployment-deck-cards.md)
 - **colour-coded categories**: [Storage scanner UI](topics/design/storage-scanner-ui.md)
@@ -254,6 +255,7 @@ _From 169 entries, 87 with style notes. Rebuilt on every filing._
 - **glass panel ui**: [TV Stack toy](topics/gamedev/tv-stack-music-toy.md)
 - **glitch**: [Ladybug VFX app](topics/video-editing/ladybug-vfx-app.md)
 - **glossy abstract 3d**: [ARC 3D art dataset](topics/design/arc-3d-art-dataset.md)
+- **glossy red blood splashes**: [LiquiGen blood flipbooks](topics/gamedev/liquigen-blood-flipbooks.md)
 - **gloved hands with pistol**: [Unity bodycam hands](topics/animation/unity-bodycam-ik-hands.md)
 - **glowing cards**: [Ace Of Frames reel](topics/video-editing/ace-of-frames-reel.md)
 - **glowing dot-matrix storage bar**: [Storage scanner UI](topics/design/storage-scanner-ui.md)
@@ -271,6 +273,7 @@ _From 169 entries, 87 with style notes. Rebuilt on every filing._
 - **green checkmark accents**: [Daily habits card](topics/design/daily-habits-card-ui.md)
 - **green screen studio capture**: [4DGS video test](topics/video-editing/4dgs-single-video-test.md)
 - **grey clay mannequin**: [AC9 Cloth Sim agent](topics/gamedev/ac9-cloth-sim-agent.md)
+- **grey grid test level**: [LiquiGen blood flipbooks](topics/gamedev/liquigen-blood-flipbooks.md)
 - **grid of category cards with counts**: [Tabworthy site directory](topics/tech/tabworthy-site-directory.md)
 - **gritty scarred skin detail**: [MetaHuman Maker addon](topics/gamedev/metahuman-maker-agent-addon.md)
 - **grounded contact shadows**: [LTX compositing API](topics/video-editing/ltx-ai-compositing-api.md)
@@ -318,6 +321,7 @@ _From 169 entries, 87 with style notes. Rebuilt on every filing._
 - **mumbai kaali-peeli illustration**: [Meter Down concept](topics/gamedev/meter-down-concept.md)
 - **node map of servers**: [Strawhat homelab dashboard](topics/design/strawhat-homelab-dashboard.md)
 - **node-based addon ui**: [AI texturing addon](topics/gamedev/ai-texturing-blender-addon.md)
+- **nvidia style title bars**: [NeDO physics solver](topics/gamedev/nedo-neural-cloth-solver.md)
 - **one continuous camera move**: [Cinematic film skill](topics/video-editing/cinematic-film-skill.md)
 - **one flat pastel colour per character**: [Toyxyz retarget add-on](topics/animation/toyxyz-blender-retargeter.md)
 - **one-hue monochrome palettes**: [Pixel-art gaussian splats](topics/gamedev/pixel-art-gaussian-splats.md)
@@ -329,6 +333,7 @@ _From 169 entries, 87 with style notes. Rebuilt on every filing._
 - **painterly stylised 3d**: [Impossible Weapon animation](topics/animation/impossible-weapon-knight-animation.md)
 - **particle dissolve on delete**: [Storage scanner UI](topics/design/storage-scanner-ui.md)
 - **pastel blocks**: [ARC 3D art dataset](topics/design/arc-3d-art-dataset.md)
+- **pastel layered garments on grey mannequins**: [NeDO physics solver](topics/gamedev/nedo-neural-cloth-solver.md)
 - **pastel pink hardware knob**: [Transition plugin idea](topics/video-editing/transition-plugin-idea.md)
 - **photoreal metahuman faces**: [MetaHuman Maker addon](topics/gamedev/metahuman-maker-agent-addon.md)
 - **photoreal product textures**: [AI texturing addon](topics/gamedev/ai-texturing-blender-addon.md)
@@ -427,6 +432,7 @@ _From 169 entries, 87 with style notes. Rebuilt on every filing._
 - **warm storybook palette**: [Papercraft agent skill](topics/gamedev/papercraft-agent-skill.md)
 - **warm sunlit haze**: [GLSL Studies library](topics/gamedev/glsl-studies-shader-library.md)
 - **warm toy diorama 3d**: [Munde Mode game](topics/revolio/munde-mode-game.md)
+- **white mannequin character**: [LiquiGen blood flipbooks](topics/gamedev/liquigen-blood-flipbooks.md)
 - **wine red accent**: [Wedding co-op game](topics/gamedev/wedding-co-op-game.md)
 - **wobbly hand-drawn black line art**: [Line art mocap workflow](topics/animation/line-art-mocap-workflow.md)
 - **wooden sign hud**: [Claude Code reactive theme](topics/ai/claude-code-reactive-theme.md)
@@ -434,6 +440,7 @@ _From 169 entries, 87 with style notes. Rebuilt on every filing._
 
 ### Every reference with his reason
 
+- [NeDO physics solver](topics/gamedev/nedo-neural-cloth-solver.md) (`tool`): a tiny neural solver for cloth, soft bodies and fracture that runs in real time on a laptop or phone
 - [Prompt history UI](topics/design/prompt-history-branch-ui.md) (`style-ref`): a prompt history where every edit becomes a branch instead of overwriting the last answer
 - [Open model agent stack](topics/ai/open-model-agent-stack.md) (`tool`): an all open-source coding agent setup that logs every trace so it can be distilled into a model later
 - [MHFRT lip sync addon](topics/animation/mhfrt-lip-sync-addon.md) (`tool`): automatic lip sync from a voice file for talking characters in Blender
