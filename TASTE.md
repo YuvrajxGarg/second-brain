@@ -110,7 +110,7 @@ _Last curated: 2026-11-15 (added pixel art in 3D: gaussian splat dioramas and sp
 
 ## Evidence (generated)
 
-_From 171 entries, 89 with style notes. Rebuilt on every filing._
+_From 172 entries, 90 with style notes. Rebuilt on every filing._
 
 ### What he saves, by kind
 
@@ -120,7 +120,7 @@ _From 171 entries, 89 with style notes. Rebuilt on every filing._
 - `website-ref`: 6
 - `game-ref`: 4
 - `tool`: 29
-- `technique`: 36
+- `technique`: 37
 - `advice`: 7
 - `idea`: 3
 - `thought`: 3
@@ -130,7 +130,7 @@ _From 171 entries, 89 with style notes. Rebuilt on every filing._
 
 ### Top tags
 
-#own-project (42), #agents (32), #inspiration (31), #to-try (30), #open-source (28), #claude (21), #ui (21), #visual-design (19), #reference (18), #desktop-app (17), #browser-game (14), #mcp (14), #blender (13), #3d-character (12), #pxlvzn (12), #vfx (12), #workflow (12), #revolio-labs (10), #video-generation (10), #pixel-art (9)
+#own-project (42), #agents (32), #inspiration (31), #to-try (30), #open-source (28), #claude (21), #ui (21), #visual-design (19), #reference (18), #desktop-app (17), #mcp (15), #browser-game (14), #3d-character (13), #blender (13), #pxlvzn (12), #vfx (12), #workflow (12), #revolio-labs (10), #video-generation (10), #pixel-art (9)
 
 ### Style notes and where they come from
 
@@ -210,6 +210,7 @@ _From 171 entries, 89 with style notes. Rebuilt on every filing._
 - **dark compact utility card**: [Storage scanner UI](topics/design/storage-scanner-ui.md)
 - **dark grey blender viewport grid**: [Toyxyz retarget add-on](topics/animation/toyxyz-blender-retargeter.md)
 - **dark ios cards**: [Tiny 3D exercise animations](topics/tech/tiny-3d-exercise-animations.md)
+- **dark lineup stage**: [Gemini Tripo characters](topics/gamedev/gemini-tripo-character-pipeline.md)
 - **dark macro clockwork**: [Escapement Blender film](topics/ai/escapement-blender-short-film.md)
 - **dark menu bar popover**: [DIT offload checker](topics/video-editing/dit-offload-checker-idea.md)
 - **dark minimal camera ui with orange accents**: [Depth lens emulation app](topics/tech/depth-lens-emulation-app.md)
@@ -260,6 +261,7 @@ _From 171 entries, 89 with style notes. Rebuilt on every filing._
 - **glowing cards**: [Ace Of Frames reel](topics/video-editing/ace-of-frames-reel.md)
 - **glowing dot-matrix storage bar**: [Storage scanner UI](topics/design/storage-scanner-ui.md)
 - **glowing energy rings**: [AnyVFX shader skill](topics/gamedev/anyvfx-shader-skill.md)
+- **glowing furnace grilles**: [Gemini Tripo characters](topics/gamedev/gemini-tripo-character-pipeline.md)
 - **glowing gold building clusters**: [Flat Finder map](topics/design/flat-finder-map.md)
 - **glowing liquid glass orb**: [Glowing orb nav](topics/revolio/glowing-orb-nav-bar.md)
 - **glowing particles**: [Pixel-art gaussian splats](topics/gamedev/pixel-art-gaussian-splats.md)
@@ -367,6 +369,7 @@ _From 171 entries, 89 with style notes. Rebuilt on every filing._
 - **rotatable mini 3d figures as list icons**: [Tiny 3D exercise animations](topics/tech/tiny-3d-exercise-animations.md)
 - **rounded white cards on light grey**: [Agentic toasts UI](topics/design/agentic-toasts-ui.md)
 - **rusted hippie van in fog**: [Blender MCP vs CLI](topics/ai/blender-mcp-vs-cli.md)
+- **rusted red and black metal**: [Gemini Tripo characters](topics/gamedev/gemini-tripo-character-pipeline.md)
 - **sandy top-down battlefield**: [Sprite stacking skill](topics/gamedev/sprite-stacking-canvas-skill.md)
 - **scroll side-scroller**: [Revolio Labs site](topics/revolio/revolio-labs-site.md)
 - **scrubbable timeline**: [Sleep alarm UI](topics/design/sleep-alarm-ui.md)
@@ -397,6 +400,8 @@ _From 171 entries, 89 with style notes. Rebuilt on every filing._
 - **stacked dark cards**: [Deployment deck cards](topics/design/deployment-deck-cards.md)
 - **stacked issue cards**: [Agent issue stack](topics/design/agent-issue-stack-component.md)
 - **stamps and highlighter swipes**: [Cinematic film skill](topics/video-editing/cinematic-film-skill.md)
+- **steam vents and ember particles**: [Gemini Tripo characters](topics/gamedev/gemini-tripo-character-pipeline.md)
+- **steampunk armoured knights**: [Gemini Tripo characters](topics/gamedev/gemini-tripo-character-pipeline.md)
 - **stock ticker ui**: [SLANGDAQ game](topics/revolio/slangdaq-game.md)
 - **storybook meadow with windmill**: [Claude video tools compared](topics/video-editing/claude-video-tools-compared.md)
 - **striped test room**: [Unity bodycam hands](topics/animation/unity-bodycam-ik-hands.md)
