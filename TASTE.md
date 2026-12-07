@@ -110,7 +110,7 @@ _Last curated: 2026-11-15 (added pixel art in 3D: gaussian splat dioramas and sp
 
 ## Evidence (generated)
 
-_From 176 entries, 94 with style notes. Rebuilt on every filing._
+_From 177 entries, 94 with style notes. Rebuilt on every filing._
 
 ### What he saves, by kind
 
@@ -118,7 +118,7 @@ _From 176 entries, 94 with style notes. Rebuilt on every filing._
 - `asset-source`: 4
 - `style-ref`: 22
 - `website-ref`: 6
-- `game-ref`: 4
+- `game-ref`: 5
 - `tool`: 30
 - `technique`: 40
 - `advice`: 7
@@ -459,6 +459,7 @@ _From 176 entries, 94 with style notes. Rebuilt on every filing._
 
 ### Every reference with his reason
 
+- [Indie game playthrough](inbox/2026-12-07-153416-i-play-my-game.md) (`game-ref`): unknown yet
 - [NeDO physics solver](topics/gamedev/nedo-neural-cloth-solver.md) (`tool`): a tiny neural solver for cloth, soft bodies and fracture that runs in real time on a laptop or phone
 - [Extract-taste skill](topics/design/extract-taste-skill.md) (`tool`): study how things I like are designed and pull that taste onto canvas boards in my brain
 - [Prompt history UI](topics/design/prompt-history-branch-ui.md) (`style-ref`): a prompt history where every edit becomes a branch instead of overwriting the last answer
