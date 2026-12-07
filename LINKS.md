@@ -59,7 +59,7 @@ Strong ones (score 0.35+) get a backlink automatically with `--fix`.
 - PXLVZN label -> BulkBros gym app · 0.177
 - Claptrap agent app -> Claude Code reactive theme · 0.161
 - Sprite stacking skill -> Lastmaglab shooter style · 0.14
-- Revolio Labs -> Meter Down concept · 0.139
+- Revolio Labs -> Meter Down concept · 0.14
 - Colab GLM launcher -> Orchestrator subagent prompt · 0.129
 - pxlengine 3D engine -> Blender storybook hero · 0.111
 - Skillsync skills marketplace -> Unslop UI skill · 0.103

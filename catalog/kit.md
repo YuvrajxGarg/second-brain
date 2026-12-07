@@ -555,7 +555,7 @@ _3D: models, shaders, rigs and 3D asset sources_
 - **Kit:** 3d
 - **Tags:** #godot #low-poly #narrative-game #blender #free-assets
 
-Riley (rileyb3d) plays the first chapter of Quorum, his first-person narrative sci-fi game made in Godot and Blender, and talks through how he built it. A starship crew member, a cult-like Covenant, a locked cipher box, an archive of data slabs on tracks (inspired by the Monsters Inc door vault), and an arrest that ends the chapter. Original music is by his brother Carter Brown.
+Riley (rileyb3d) plays the first chapter of Quorum, a first-person narrative sci-fi game made in Godot and Blender, and talks through how it was built. A starship crew member, a cult-like Covenant, a locked cipher box, an archive of data slabs on tracks (inspired by the Monsters Inc door vault), and an arrest that ends the chapter. Original music is by Carter Brown, the dev's brother.
 
 ### [NeDO physics solver](../topics/gamedev/nedo-neural-cloth-solver.md)
 
