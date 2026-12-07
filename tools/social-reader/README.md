@@ -1,13 +1,14 @@
 # Social Reader
 
-Read X/Twitter posts and Instagram posts/reels in Claude from a pasted link. It's free: no API keys and no accounts.
+Read X/Twitter posts, Instagram posts/reels and YouTube videos in Claude from a pasted link. It's free: no API keys and no accounts.
 
 | Link | What Claude gets |
 |---|---|
 | x.com / twitter.com `/status/…` | Text, author, stats, quoted post, the **full thread**, photos (as images), videos (downloaded, with frames sampled so Claude can see them) |
 | instagram.com `/p/`, `/reel/`, `/reels/`, `/tv/` | Caption, author, views/likes/comments, thumbnail, video (downloaded, with frames sampled), carousel items |
+| youtube.com `/watch`, `/shorts/`, `/live/`, youtu.be | Title, channel, length, views, date, description, the **full transcript** with timestamps (uploaded captions, else auto-captions; `language` picks or translates), thumbnail, frames sampled from the seek-bar previews |
 
-Sources: the public [FxTwitter API](https://github.com/FixTweet/FxTwitter) and Instagram's own public embed page.
+Sources: the public [FxTwitter API](https://github.com/FixTweet/FxTwitter), Instagram's own public embed page, and YouTube's own player and caption endpoints.
 Videos are saved to `~/Downloads/social-reader/` (override with the `SOCIAL_READER_DIR` env var).
 
 Requirements: [`uv`](https://docs.astral.sh/uv/) (it installs Python and the dependencies automatically), plus `ffmpeg` for video frames.
@@ -61,5 +62,6 @@ Files: `api/mcp.py` (HTTP MCP endpoint), `vercel.json`, `pyproject.toml`, `requi
 ## Limits
 - Private, protected or deleted posts can't be read. Age-restricted Instagram posts usually fail.
 - Instagram comments aren't included, only the caption.
-- Audio isn't transcribed. Claude sees sampled frames.
+- X/Instagram audio isn't transcribed. Claude sees sampled frames.
+- YouTube transcripts come from the video's captions. A video with no captions at all (no subtitles and no auto-captions, common for music, very new or very short videos) gives title, description and frames only. YouTube frames are low-res seek-bar previews, not full frames. Private, members-only and age-restricted videos can't be read, and YouTube sometimes blocks cloud servers; the reply says so when it does.
 - Free third-party/embed sources can change. If one breaks, the fix is in `server/reader_core.py`.

@@ -20,8 +20,9 @@ mcp = FastMCP("social-reader")
 
 
 @mcp.tool(description=reader_core.TOOL_DESCRIPTION)
-def read_social_link(url: str, include_images: bool = True, video_frames: int = 4, download_videos: bool = True) -> list:
-    parts = reader_core.read_social_link(url, include_images, video_frames, download_videos)
+def read_social_link(url: str, include_images: bool = True, video_frames: int = 4, download_videos: bool = True,
+                     language: str | None = None) -> list:
+    parts = reader_core.read_social_link(url, include_images, video_frames, download_videos, language)
     return [Image(data=p.data, format=p.format) if isinstance(p, reader_core.Image) else p for p in parts]
 
 

@@ -27,29 +27,34 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "server"))
 
 import reader_core  # noqa: E402
 
-SERVER_INFO = {"name": "social-reader", "version": "1.1.0"}
+SERVER_INFO = {"name": "social-reader", "version": "1.2.0"}
 SUPPORTED_VERSIONS = ["2025-06-18", "2025-03-26", "2024-11-05"]
 MAX_RESPONSE_BYTES = 3_500_000  # Vercel caps responses at 4.5 MB
 
 TOOL = {
     "name": "read_social_link",
-    "title": "Read tweet / thread / Instagram reel",
+    "title": "Read tweet / thread / Instagram reel / YouTube video",
     "description": reader_core.TOOL_DESCRIPTION,
     "inputSchema": {
         "type": "object",
         "properties": {
-            "url": {"type": "string", "description": "The x.com / twitter.com status link or instagram.com post/reel link."},
+            "url": {"type": "string", "description": "The x.com / twitter.com status link, instagram.com post/reel link, or YouTube video/short link."},
             "include_images": {"type": "boolean", "default": True, "description": "Return photos/thumbnails as images."},
             "video_frames": {"type": "integer", "default": 4, "minimum": 0, "maximum": 8,
                              "description": "Frames to sample from each video (0 = none)."},
+            "language": {"type": "string",
+                         "description": "YouTube only: transcript language code such as en or hi. Default: English if available, "
+                                        "else the video's own language. A missing language is machine-translated."},
         },
         "required": ["url"],
     },
     "annotations": {"readOnlyHint": True, "openWorldHint": True},
 }
 
-INSTRUCTIONS = ("Use read_social_link whenever the user shares an X/Twitter status link or an Instagram post/reel link, "
-                "even without instructions. Returned images are the post's photos or frames sampled from its video.")
+INSTRUCTIONS = ("Use read_social_link whenever the user shares an X/Twitter status link, an Instagram post/reel link "
+                "or a YouTube video/short link, even without instructions. It returns the text (for YouTube: title, "
+                "channel, description and the full transcript). Returned images are the post's photos, the YouTube "
+                "thumbnail, or frames sampled from the video.")
 
 
 def _call_tool(args: dict) -> dict:
@@ -57,7 +62,8 @@ def _call_tool(args: dict) -> dict:
     if not url:
         return {"content": [{"type": "text", "text": "Missing `url`."}], "isError": True}
     frames = max(0, min(int(args.get("video_frames", 4) or 0), 8))
-    parts = reader_core.read_social_link(url, bool(args.get("include_images", True)), frames, frames > 0)
+    language = str(args.get("language") or "").strip() or None
+    parts = reader_core.read_social_link(url, bool(args.get("include_images", True)), frames, frames > 0, language)
 
     content, used, dropped = [], 0, 0
     for p in parts:
