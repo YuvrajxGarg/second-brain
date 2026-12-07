@@ -39,3 +39,4 @@ https://www.instagram.com/reel/Dfvvp0DtB_W/?exln=MWl0N2VuZXMwZDVkdg==
 ## Notes
 - [[agent-secret-swap-proxy]]: keeping API keys safe
 - [[ssh-post-quantum-check]]: quick security checks
+- [[clouds-against-humanity-wiki]]: both security
