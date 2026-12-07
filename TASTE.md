@@ -110,7 +110,7 @@ _Last curated: 2026-11-15 (added pixel art in 3D: gaussian splat dioramas and sp
 
 ## Evidence (generated)
 
-_From 177 entries, 95 with style notes. Rebuilt on every filing._
+_From 178 entries, 95 with style notes. Rebuilt on every filing._
 
 ### What he saves, by kind
 
@@ -119,7 +119,7 @@ _From 177 entries, 95 with style notes. Rebuilt on every filing._
 - `style-ref`: 22
 - `website-ref`: 6
 - `game-ref`: 4
-- `tool`: 30
+- `tool`: 31
 - `technique`: 41
 - `advice`: 7
 - `idea`: 3
@@ -130,7 +130,7 @@ _From 177 entries, 95 with style notes. Rebuilt on every filing._
 
 ### Top tags
 
-#own-project (42), #agents (32), #inspiration (32), #to-try (30), #open-source (28), #claude (21), #ui (21), #visual-design (19), #reference (18), #desktop-app (17), #mcp (15), #blender (14), #browser-game (14), #3d-character (13), #vfx (13), #pxlvzn (12), #workflow (12), #revolio-labs (10), #video-generation (10), #claude-code (9)
+#own-project (42), #agents (32), #inspiration (32), #to-try (30), #open-source (28), #claude (21), #ui (21), #visual-design (19), #reference (18), #desktop-app (17), #blender (15), #mcp (15), #3d-character (14), #browser-game (14), #vfx (13), #pxlvzn (12), #workflow (12), #revolio-labs (10), #rigging (10), #video-generation (10)
 
 ### Style notes and where they come from
 
@@ -463,6 +463,7 @@ _From 177 entries, 95 with style notes. Rebuilt on every filing._
 
 ### Every reference with his reason
 
+- [Smart Outfit Weights](topics/gamedev/smart-outfit-weights-addon.md) (`tool`): weight transfer for baggy outfits without the weights bleeding onto the other leg or arm
 - [NeDO physics solver](topics/gamedev/nedo-neural-cloth-solver.md) (`tool`): a tiny neural solver for cloth, soft bodies and fracture that runs in real time on a laptop or phone
 - [Extract-taste skill](topics/design/extract-taste-skill.md) (`tool`): study how things I like are designed and pull that taste onto canvas boards in my brain
 - [Prompt history UI](topics/design/prompt-history-branch-ui.md) (`style-ref`): a prompt history where every edit becomes a branch instead of overwriting the last answer

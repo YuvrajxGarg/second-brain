@@ -24,6 +24,7 @@ Read TASTE.md first for the gist, then the catalog for what you need. Live graph
 
 ## Notes
 
+- [Smart Outfit Weights](https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/topics/gamedev/smart-outfit-weights-addon.md): `tool` · gamedev · weight transfer for baggy outfits without the weights bleeding onto the other leg or arm
 - [Quorum Godot devlog](https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/topics/gamedev/quorum-godot-devlog.md): `technique` · gamedev · how a solo dev keeps a 3D narrative game moving in Godot by going low poly and low res on purpose
 - [Procedural impact frame](https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/topics/gamedev/procedural-impact-frame-vfx.md): `technique` · gamedev · hits that feel heavy from one procedural anime impact frame, no hand-drawn art, fitted to each hit's position and angle
 - [NeDO physics solver](https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/topics/gamedev/nedo-neural-cloth-solver.md): `tool` · gamedev · a tiny neural solver for cloth, soft bodies and fracture that runs in real time on a laptop or phone

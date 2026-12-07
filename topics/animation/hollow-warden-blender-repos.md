@@ -41,3 +41,4 @@ https://x.com/0xKense1/status/2126061549563326606?a=DJdzoGIGRg8vS_9yNFw&s=20
 - [[claude-blender-samurai-build]]: same Claude-drives-Blender character build with a free repo list (Sverchok is on both)
 - [[blender-mcp-storybook-hero-workflow]]: same trick of giving the cloak/scarf its own bone chain so it swings
 - [[ai-texturing-blender-addon]]: another way to texture in Blender, next to Ucupaint
+- [[smart-outfit-weights-addon]]: both rigging, 3d-character, blender
