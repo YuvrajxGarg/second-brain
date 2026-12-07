@@ -57,7 +57,7 @@ _Rebuilt on every filing from 177 notes._
 | Average per active day | 8.0 |
 | Current streak | 12 days |
 | Longest streak | 12 days |
-| Notes with his own comment | 67 (37%) |
+| Notes with his own comment | 68 (38%) |
 | Open ideas and to-dos | 8 |
 | Tagged to-try | 30 |
 | Marked read or done | 47 of 177 |

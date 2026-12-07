@@ -158,7 +158,10 @@ Frame from the demo on a grey checkerboard test floor: a glowing white ball hit 
 ## Raw
 https://x.com/8x8x8_x/status/2129508646383980989
 
+2026-12-07: https://x.com/unity3dvfx/status/2129197291051348043?a=VxCygp8qe6xwWGGaZpU&s=20
+
 ## Notes
+- 2026-12-07: sent again as the original @unity3dvfx post (same demo by @namutree_04, 2.1k likes); its reply links the same Indie for Games breakdown.
 - Breakdown: https://indieforgames.com/procedural-impact-frame-vfx-shader-particles/
 - Original video: https://x.com/unity3dvfx/status/2129197291051348043/video/1
 
