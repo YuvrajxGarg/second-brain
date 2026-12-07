@@ -25,3 +25,4 @@ https://x.com/kotarounogami/status/2125796486147707129?a=pZCTE87Q5ie-3vQmw7k&s=2
 ## Notes
 - [[pixel-art-gaussian-splats]]: Gaussian splats again, there as a pixel-art look
 - [[ladybug-vfx-app]]: another AI VFX trick on real footage
+- [[systms-pose-comfyui-face-rig]]: both comfyui
