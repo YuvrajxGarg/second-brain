@@ -25,3 +25,4 @@ https://x.com/joncphillips/status/2119849328776819015?a=Z3l5nVctRmqPxIZ0jaM&s=46
 ## Notes
 Related: [[patch-gamedev-platform]] (ships its tools as a CLI and MCP).
 - [[agent-config-sync-setup]]: practical agent tooling tips
+- [[agents-waste-of-time-take]]: both mcp, agents
