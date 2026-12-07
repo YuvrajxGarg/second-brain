@@ -165,8 +165,9 @@
   }
   const radius = (n) => { n.imp = importance(n); return look.nodeSize * (
     n.kind === "topic" ? 6 + Math.sqrt(n.count) * 1.6 + (sizeImp ? Math.min(6, Math.sqrt(n.recent || 0) * 1.4) : 0) :
-    n.kind === "note" ? (sizeImp ? 2.6 + Math.min(8, Math.sqrt(n.imp) * 1.55) : 3.6 + Math.min(4, Math.sqrt(n.deg) * 0.55)) :
-    1.7 + Math.sqrt(n.count) * 0.9); };
+    // links drive size linearly (0 links 2, 2 ~5, 5 ~10, 13 ~23), small boosts on top
+    n.kind === "note" ? (sizeImp ? Math.min(28, 2 + 1.6 * (n.links || 0) + (n.imp - (n.links || 0) * 1.6) * 0.35) : 3.6 + Math.min(4, Math.sqrt(n.deg) * 0.55)) :
+    sizeImp ? 1.4 + Math.pow(n.count, 0.62) * 0.95 : 1.7 + Math.sqrt(n.count) * 0.9); };
 
   // ---------- data ----------
   async function load() {

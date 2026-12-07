@@ -484,7 +484,7 @@ brand, view tabs; Yuvraj's ask 2026-11-26: one consistent UI). Don't redefine th
 and link it from any new page.
 Graph view tools (Yuvraj's ask 2026-12-06), all in `site/app.js`, no build changes:
 **CLUSTER** (key G, remembered per browser) pulls notes onto one island per topic with
-soft dashed outlines; off = the free layout. **SIZE** (Z) sizes nodes by importance
+soft dashed outlines; off = the free layout. **SIZE** (Z) sizes nodes by importance, roughly linear in link count so hubs are several times bigger (Yuvraj 2026-12-07: variation must be obvious)
 (`importance()`: wiki links in and out, tags, things he made, recent activity); the
 most-linked notes are hubs with an orbit, orphans are hollow dashed squares.
 **Semantic zoom** (the HUBS / TITLES / DETAIL readout by the coordinates): far out only
