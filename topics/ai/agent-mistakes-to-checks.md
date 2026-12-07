@@ -55,3 +55,4 @@ A table: mistake, times seen, examples, fix type, the CLAUDE.md lines to delete.
 - [[obsidian-hermes-agent-workflow]]: another way to run agents on a shared vault
 - [[agent-skill-drift-habits]]: stopping agents from drifting
 - [[agents-md-eval-trim]]: turn rules into checks, trim the file
+- [[ai-native-enterprise-traits]]: names this note; both agents

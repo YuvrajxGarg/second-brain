@@ -26,3 +26,4 @@ https://x.com/akacronos/status/2127502791522316510?a=Illt4V0-DC6G8NDikE0&s=20
 - [[claude-code-agent-tree]]: multi-agent workflow
 - [[agents-md-eval-trim]]: tidy agent config files
 - [[open-model-agent-stack]]: two people's agent setups
+- [[ai-native-enterprise-traits]]: both mcp, agents
