@@ -6,7 +6,7 @@ Read X/Twitter posts, Instagram posts/reels and YouTube videos in Claude from a 
 |---|---|
 | x.com / twitter.com `/status/…` | Text, author, stats, quoted post, the **full thread**, photos (as images), videos (downloaded, with frames sampled so Claude can see them) |
 | instagram.com `/p/`, `/reel/`, `/reels/`, `/tv/` | Caption, author, views/likes/comments, thumbnail, video (downloaded, with frames sampled), carousel items |
-| youtube.com `/watch`, `/shorts/`, `/live/`, youtu.be | Title, channel, length, views, date, description, the **full transcript** with timestamps (uploaded captions, else auto-captions; `language` picks or translates), thumbnail, frames sampled from the seek-bar previews |
+| youtube.com `/watch`, `/shorts/`, `/live/`, youtu.be | Title, channel, thumbnail, and the **full transcript** with timestamps plus on-screen notes (from the video's captions when YouTube allows it, else from Google Gemini watching the video; `language` translates). Length, views, date, description and seek-bar frames when YouTube allows it |
 
 Sources: the public [FxTwitter API](https://github.com/FixTweet/FxTwitter), Instagram's own public embed page, and YouTube's own player and caption endpoints.
 Videos are saved to `~/Downloads/social-reader/` (override with the `SOCIAL_READER_DIR` env var).
@@ -63,5 +63,5 @@ Files: `api/mcp.py` (HTTP MCP endpoint), `vercel.json`, `pyproject.toml`, `requi
 - Private, protected or deleted posts can't be read. Age-restricted Instagram posts usually fail.
 - Instagram comments aren't included, only the caption.
 - X/Instagram audio isn't transcribed. Claude sees sampled frames.
-- YouTube transcripts come from the video's captions. A video with no captions at all (no subtitles and no auto-captions, common for music, very new or very short videos) gives title, description and frames only. YouTube frames are low-res seek-bar previews, not full frames. Private, members-only and age-restricted videos can't be read, and YouTube sometimes blocks cloud servers; the reply says so when it does.
+- YouTube: YouTube blocks cloud servers from its captions and description, so the hosted reader asks Google Gemini to watch the video instead (set `GEMINI_API_KEY`, a free key from aistudio.google.com; `GEMINI_MODELS` overrides the model list). That gives a transcript and on-screen notes even for videos without captions, but it is a model's transcription, so names and numbers can be off. Free tier: 8 hours of YouTube video a day, public videos only, and Gemini is sometimes busy (the reply says so; try again). Title, channel and thumbnail always come through. Run locally (not on a cloud server), the reader uses the video's own captions and seek-bar frames first.
 - Free third-party/embed sources can change. If one breaks, the fix is in `server/reader_core.py`.
