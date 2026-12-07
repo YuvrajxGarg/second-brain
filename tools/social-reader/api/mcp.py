@@ -26,6 +26,7 @@ os.environ.setdefault("SOCIAL_READER_MAX_VIDEO_MB", "60")
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "server"))
 
 import reader_core  # noqa: E402
+import youtube  # noqa: E402
 
 SERVER_INFO = {"name": "social-reader", "version": "1.2.0"}
 SUPPORTED_VERSIONS = ["2025-06-18", "2025-03-26", "2024-11-05"]
@@ -34,7 +35,7 @@ MAX_RESPONSE_BYTES = 3_500_000  # Vercel caps responses at 4.5 MB
 TOOL = {
     "name": "read_social_link",
     "title": "Read tweet / thread / Instagram reel / YouTube video",
-    "description": reader_core.TOOL_DESCRIPTION,
+    "description": youtube.TOOL_DESCRIPTION,
     "inputSchema": {
         "type": "object",
         "properties": {
@@ -63,7 +64,7 @@ def _call_tool(args: dict) -> dict:
         return {"content": [{"type": "text", "text": "Missing `url`."}], "isError": True}
     frames = max(0, min(int(args.get("video_frames", 4) or 0), 8))
     language = str(args.get("language") or "").strip() or None
-    parts = reader_core.read_social_link(url, bool(args.get("include_images", True)), frames, frames > 0, language)
+    parts = youtube.read_link(url, bool(args.get("include_images", True)), frames, frames > 0, language)
 
     content, used, dropped = [], 0, 0
     for p in parts:

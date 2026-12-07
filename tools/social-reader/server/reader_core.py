@@ -1,7 +1,6 @@
 """
-Social Reader core: reads X/Twitter posts & threads (via the free FxTwitter API),
-Instagram posts/reels (via Instagram's public embed page) and YouTube videos
-(youtube.py: YouTube's own player + caption endpoints). No API keys.
+Social Reader core: reads X/Twitter posts & threads (via the free FxTwitter API)
+and Instagram posts/reels (via Instagram's public embed page). No API keys.
 
 Returns a list of parts: plain strings (text) and `Image` objects.
 Shared by the local stdio server (social_reader.py) and the hosted HTTP server (api/mcp.py).
@@ -316,7 +315,7 @@ def read_instagram(url: str, include_images: bool, video_frames: int, download_v
 
 # ---------------------------------------------------------------- entry point
 
-TOOL_DESCRIPTION = """Read an X/Twitter post, Instagram post/reel or YouTube video from its URL.
+TOOL_DESCRIPTION = """Read an X/Twitter post or Instagram post/reel from its URL.
 
 - X/Twitter (x.com / twitter.com status links): returns the post text, author,
   stats, quoted post, and the FULL THREAD if the author threaded it. Attached
@@ -324,18 +323,12 @@ TOOL_DESCRIPTION = """Read an X/Twitter post, Instagram post/reel or YouTube vid
   still frames are returned so you can see the content.
 - Instagram (/p/, /reel/, /reels/, /tv/ links): returns the caption, author,
   stats, and the thumbnail or sampled video frames.
-- YouTube (watch, youtu.be, shorts, live links): returns the title, channel,
-  length, views, date, description and the FULL TRANSCRIPT with timestamps
-  (uploaded captions first, else auto-captions; English if present, else the
-  original language; `language` picks one or machine-translates into it),
-  plus the thumbnail and `video_frames` frames sampled across the video.
 
-Use this instead of fetching x.com / instagram.com / youtube.com pages directly (they need login or block bots)."""
+Use this instead of fetching x.com / instagram.com pages directly (they need login)."""
 
 
-def read_social_link(url: str, include_images: bool = True, video_frames: int = 4, download_videos: bool = True,
-                     language: str | None = None) -> list:
-    """Read an X/Twitter post, Instagram post/reel or YouTube video from its URL.
+def read_social_link(url: str, include_images: bool = True, video_frames: int = 4, download_videos: bool = True) -> list:
+    """Read an X/Twitter post or Instagram post/reel from its URL.
 
     - X/Twitter (x.com / twitter.com status links): returns the post text, author,
       stats, quoted post, and the FULL THREAD if the author threaded it. Attached
@@ -349,19 +342,12 @@ def read_social_link(url: str, include_images: bool = True, video_frames: int = 
         include_images: Return photos/thumbnails as images (default True).
         video_frames: How many frames to sample from each video (0 = none, default 4).
         download_videos: Save videos to ~/Downloads/social-reader (default True).
-        language: YouTube transcript language code, e.g. "en" or "hi". Default: English if the video has it,
-            else its original language. If set and missing, YouTube machine-translates into it.
     """
     url = url.strip()
     if TWEET_RE.search(url):
         return read_tweet(url, include_images, video_frames, download_videos)
     if IG_RE.search(url):
         return read_instagram(url, include_images, video_frames, download_videos)
-    if youtube.YT_RE.search(url):
-        return youtube.read_youtube(url, include_images, video_frames, language)
     if re.search(r"(x\.com|twitter\.com)/", url):
         return ["That X link isn't a post link (needs /status/<id>)."]
-    return ["Unsupported link. I can read x.com / twitter.com status links, instagram.com /p/, /reel/ links and YouTube video links."]
-
-
-import youtube  # noqa: E402  (at the bottom: youtube.py imports Image and helpers from this module)
+    return ["Unsupported link. I can read x.com / twitter.com status links and instagram.com /p/, /reel/ links."]

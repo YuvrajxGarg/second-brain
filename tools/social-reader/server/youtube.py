@@ -2,6 +2,9 @@
 YouTube reader for Social Reader: title, channel, stats, description and the full transcript
 (from the video's captions, via YouTube's own innertube player + timedtext endpoints), plus the
 thumbnail and frames sampled from the seek-bar storyboard sprites. No API key, no video download.
+
+reader_core.py handles X and Instagram; `read_link` here routes YouTube links to this module and
+everything else to reader_core, so both servers (api/mcp.py, social_reader.py) call `read_link`.
 """
 
 from __future__ import annotations
@@ -15,6 +18,7 @@ from pathlib import Path
 
 import httpx
 
+import reader_core
 from reader_core import Image, _client, _ffmpeg_path, _fetch_image
 
 YT_RE = re.compile(r"(?:youtube\.com/(?:watch\?(?:[^#]*&)?v=|shorts/|live/|embed/|v/)|youtu\.be/|youtube-nocookie\.com/embed/)([A-Za-z0-9_-]{11})", re.I)
@@ -286,3 +290,32 @@ def read_youtube(url: str, include_images: bool, video_frames: int, language: st
                     out.append(f"🎞 {len(frames)} frames sampled evenly across the video (YouTube seek-bar previews, low resolution):")
                     out.extend(frames)
         return out
+
+
+TOOL_DESCRIPTION = """Read an X/Twitter post, Instagram post/reel or YouTube video from its URL.
+
+- X/Twitter (x.com / twitter.com status links): returns the post text, author,
+  stats, quoted post, and the FULL THREAD if the author threaded it. Attached
+  photos are returned as images; videos are downloaded and `video_frames`
+  still frames are returned so you can see the content.
+- Instagram (/p/, /reel/, /reels/, /tv/ links): returns the caption, author,
+  stats, and the thumbnail or sampled video frames.
+- YouTube (watch, youtu.be, shorts, live links): returns the title, channel,
+  length, views, date, description and the FULL TRANSCRIPT with timestamps
+  (uploaded captions first, else auto-captions; English if present, else the
+  original language; `language` picks one or machine-translates into it),
+  plus the thumbnail and `video_frames` frames sampled across the video.
+
+Use this instead of fetching x.com / instagram.com / youtube.com pages directly (they need login or block bots)."""
+
+
+def read_link(url: str, include_images: bool = True, video_frames: int = 4, download_videos: bool = True,
+              language: str | None = None) -> list:
+    """YouTube links go to read_youtube; X and Instagram links to reader_core.read_social_link."""
+    if YT_RE.search(url or ""):
+        return read_youtube(url.strip(), include_images, video_frames, language)
+    out = reader_core.read_social_link(url, include_images, video_frames, download_videos)
+    if out and isinstance(out[-1], str) and out[-1].startswith("Unsupported link."):
+        out[-1] = ("Unsupported link. I can read x.com / twitter.com status links, instagram.com /p/, /reel/ links "
+                   "and YouTube video links.")
+    return out
