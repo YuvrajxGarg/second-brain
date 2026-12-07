@@ -110,7 +110,7 @@ _Last curated: 2026-11-15 (added pixel art in 3D: gaussian splat dioramas and sp
 
 ## Evidence (generated)
 
-_From 181 entries, 95 with style notes. Rebuilt on every filing._
+_From 182 entries, 95 with style notes. Rebuilt on every filing._
 
 ### What he saves, by kind
 
@@ -119,7 +119,7 @@ _From 181 entries, 95 with style notes. Rebuilt on every filing._
 - `style-ref`: 22
 - `website-ref`: 6
 - `game-ref`: 4
-- `tool`: 32
+- `tool`: 33
 - `technique`: 42
 - `advice`: 8
 - `idea`: 3
@@ -130,7 +130,7 @@ _From 181 entries, 95 with style notes. Rebuilt on every filing._
 
 ### Top tags
 
-#own-project (42), #agents (33), #inspiration (32), #to-try (31), #open-source (30), #claude (21), #ui (21), #visual-design (19), #reference (18), #desktop-app (17), #mcp (16), #blender (15), #3d-character (14), #browser-game (14), #vfx (13), #pxlvzn (12), #workflow (12), #video-generation (11), #revolio-labs (10), #rigging (10)
+#own-project (42), #agents (33), #inspiration (32), #to-try (32), #open-source (31), #claude (21), #ui (21), #visual-design (19), #reference (18), #desktop-app (17), #mcp (16), #blender (15), #3d-character (14), #browser-game (14), #vfx (13), #pxlvzn (12), #workflow (12), #video-generation (11), #revolio-labs (10), #rigging (10)
 
 ### Style notes and where they come from
 
@@ -464,6 +464,7 @@ _From 181 entries, 95 with style notes. Rebuilt on every filing._
 ### Every reference with his reason
 
 - [SYSTMS-Pose face rig](topics/video-editing/systms-pose-comfyui-face-rig.md) (`tool`): drive any face in AI video from music, keyposes or procedural FX inside ComfyUI
+- [OmniVoice voice cloning](topics/ai/omnivoice-voice-cloning.md) (`tool`): record my voice once, then type the rest of a script for voiceovers
 - [Smart Outfit Weights](topics/gamedev/smart-outfit-weights-addon.md) (`tool`): weight transfer for baggy outfits without the weights bleeding onto the other leg or arm
 - [NeDO physics solver](topics/gamedev/nedo-neural-cloth-solver.md) (`tool`): a tiny neural solver for cloth, soft bodies and fracture that runs in real time on a laptop or phone
 - [Extract-taste skill](topics/design/extract-taste-skill.md) (`tool`): study how things I like are designed and pull that taste onto canvas boards in my brain

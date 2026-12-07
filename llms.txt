@@ -25,6 +25,7 @@ Read TASTE.md first for the gist, then the catalog for what you need. Live graph
 ## Notes
 
 - [SYSTMS-Pose face rig](https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/topics/video-editing/systms-pose-comfyui-face-rig.md): `tool` · video-editing · drive any face in AI video from music, keyposes or procedural FX inside ComfyUI
+- [OmniVoice voice cloning](https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/topics/ai/omnivoice-voice-cloning.md): `tool` · ai · record my voice once, then type the rest of a script for voiceovers
 - [Clouds Against Humanity](https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/topics/learning/clouds-against-humanity-wiki.md): `technique` · learning · a free step-by-step way to learn cloud fundamentals from zero
 - [Agents waste-of-time take](https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/topics/ai/agents-waste-of-time-take.md): `advice` · ai · a contrarian take that building your own AI agents is a waste of time for most people
 - [Smart Outfit Weights](https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/topics/gamedev/smart-outfit-weights-addon.md): `tool` · gamedev · weight transfer for baggy outfits without the weights bleeding onto the other leg or arm
