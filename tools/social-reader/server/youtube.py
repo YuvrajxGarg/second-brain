@@ -1,7 +1,8 @@
 """
-YouTube reader for Social Reader: title, channel, stats, description and the full transcript
-(from the video's captions, via YouTube's own innertube player + timedtext endpoints), plus the
-thumbnail and frames sampled from the seek-bar storyboard sprites. No API key, no video download.
+YouTube reader for Social Reader: title, channel, thumbnail and the full transcript.
+Where YouTube answers (a home connection), the transcript is the video's own captions and there are stats,
+description and seek-bar frames. Cloud servers get "confirm you're not a bot", so there Google Gemini watches
+the public video (GEMINI_API_KEY) and writes the transcript plus on-screen notes. No video download.
 
 reader_core.py handles X and Instagram; `read_link` here routes YouTube links to this module and
 everything else to reader_core, so both servers (api/mcp.py, social_reader.py) call `read_link`.
@@ -33,7 +34,7 @@ YT_CLIENT = {"clientName": "ANDROID", "clientVersion": "20.10.38", "androidSdkVe
 YT_CLIENT_UA = "com.google.android.youtube/20.10.38 (Linux; U; Android 14) gzip"
 GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/interactions"
 GEMINI_MODELS = [m.strip() for m in os.environ.get("GEMINI_MODELS", "gemini-3.5-flash-lite,gemini-3.8-flash,gemini-3.5-flash").split(",") if m.strip()]
-GEMINI_BUDGET_S = float(os.environ.get("GEMINI_BUDGET_S", "230"))  # stay under the function's maxDuration
+GEMINI_BUDGET_S = float(os.environ.get("GEMINI_BUDGET_S", "110"))  # stay under the function's maxDuration
 MAX_TRANSCRIPT_CHARS = 250_000
 
 
@@ -323,10 +324,10 @@ TOOL_DESCRIPTION = """Read an X/Twitter post, Instagram post/reel or YouTube vid
 - Instagram (/p/, /reel/, /reels/, /tv/ links): returns the caption, author,
   stats, and the thumbnail or sampled video frames.
 - YouTube (watch, youtu.be, shorts, live links): returns the title, channel,
-  length, views, date, description and the FULL TRANSCRIPT with timestamps
-  (uploaded captions first, else auto-captions; English if present, else the
-  original language; `language` picks one or machine-translates into it),
-  plus the thumbnail and `video_frames` frames sampled across the video.
+  thumbnail and the FULL TRANSCRIPT with timestamps, plus notes on what is on
+  screen. The transcript comes from the video's captions when YouTube allows it,
+  otherwise Google Gemini watches the video (works without captions too; can
+  take up to a minute or two). `language` translates the transcript.
 
 Use this instead of fetching x.com / instagram.com / youtube.com pages directly (they need login or block bots)."""
 
