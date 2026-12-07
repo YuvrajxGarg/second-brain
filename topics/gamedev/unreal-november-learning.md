@@ -23,3 +23,4 @@ https://x.com/unrealengine/status/2127477959271575680?a=SUHregv8jl4MVCRiLoI&s=46
 ## Notes
 - [[metahuman-maker-agent-addon]]: MetaHuman characters made with an agent
 - [[agent-config-sync-setup]]: MCP setup across agents
+- [[tripo-to-game-ready-character]]: both unreal-engine, 3d-character

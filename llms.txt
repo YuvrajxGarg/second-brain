@@ -24,6 +24,7 @@ Read TASTE.md first for the gist, then the catalog for what you need. Live graph
 
 ## Notes
 
+- [Tripo game-ready character](https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/topics/gamedev/tripo-to-game-ready-character.md): `technique` · gamedev · a pro workflow from one concept image to a game-ready Unreal character, with Claude doing the retopology wrap
 - [SYSTMS-Pose face rig](https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/topics/video-editing/systms-pose-comfyui-face-rig.md): `tool` · video-editing · drive any face in AI video from music, keyposes or procedural FX inside ComfyUI
 - [OmniVoice voice cloning](https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/topics/ai/omnivoice-voice-cloning.md): `tool` · ai · record my voice once, then type the rest of a script for voiceovers
 - [Clouds Against Humanity](https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/topics/learning/clouds-against-humanity-wiki.md): `technique` · learning · a free step-by-step way to learn cloud fundamentals from zero
