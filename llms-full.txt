@@ -115,24 +115,42 @@ _Last curated: 2026-11-15 (added pixel art in 3D: gaussian splat dioramas and sp
 - Use his own words in each note's `why` and `## Raw` as the strongest signal.
 
 ============================================================
-Indie game playthrough  (inbox/2026-12-07-153416-i-play-my-game.md)
+Quorum Godot devlog  (topics/gamedev/quorum-godot-devlog.md)
 ============================================================
-kind: game-ref
+kind: technique
 type: video
-topic: inbox
+topic: gamedev
 added: 2026-12-07
 source: https://www.youtube.com/watch?v=3JycKyX3ZII
-status: unsorted
-why: unknown yet
-tags: youtube
+status: unread
+why: how a solo dev keeps a 3D narrative game moving in Godot by going low poly and low res on purpose
+tags: godot, low-poly, narrative-game, blender, free-assets
+style: low poly low-res textures, grimy sci-fi starship corridors, amber and teal practical lights, first-person interiors
+kit: 3d
 
 ## Summary
-Not read yet: YouTube is blocked from the filing session. A web search shows the video's title is "I play my game and talk about it", which looks like a developer playing and talking through their own game. Channel and game unknown.
+Riley (rileyb3d) plays the first chapter of Quorum, his first-person narrative sci-fi game made in Godot and Blender, and talks through how he built it. A starship crew member, a cult-like Covenant, a locked cipher box, an archive of data slabs on tracks (inspired by the Monsters Inc door vault), and an arrest that ends the chapter. Original music is by his brother Carter Brown.
+
+The useful bits for building:
+1. Go deliberately low poly and low texture resolution: past projects died when it was time to mass-produce high-fidelity environment art. Now a new area takes about two days and the game runs well without optimization work, which keeps motivation up.
+2. Make objects combine: ramen packet plus kettle, a book left on the stove smokes and catches fire, the shower puts it out. Exploration comes from "what happens if I try this".
+3. Fake the rooms nobody enters: render the interior once, wrap that low-res image inside the apartment so it reads as real through the open door.
+4. Hide level loads in an elevator, and unload the old level so only one is in memory.
+5. Playtest with a notebook (he watches his kids play), because you forget bugs the moment you stop.
+6. His site rileyb3d.com gives away CC0 models, textures and HDRIs, many straight from this game (donation-funded).
+
+![Quorum thumbnail](./quorum-godot-devlog.jpg)
+
+Thumbnail: a low-poly grizzled crew member in a worn jumpsuit with glowing yellow eyes leans against the wall of a dim sci-fi corridor, with "Let's play" in big white letters, pipes and amber floor strips running into the distance and a screen above a door at the end.
 
 ## Raw
 https://www.youtube.com/watch?v=3JycKyX3ZII
 
 ## Notes
+- Transcript read through Social Reader (Gemini transcription, so names can be slightly off).
+- [[lastmaglab-top-down-shooter]]: another low-poly Godot game look
+- [[polyfork-3d-assets]]: free low-poly assets to build fast in the same spirit
+- [[npcs-on-strike-concept]]: his own narrative game idea, same story-through-exploration approach
 
 ============================================================
 Procedural impact frame  (topics/gamedev/procedural-impact-frame-vfx.md)
@@ -3814,6 +3832,7 @@ A concept bible for a contained detective game: you have one night to find Niko,
 
 ## Notes
 - Part of [[idea-archive-site]].
+- [[quorum-godot-devlog]]: both narrative-game
 
 ============================================================
 Munde Mode game  (topics/revolio/munde-mode-game.md)
@@ -4332,6 +4351,7 @@ Cool game visual style, art style.
 - Caption: "The barrels have physics now. They're having a blast. The barriers? Still haven't stopped a damn thing except my productivity. (yes they are plastic barriers)" #godotengine #indiegamedev
 - Read via Social Reader (caption + video frames).
 - Related: [[godot-waterfall-texture-array-shader]]
+- [[quorum-godot-devlog]]: both low-poly, godot
 
 ============================================================
 Claude Code agent tree  (topics/ai/claude-code-agent-tree.md)
@@ -4601,6 +4621,7 @@ Add polyfork.dev. It's an open source three js library that can be used. It also
 - Licence: free for commercial use in games, no attribution; free mesh files are CC BY 4.0. Can't resell the .mjs source or HD editions. Paid plans: Pro $15/mo, Lifetime $200.
 - Catalog repo: https://github.com/lucas-martinic/polyfork-catalog
 - Related: [[patch-gamedev-platform]]
+- [[quorum-godot-devlog]]: both low-poly
 
 ============================================================
 Patch gamedev tool  (topics/gamedev/patch-gamedev-platform.md)

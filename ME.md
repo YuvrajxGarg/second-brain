@@ -92,7 +92,7 @@ _Rebuilt on every filing from 177 notes._
 ### By topic
 
 ```
-gamedev       █████ 44
+gamedev       █████ 45
 ai            ███ 29
 design        ███ 26
 tech          ███ 25
@@ -100,7 +100,6 @@ revolio       ██ 16
 video-editing ██ 16
 animation     █ 13
 business      █ 3
-inbox         █ 1
 productivity  █ 1
 learning      █ 1
 health        █ 1
@@ -114,9 +113,9 @@ library       █ 7
 asset-source  █ 4
 style-ref     ██ 22
 website-ref   █ 6
-game-ref      █ 5
+game-ref      █ 4
 tool          ███ 30
-technique     █████ 40
+technique     █████ 41
 advice        █ 7
 idea          █ 3
 thought       █ 3

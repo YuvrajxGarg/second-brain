@@ -24,7 +24,7 @@ Read TASTE.md first for the gist, then the catalog for what you need. Live graph
 
 ## Notes
 
-- [Indie game playthrough](https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/inbox/2026-12-07-153416-i-play-my-game.md): `game-ref` · inbox · unknown yet
+- [Quorum Godot devlog](https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/topics/gamedev/quorum-godot-devlog.md): `technique` · gamedev · how a solo dev keeps a 3D narrative game moving in Godot by going low poly and low res on purpose
 - [Procedural impact frame](https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/topics/gamedev/procedural-impact-frame-vfx.md): `technique` · gamedev · hits that feel heavy from one procedural anime impact frame, no hand-drawn art, fitted to each hit's position and angle
 - [NeDO physics solver](https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/topics/gamedev/nedo-neural-cloth-solver.md): `tool` · gamedev · a tiny neural solver for cloth, soft bodies and fracture that runs in real time on a laptop or phone
 - [LiquiGen blood flipbooks](https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/topics/gamedev/liquigen-blood-flipbooks.md): `technique` · gamedev · cheap, convincing game blood splatter from LiquiGen sims exported as mesh flipbooks

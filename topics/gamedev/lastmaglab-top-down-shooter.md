@@ -27,3 +27,4 @@ Cool game visual style, art style.
 - Caption: "The barrels have physics now. They're having a blast. The barriers? Still haven't stopped a damn thing except my productivity. (yes they are plastic barriers)" #godotengine #indiegamedev
 - Read via Social Reader (caption + video frames).
 - Related: [[godot-waterfall-texture-array-shader]]
+- [[quorum-godot-devlog]]: both low-poly, godot

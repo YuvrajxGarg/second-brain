@@ -22,3 +22,4 @@ A concept bible for a contained detective game: you have one night to find Niko,
 
 ## Notes
 - Part of [[idea-archive-site]].
+- [[quorum-godot-devlog]]: both narrative-game

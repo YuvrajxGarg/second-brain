@@ -110,7 +110,7 @@ _Last curated: 2026-11-15 (added pixel art in 3D: gaussian splat dioramas and sp
 
 ## Evidence (generated)
 
-_From 177 entries, 94 with style notes. Rebuilt on every filing._
+_From 177 entries, 95 with style notes. Rebuilt on every filing._
 
 ### What he saves, by kind
 
@@ -118,9 +118,9 @@ _From 177 entries, 94 with style notes. Rebuilt on every filing._
 - `asset-source`: 4
 - `style-ref`: 22
 - `website-ref`: 6
-- `game-ref`: 5
+- `game-ref`: 4
 - `tool`: 30
-- `technique`: 40
+- `technique`: 41
 - `advice`: 7
 - `idea`: 3
 - `thought`: 3
@@ -130,7 +130,7 @@ _From 177 entries, 94 with style notes. Rebuilt on every filing._
 
 ### Top tags
 
-#own-project (42), #agents (32), #inspiration (32), #to-try (30), #open-source (28), #claude (21), #ui (21), #visual-design (19), #reference (18), #desktop-app (17), #mcp (15), #browser-game (14), #3d-character (13), #blender (13), #vfx (13), #pxlvzn (12), #workflow (12), #revolio-labs (10), #video-generation (10), #claude-code (9)
+#own-project (42), #agents (32), #inspiration (32), #to-try (30), #open-source (28), #claude (21), #ui (21), #visual-design (19), #reference (18), #desktop-app (17), #mcp (15), #blender (14), #browser-game (14), #3d-character (13), #vfx (13), #pxlvzn (12), #workflow (12), #revolio-labs (10), #video-generation (10), #claude-code (9)
 
 ### Style notes and where they come from
 
@@ -148,6 +148,7 @@ _From 177 entries, 94 with style notes. Rebuilt on every filing._
 - **3d vinyl peel on hover**: [Stick It Up stickers](topics/design/stick-it-up-stickers.md)
 - **acid green on near-black**: [Idea Archive site](topics/revolio/idea-archive-site.md)
 - **airy off-white layouts**: [Second brand identity](topics/design/ayush-soni-visual-design-post.md)
+- **amber and teal practical lights**: [Quorum Godot devlog](topics/gamedev/quorum-godot-devlog.md)
 - **animated snowfall**: [Claude Code reactive theme](topics/ai/claude-code-reactive-theme.md)
 - **anime impact frame flash**: [Procedural impact frame](topics/gamedev/procedural-impact-frame-vfx.md)
 - **anime impact frames**: [Impact Frames asset](topics/gamedev/impact-frames-ue5-asset.md)
@@ -247,6 +248,7 @@ _From 177 entries, 94 with style notes. Rebuilt on every filing._
 - **fake 3d from 2d slices**: [Sprite stacking technique](topics/gamedev/sprite-stacking-pixel-art.md)
 - **fake 3d from stacked 2d slices**: [Sprite stacking skill](topics/gamedev/sprite-stacking-canvas-skill.md)
 - **file chips with app icons**: [Prompt history UI](topics/design/prompt-history-branch-ui.md)
+- **first-person interiors**: [Quorum Godot devlog](topics/gamedev/quorum-godot-devlog.md)
 - **floating castle islands**: [GLSL Studies library](topics/gamedev/glsl-studies-shader-library.md)
 - **floating islands on black**: [Pixel-art gaussian splats](topics/gamedev/pixel-art-gaussian-splats.md)
 - **four-panel side-by-side comparison**: [Claude video tools compared](topics/video-editing/claude-video-tools-compared.md)
@@ -281,6 +283,7 @@ _From 177 entries, 94 with style notes. Rebuilt on every filing._
 - **grey grid test level**: [LiquiGen blood flipbooks](topics/gamedev/liquigen-blood-flipbooks.md)
 - **grey prototype level**: [Godot foot IK](topics/gamedev/godot-foot-ik-als.md)
 - **grid of category cards with counts**: [Tabworthy site directory](topics/tech/tabworthy-site-directory.md)
+- **grimy sci-fi starship corridors**: [Quorum Godot devlog](topics/gamedev/quorum-godot-devlog.md)
 - **gritty scarred skin detail**: [MetaHuman Maker addon](topics/gamedev/metahuman-maker-agent-addon.md)
 - **grounded contact shadows**: [LTX compositing API](topics/video-editing/ltx-ai-compositing-api.md)
 - **hairline strokes**: [PXLVZN label](topics/tech/pxlvzn-label.md)
@@ -308,6 +311,7 @@ _From 177 entries, 94 with style notes. Rebuilt on every filing._
 - **live sparkline with red failure markers**: [Agent test visualiser](topics/design/agent-test-run-visualiser.md)
 - **live tool-step checklist**: [Claptrap agent app](topics/ai/claptrap-agent-app.md)
 - **long soft tree shadows**: [Procedural pixel snow scene](topics/gamedev/procedural-pixel-snow-scene.md)
+- **low poly low-res textures**: [Quorum Godot devlog](topics/gamedev/quorum-godot-devlog.md)
 - **low-poly**: [Polyfork 3D assets](topics/gamedev/polyfork-3d-assets.md)
 - **macro cd drive close-up**: [GitHub CD-ROM ad](topics/business/github-cd-rom-ad.md)
 - **magenta accent**: [Yoji agent workspace](topics/design/yoji-agentic-workspace.md)
@@ -459,7 +463,6 @@ _From 177 entries, 94 with style notes. Rebuilt on every filing._
 
 ### Every reference with his reason
 
-- [Indie game playthrough](inbox/2026-12-07-153416-i-play-my-game.md) (`game-ref`): unknown yet
 - [NeDO physics solver](topics/gamedev/nedo-neural-cloth-solver.md) (`tool`): a tiny neural solver for cloth, soft bodies and fracture that runs in real time on a laptop or phone
 - [Extract-taste skill](topics/design/extract-taste-skill.md) (`tool`): study how things I like are designed and pull that taste onto canvas boards in my brain
 - [Prompt history UI](topics/design/prompt-history-branch-ui.md) (`style-ref`): a prompt history where every edit becomes a branch instead of overwriting the last answer
