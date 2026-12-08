@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Make your own brain</title>
+<meta name="description" content="Make your own second brain with Claude: dump anything in chat, it gets filed, and every AI you use can read it. Free, no coding.">
+<meta property="og:title" content="Make your own brain">
+<meta property="og:description" content="Dump anything in chat. It gets filed. Every AI you use can read it. No coding.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8' shape-rendering='crispEdges'%3E%3Cpath fill='%23ff7eb6' d='M2 1h4v1h1v4H6v1H2V6H1V2h1z'/%3E%3Cpath fill='%23050505' d='M2 3h1v1H2zM5 3h1v1H5z'/%3E%3Cpath fill='%2339ff6a' d='M3 5h2v1H3z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;800&family=JetBrains+Mono:wght@400;600&family=Silkscreen&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="dither" aria-hidden="true"></canvas>
+
+<header class="top">
+  <a class="brand" href="#top"><span class="mini-brain" aria-hidden="true"></span>make<b>your</b>brain<span class="cursor">_</span></a>
+  <nav>
+    <a href="#what">What</a>
+    <a href="#make">Make it</a>
+    <a href="#connect">Connect</a>
+    <a href="#agents">Your AI</a>
+    <a href="#extras">Extras</a>
+  </nav>
+  <div class="boot-mini" title="Your setup progress"><span id="bootMiniTxt">0/5</span><i id="bootMiniBar"></i></div>
+</header>
+
+<main id="top">
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="kicker"><span class="dot"></span> FREE · NO CODING · ABOUT AN HOUR</p>
+      <h1>Make your<br>own <span class="hl">brain</span>.</h1>
+      <p class="lede">Paste anything into a chat: reels, links, ideas, screenshots, half thoughts.
+        Claude files each one as a tidy note. Later you ask <em>"what was that thing about…"</em>
+        and get it back, and every AI you use (Claude, ChatGPT, Cursor, Codex…) can read it too.</p>
+      <div class="cta-row">
+        <a class="btn big" href="#make">Start building <span class="arrow">→</span></a>
+        <a class="btn ghost" href="https://vault.pxlvzn.in" target="_blank" rel="noopener">See a real one ↗</a>
+      </div>
+      <ol class="three">
+        <li><b>01</b> Copy the engine</li>
+        <li><b>02</b> Connect your AIs</li>
+        <li><b>03</b> Dump everything</li>
+      </ol>
+    </div>
+    <div class="hero-stage" aria-hidden="true">
+      <div class="stage-frame">
+        <div class="stage-bar"><span></span><span></span><span></span><em>brain.exe</em></div>
+        <div class="stage" id="stage">
+          <div class="feed" id="feed"></div>
+          <div class="brainy" id="brainy"></div>
+          <div class="notes-count">NOTES <b id="noteCount">184</b></div>
+          <div class="stage-shelf" id="shelf"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true"><div class="marquee-in" id="marquee"></div></div>
+
+  <!-- ============ WHAT ============ -->
+  <section id="what" class="sec">
+    <div class="sec-head">
+      <span class="tag">00 · WHAT IS IT</span>
+      <h2>A notebook that files itself.</h2>
+      <p>No app to learn. Your brain is a folder of small text notes, one per thing you saved,
+        kept on your own GitHub. Claude does the boring part.</p>
+    </div>
+    <div class="what-grid">
+      <div class="card pixcard" style="--c:var(--pink)">
+        <div class="pix-ico" data-ico="chat"></div>
+        <h3>You dump</h3>
+        <p>Send a reel, a tweet, a link, a voice note, a thought. Messy is fine.</p>
+      </div>
+      <div class="card pixcard" style="--c:var(--lime)">
+        <div class="pix-ico" data-ico="file"></div>
+        <h3>It files</h3>
+        <p>Claude reads it, writes a short summary, picks a topic and tags, and links it to related notes.</p>
+      </div>
+      <div class="card pixcard" style="--c:var(--peri)">
+        <div class="pix-ico" data-ico="graph"></div>
+        <h3>You see it</h3>
+        <p>You get your own website: a living map of everything you saved, a board, a timeline, moodboards.</p>
+      </div>
+      <div class="card pixcard" style="--c:var(--orange)">
+        <div class="pix-ico" data-ico="plug"></div>
+        <h3>Your AIs use it</h3>
+        <p>One link plugs your brain into Claude, ChatGPT, Cursor and friends. They learn your taste and your ideas.</p>
+      </div>
+    </div>
+    <div class="graph-demo card">
+      <canvas id="graph"></canvas>
+      <div class="graph-label"><span class="led"></span> live demo · every dot is a note, every line a link</div>
+    </div>
+  </section>
+
+  <!-- ============ MAKE ============ -->
+  <section id="make" class="sec">
+    <div class="sec-head">
+      <span class="tag">01 · MAKE IT YOURS</span>
+      <h2>Five steps. Tick them off.</h2>
+      <p>You need free accounts on <b>GitHub</b> and <b>Vercel</b>, and a paid <b>Claude</b> plan
+        (Pro or higher, for Projects and connectors).</p>
+    </div>
+
+    <div class="boot">
+      <div class="boot-head">
+        <span class="mono">BOOT SEQUENCE</span>
+        <div class="dotbar" id="bootBar"></div>
+        <span class="mono" id="bootTxt">0 / 5</span>
+      </div>
+
+      <article class="step" data-step="1">
+        <button class="tick" aria-label="Mark step 1 done"></button>
+        <div class="step-body">
+          <h3><span class="num">1</span> Make the accounts <span class="time">5 min</span></h3>
+          <p>Skip any you already have.</p>
+          <div class="chips">
+            <a class="chip" href="https://github.com/signup" target="_blank" rel="noopener">GitHub ↗</a>
+            <a class="chip" href="https://vercel.com/signup" target="_blank" rel="noopener">Vercel ↗ <small>sign up with GitHub</small></a>
+            <a class="chip" href="https://claude.ai" target="_blank" rel="noopener">Claude ↗ <small>Pro or higher</small></a>
+          </div>
+        </div>
+      </article>
+
+      <article class="step" data-step="2">
+        <button class="tick" aria-label="Mark step 2 done"></button>
+        <div class="step-body">
+          <h3><span class="num">2</span> Copy the engine and put it online <span class="time">5 min</span></h3>
+          <p>One button does both: it makes your own copy on GitHub (empty, no one else's notes) and
+            puts your brain's website online on Vercel.</p>
+          <ol class="mini">
+            <li>Click the button. Sign in with GitHub if it asks.</li>
+            <li>Name it <code>my-brain</code> (or anything) and click <b>Create</b>, then <b>Deploy</b>.</li>
+            <li>Wait about a minute for the confetti. Copy your new link, it looks like <code>my-brain-abc.vercel.app</code>.</li>
+          </ol>
+          <a class="btn deploy" id="deployBrain" target="_blank" rel="noopener"><span class="tri">▲</span> Deploy my brain</a>
+          <div class="field">
+            <label for="brainUrl">Paste your new link here, every snippet on this page fills in with it:</label>
+            <div class="field-row">
+              <input id="brainUrl" placeholder="my-brain-abc.vercel.app" autocomplete="off" spellcheck="false">
+              <button class="btn small ghost" id="tryYuvraj" title="Fill in a real brain to try things first">Try a real one</button>
+            </div>
+            <p class="hint" id="brainHint">No link yet? Snippets show <code>YOUR-BRAIN.vercel.app</code> until you paste one.</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="step" data-step="3">
+        <button class="tick" aria-label="Mark step 3 done"></button>
+        <div class="step-body">
+          <h3><span class="num">3</span> Make a Claude project <span class="time">5 min</span></h3>
+          <ol class="mini">
+            <li>On claude.ai click <b>Projects → New project</b>. Call it <b>Brain</b>.</li>
+            <li>In the project, click <b>+</b> next to Files, choose <b>GitHub</b> and pick your <code>my-brain</code> repo.
+              (For Claude Code on the web: add the repo to the project instead.)</li>
+            <li>Open the project's <b>Instructions</b> and paste this:</li>
+          </ol>
+          <div class="code" data-snippet="instructions"></div>
+        </div>
+      </article>
+
+      <article class="step" data-step="4">
+        <button class="tick" aria-label="Mark step 4 done"></button>
+        <div class="step-body">
+          <h3><span class="num">4</span> Say hi to your brain <span class="time">10 min</span></h3>
+          <p>Start a chat in the project and send this. Fill in the bits in <code>&lt;…&gt;</code>.
+            Claude puts your name in, asks you five quick questions and saves your first notes.</p>
+          <div class="code" data-snippet="firstmsg"></div>
+        </div>
+      </article>
+
+      <article class="step" data-step="5">
+        <button class="tick" aria-label="Mark step 5 done"></button>
+        <div class="step-body">
+          <h3><span class="num">5</span> Dump something <span class="time">forever</span></h3>
+          <p>Paste a link, a reel, a thought. That's the whole habit. Ask <em>"what was that thing about…"</em>
+            any time. New notes show on your website in small batches (say <b>"deploy now"</b> to see one straight away).</p>
+          <div class="try-row">
+            <span class="try">"save this: https://…"</span>
+            <span class="try">"idea: a cricket wordle"</span>
+            <span class="try">"what did I save about fonts?"</span>
+            <span class="try">"what ideas did I have?"</span>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ CONNECT ============ -->
+  <section id="connect" class="sec">
+    <div class="sec-head">
+      <span class="tag">02 · CONNECTORS</span>
+      <h2>Two plugs. Grab both.</h2>
+      <p>A connector is a link you paste into an AI app so it can use a tool. These two make everything work.</p>
+    </div>
+
+    <div class="plugs">
+      <div class="plug card" style="--c:var(--lime)">
+        <div class="plug-top">
+          <div class="pix-ico big" data-ico="brain"></div>
+          <div>
+            <h3>Brain</h3>
+            <p class="sub">Lets any AI search your notes, read your taste and ideas, and brief itself before helping you.</p>
+          </div>
+        </div>
+        <div class="code one" data-snippet="brainUrl"></div>
+        <p class="hint">Read-only and safe to paste anywhere. Want your AIs to <b>save</b> to it too? See
+          <a href="#g/anychat" data-guide="anychat">Save from any chat</a>.</p>
+        <div class="tool-list" id="brainTools"></div>
+        <a class="btn small ghost" href="#agents">Install it in your AI ↓</a>
+      </div>
+
+      <div class="plug card" style="--c:var(--pink)">
+        <div class="plug-top">
+          <div class="pix-ico big" data-ico="eye"></div>
+          <div>
+            <h3>Social Reader</h3>
+            <p class="sub">Lets Claude actually read Instagram reels, X threads and YouTube videos (text, captions and video frames) before filing them.</p>
+          </div>
+        </div>
+        <ol class="mini">
+          <li>Make up a long password (any password manager can make one). This is your <b>reader password</b>.</li>
+          <li>Click the button, paste the password as <code>MCP_TOKEN</code>, click <b>Deploy</b>.</li>
+          <li>Paste your reader's link and password below to get your connector link.</li>
+        </ol>
+        <a class="btn deploy pink" id="deployReader" target="_blank" rel="noopener"><span class="tri">▲</span> Deploy my reader</a>
+        <div class="field two">
+          <input id="readerUrl" placeholder="my-reader-abc.vercel.app" autocomplete="off" spellcheck="false" aria-label="Your reader link">
+          <input id="readerPass" placeholder="reader password" autocomplete="off" spellcheck="false" type="password" aria-label="Your reader password">
+        </div>
+        <div class="code one" data-snippet="readerUrl"></div>
+        <p class="hint">Your password stays in this browser tab, nothing is sent anywhere.
+          It's your own copy on your own free Vercel, so nobody else can switch it off.</p>
+        <p class="hint">YouTube works best with a free <code>GEMINI_API_KEY</code> added the same way (from
+          <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">Google AI Studio</a>).</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ AGENTS ============ -->
+  <section id="agents" class="sec">
+    <div class="sec-head">
+      <span class="tag">03 · PICK YOUR AI</span>
+      <h2>Plug it into whatever you use.</h2>
+      <p>Pick your app. Every box is ready to copy, already filled with your links.</p>
+    </div>
+    <div class="which">
+      <span class="mono">INSTALL:</span>
+      <button class="pill on" data-which="brain">Brain</button>
+      <button class="pill" data-which="reader">Social Reader</button>
+    </div>
+    <div class="agent-tabs" id="agentTabs" role="tablist"></div>
+    <div class="agent-panel card" id="agentPanel"></div>
+    <p class="hint center">Anything else that "supports MCP" (Zed, Cline, Raycast, LM Studio…): add a server and paste the link.
+      AIs with no connectors at all can still read <code data-fill="llms">YOUR-BRAIN.vercel.app/llms.txt</code>.</p>
+  </section>
+
+  <!-- ============ EXTRAS ============ -->
+  <section id="extras" class="sec">
+    <div class="sec-head">
+      <span class="tag">04 · EXTRAS</span>
+      <h2>Power-ups, when you want them.</h2>
+      <p>All optional. Each one is a few clicks. Open a card for the steps.</p>
+    </div>
+    <div class="extras" id="extrasGrid"></div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section id="faq" class="sec">
+    <div class="sec-head">
+      <span class="tag">05 · QUESTIONS</span>
+      <h2>Quick answers.</h2>
+    </div>
+    <div class="faq">
+      <details><summary>Is it really free?</summary><p>GitHub and Vercel's free plans are enough for one person. You need a paid Claude plan for Projects and connectors. The optional INBOX button and YouTube reading use small API keys that cost cents, or nothing on free tiers.</p></details>
+      <details><summary>Who can see my notes?</summary><p>Your notes live in your own GitHub repo. If the repo is public, so are the notes and your website. Make the repo <b>Private</b> in GitHub settings and turn on Vercel's password protection if you want it just for you. Never paste passwords or keys into a note.</p></details>
+      <details><summary>Do I need to know how to code?</summary><p>No. You click buttons and paste text. Claude does every code change for you, in plain chat.</p></details>
+      <details><summary>Something broke. Now what?</summary><p>Tell Claude in your Brain project what you see, in your own words ("the website is blank", "the reel didn't read"). It can read the whole setup and fix it. Connectors only show up in <b>new</b> chats, so start a fresh one after adding one.</p></details>
+      <details><summary>Can I use it without Claude?</summary><p>The filing rules are plain text, so Codex, Cursor or any agent that can edit a GitHub repo can file notes. Claude is the smoothest, because it reads your repo's rules on its own.</p></details>
+      <details><summary>Who made this?</summary><p>Yuvraj, a video editor who builds games and tools. This is the engine behind his own brain at <a href="https://vault.pxlvzn.in" target="_blank" rel="noopener">vault.pxlvzn.in</a>, minus his notes.</p></details>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="foot-brainy" id="footBrainy" aria-hidden="true"></div>
+  <p>Made by <a href="https://vault.pxlvzn.in" target="_blank" rel="noopener">Yuvraj</a> · built with Claude ·
+    engine on <a id="repoLink" target="_blank" rel="noopener">GitHub</a></p>
+</footer>
+
+<!-- guide drawer -->
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-hidden="true" role="dialog" aria-labelledby="drawerTitle">
+  <button class="close" id="drawerClose" aria-label="Close">✕</button>
+  <div id="drawerBody"></div>
+</aside>
+
+<div class="toast" id="toast">COPIED!</div>
+<script src="app.js"></script>
+</body>
+</html>

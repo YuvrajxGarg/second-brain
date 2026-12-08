@@ -81,6 +81,7 @@ tools/vault-sync/       brain_sync.py: syncs Documents/Vault on his Mac + PC int
 projects/<slug>/        synced from his vault (one entry per project); edit in the vault, not here
 scripts/build_graph.mjs builds site/data/graph.json for the graph site
 site/                   the graph website (static, deployed on Vercel); site/base.css = shared look
+setup-site/             brain.pxlvzn.in "Make your own brain" onboarding site (own Vercel project brain-setup, see its README)
 vercel.json             Vercel build config (runs build_index.py + build_graph.mjs, serves site/)
 suggestions/            daily build ideas from the 9 AM scheduled task (see its README)
 links/                  Link Doctor: dismissed pairs + the weekly check's steps (see its README)
