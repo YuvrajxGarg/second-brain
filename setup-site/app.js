@@ -33,49 +33,109 @@ function fill(t) {
 }
 
 // ---------------------------------------------------------------- pixel art
-const PAL = { d: "#b8487e", p: "#ff7eb6", l: "#ffc2dc", c: "#ff4f95", w: "#ffffff", k: "#050505", m: "#3a0a1f", r: "#39ff6a", g: "#39ff6a" };
-const BRAINY = {
-  body: [
-    "....dddddddd....",
-    "..ddpppllpppdd..",
-    ".dpppllpppllpppd",
-    "dpplppppplpppppd",
-    "dpppplpppppplppd",
-    "dppppppppppppppd",
-    "dpp..pppppp..ppd",
-    "dpp..pppppp..ppd",
-    "dcppppppppppppcd",
-    "dpppppp..ppppppd",
-    "dppppppppppppppd",
-    ".dppppppppppppd.",
-    "..dddddddddddd..",
-    "...gg......gg...",
-  ],
-  eyes: { 6: "...ww......ww...", 7: "...wk......wk..." },
-  shut: { 9: ".......mm......." },
-  open: { 9: "......mmmm......", 10: "......mrrm......" },
+// Dot-matrix brain (top view: two hemispheres, folds as gaps). Neurons fire at random;
+// each saved link lands as a ripple of lit dots. Dark + lime, like his pixel-status agent UI.
+const BSHAPE = [
+  "..........########..........",
+  ".......##############.......",
+  ".....##################.....",
+  "....####################....",
+  "...######################...",
+  "..########################..",
+  ".##########################.",
+  ".##########################.",
+  "###########################.",
+  "###########################.",
+  ".##########################.",
+  ".#########################..",
+  "..######################....",
+  "...#################.###....",
+  ".....###########...#####....",
+  ".........####.....#####.....",
+  "...............###..........",
+  "...............###..........",
+];
+const BCOLS = 28, BROWS = BSHAPE.length;
+// folds drawn as gaps: central sulcus, lateral fissure, parieto-occipital line, a few gyri
+const BFOLDS = [
+  [[14.5, 0], [13.5, 3], [12.2, 6], [11.5, 8.6]],
+  [[4.5, 11], [9, 9.6], [13, 9.2], [17.5, 8.4]],
+  [[21.5, 2.5], [22, 5.5], [21, 8.5]],
+  [[5.5, 3.2], [8, 4.6], [9.5, 6.8]],
+  [[16.5, 2.2], [18, 4.6], [17.2, 6.6]],
+  [[7, 12.6], [11, 12.2], [15, 12.6]],
+  [[19.2, 14.2], [22.8, 13.6]],
+];
+const segDist = (px, py, [ax, ay], [bx, by]) => {
+  const dx = bx - ax, dy = by - ay, t = Math.max(0, Math.min(1, ((px - ax) * dx + (py - ay) * dy) / (dx * dx + dy * dy)));
+  return Math.hypot(px - ax - t * dx, py - ay - t * dy);
 };
-function rects(rows, offset = 0) {
-  let s = "";
-  rows.forEach((row, y) => [...row].forEach((ch, x) => {
-    if (PAL[ch]) s += `<rect x="${x}" y="${y + offset}" width="1.02" height="1.02" fill="${PAL[ch]}"/>`;
+// lobe colours: frontal lime, parietal periwinkle, occipital pink, temporal orange, cerebellum yellow
+const LOBES = { f: [57, 255, 106], p: [140, 155, 255], o: [255, 126, 182], t: [255, 138, 61], c: [255, 225, 77], s: [94, 242, 198] };
+function lobeAt(x, y) {
+  if (y >= 15.5) return "s";
+  if (x >= 17.5 && y >= 12.5) return "c";
+  if (y > 9 + (x - 4) * -0.06 && y >= 9.5 && x < 19) return "t";
+  if (x >= 21) return "o";
+  if (x > 14 - y * 0.35) return "p";
+  return "f";
+}
+const BMASK = (() => {
+  const m = [];
+  BSHAPE.forEach((row, y) => [...row].forEach((ch, x) => {
+    if (ch !== "#") return;
+    const cx = x + 0.5, cy = y + 0.5;
+    if (BFOLDS.some((line) => line.slice(1).some((p, i) => segDist(cx, cy, line[i], p) < 0.55))) return;
+    m.push({ x, y, lobe: lobeAt(cx, cy) });
   }));
-  return s;
-}
-function sparse(map) {
+  return m;
+})();
+function brainSvg(lit = 0.18) {
   let s = "";
-  for (const [y, row] of Object.entries(map)) [...row].forEach((ch, x) => {
-    if (PAL[ch]) s += `<rect x="${x}" y="${y}" width="1.02" height="1.02" fill="${PAL[ch]}"/>`;
+  BMASK.forEach((d, i) => {
+    const on = (i * 37 % 100) / 100 < lit, [r, g, b] = LOBES[d.lobe];
+    s += `<circle cx="${d.x + 0.5}" cy="${d.y + 0.5}" r="0.4" fill="rgba(${r},${g},${b},${on ? 1 : 0.4})"/>`;
   });
-  return s;
+  return `<svg viewBox="0 0 ${BCOLS} ${BROWS}" xmlns="http://www.w3.org/2000/svg">${s}</svg>`;
 }
-function brainySvg() {
-  return `<svg viewBox="0 0 16 14" shape-rendering="crispEdges" xmlns="http://www.w3.org/2000/svg">
-    <g class="body">${rects(BRAINY.body)}
-      <g class="eyes">${sparse(BRAINY.eyes)}</g>
-      <g class="mouth-shut">${sparse(BRAINY.shut)}</g>
-      <g class="mouth-open">${sparse(BRAINY.open)}</g>
-    </g></svg>`;
+function brainCanvas(host, opts = {}) {
+  const cv = document.createElement("canvas"); host.appendChild(cv);
+  const ctx = cv.getContext("2d");
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let W, H, cell, ox, oy, dpr;
+  function size() {
+    dpr = Math.min(devicePixelRatio || 1, 2); W = host.clientWidth; H = host.clientHeight;
+    cv.width = W * dpr; cv.height = H * dpr; cv.style.width = W + "px"; cv.style.height = H + "px";
+    cell = Math.min(W / BCOLS, H / BROWS); ox = (W - cell * BCOLS) / 2; oy = (H - cell * BROWS) / 2;
+  }
+  size(); addEventListener("resize", size);
+  const dots = BMASK.map((d) => ({ ...d, e: 0, wait: 0 }));
+  let t = 0;
+  function draw() {
+    t++;
+    if (!reduce && Math.random() < (opts.rate || 0.5)) { const d = dots[Math.floor(Math.random() * dots.length)]; d.e = Math.max(d.e, 0.7 + Math.random() * 0.3); }
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.clearRect(0, 0, W, H);
+    for (const d of dots) {
+      if (d.wait > 0 && --d.wait === 0) d.e = 1;
+      d.e *= 0.94;
+      const breath = 0.42 + 0.08 * Math.sin(t * 0.04 + d.x * 0.3 + d.y * 0.2);
+      const v = Math.max(breath, d.e);
+      const px = ox + (d.x + 0.5) * cell, py = oy + (d.y + 0.5) * cell;
+      const [r, g, b] = LOBES[d.lobe], w = Math.max(0, d.e - 0.55) * 2.2; // very hot dots go white
+      if (d.e > 0.35) { ctx.fillStyle = `rgba(${r},${g},${b},${d.e * 0.16})`; ctx.beginPath(); ctx.arc(px, py, cell * 0.95, 0, 7); ctx.fill(); }
+      ctx.fillStyle = `rgba(${r + (255 - r) * w | 0},${g + (255 - g) * w | 0},${b + (255 - b) * w | 0},${Math.min(1, v + 0.12)})`;
+      ctx.beginPath(); ctx.arc(px, py, cell * (0.3 + d.e * 0.1), 0, 7); ctx.fill();
+    }
+    if (!reduce) requestAnimationFrame(draw);
+  }
+  draw();
+  return {
+    // a ripple of lit dots from a point (grid coords), like a note being wired in
+    pulse(gx = 13, gy = 0.5) {
+      for (const d of dots) d.wait = 1 + Math.round(Math.hypot(d.x - gx, (d.y - gy) * 1.2) * 1.6);
+    },
+    point: () => ({ x: ox + 14 * cell, y: oy + 0.5 * cell }),
+  };
 }
 
 // 10x10 pixel icons: # = currentColor, o = light
@@ -448,6 +508,7 @@ const FOOD = [
 ];
 function heroLoop() {
   const stage = $("#stage"), feed = $("#feed"), brainy = $("#brainy"), shelf = $("#shelf");
+  const brain = brainCanvas(brainy, { rate: 0.6 });
   let count = 184, i = Math.floor(Math.random() * FOOD.length);
   const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
   function spawn() {
@@ -461,15 +522,15 @@ function heroLoop() {
     el.style.left = "0px"; el.style.top = "0px";
     el.style.transform = `translate(${fromLeft ? sx - 120 : sx}px, ${sy}px) rotate(${(Math.random() - 0.5) * 20}deg)`;
     feed.appendChild(el);
-    const bw = brainy.clientWidth;
-    const mx = W / 2 - el.offsetWidth / 2, my = H - 66 - bw * (4 / 14) - 10;
+    const br = brainy.getBoundingClientRect(), sr = stage.getBoundingClientRect(), bp = brain.point();
+    const mx = br.left - sr.left + bp.x - el.offsetWidth / 2, my = br.top - sr.top + bp.y - 10;
     requestAnimationFrame(() => requestAnimationFrame(() => {
       el.style.transform = `translate(${mx}px, ${my}px) scale(0.2) rotate(${fromLeft ? 30 : -30}deg)`;
     }));
     setTimeout(() => {
       el.style.opacity = "0";
-      brainy.classList.add("chomp");
-      setTimeout(() => { brainy.classList.remove("chomp"); el.remove(); }, 320);
+      brain.pulse(14, 0);
+      setTimeout(() => el.remove(), 320);
       $("#noteCount").textContent = ++count;
       const p = document.createElement("div"); p.className = "plus1"; p.textContent = "+1 NOTE";
       p.style.left = `${W / 2 + 40}px`; p.style.top = `${my - 10}px`; stage.appendChild(p); setTimeout(() => p.remove(), 950);
@@ -576,8 +637,8 @@ function reveal() {
 
 // ---------------------------------------------------------------- wire up
 function init() {
-  $("#brainy").innerHTML = brainySvg();
-  $("#footBrainy").innerHTML = brainySvg();
+  $("#footBrainy").innerHTML = brainSvg(0.25);
+  $(".mini-brain").innerHTML = brainSvg(0.3);
   paintIcons();
   marquee();
   renderTabs(); renderExtras(); renderBoot();
@@ -619,7 +680,7 @@ function init() {
     if (at) { state.agent = at.dataset.agent; store.set("mb-agent", state.agent); $$(".atab").forEach((b) => b.classList.toggle("on", b === at)); renderAgent(); return; }
     const pl = e.target.closest("[data-which]");
     if (pl) { state.which = pl.dataset.which; $$("[data-which]").forEach((b) => b.classList.toggle("on", b === pl)); renderAgent(); return; }
-    if (e.target.closest("#footBrainy")) { const r = e.target.closest("#footBrainy").getBoundingClientRect(); confetti(r.left + r.width / 2, r.top, 30); toast("HI. I EAT LINKS."); }
+    if (e.target.closest("#footBrainy")) { const r = e.target.closest("#footBrainy").getBoundingClientRect(); confetti(r.left + r.width / 2, r.top, 30); toast("BRAIN ONLINE"); }
   });
   $("#drawerClose").addEventListener("click", closeGuide);
   $("#scrim").addEventListener("click", closeGuide);

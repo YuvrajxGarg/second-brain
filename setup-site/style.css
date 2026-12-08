@@ -49,9 +49,8 @@ main, header, footer { position: relative; z-index: 1; }
 .brand b { color: var(--lime); font-weight: 400; }
 .cursor { color: var(--lime); animation: blink 1s steps(1) infinite; }
 @keyframes blink { 50% { opacity: 0; } }
-.mini-brain { width: 22px; height: 22px; display: inline-block; image-rendering: pixelated;
-  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8' shape-rendering='crispEdges'%3E%3Cpath fill='%23ff7eb6' d='M2 1h4v1h1v4H6v1H2V6H1V2h1z'/%3E%3Cpath fill='%23050505' d='M2 3h1v1H2zM5 3h1v1H5z'/%3E%3Cpath fill='%2339ff6a' d='M3 5h2v1H3z'/%3E%3C/svg%3E") center/contain no-repeat;
-  animation: hop 2.4s var(--ease) infinite; }
+.mini-brain { width: 30px; height: 20px; display: inline-block; }
+.mini-brain svg { width: 100%; height: 100%; display: block; }
 @keyframes hop { 0%, 70%, 100% { transform: translateY(0); } 80% { transform: translateY(-4px); } 90% { transform: translateY(0); } }
 .top nav { display: flex; gap: 4px; margin-left: auto; }
 .top nav a { color: var(--dim); font: 12px var(--mono); text-transform: uppercase; letter-spacing: 0.08em; padding: 6px 10px; border-radius: 6px; }
@@ -112,16 +111,9 @@ h1 { font: 800 clamp(52px, 8.2vw, 112px)/0.92 var(--sans); letter-spacing: -0.04
 .stage { position: relative; height: clamp(340px, 46vh, 460px);
   background: radial-gradient(circle at 50% 60%, rgba(57,255,106,0.08), transparent 60%),
               radial-gradient(rgba(242,242,242,0.09) 1px, transparent 1px) 0 0/16px 16px; overflow: hidden; }
-.brainy { position: absolute; left: 50%; bottom: 66px; width: 176px; height: 176px; transform: translateX(-50%); }
-.brainy svg, .foot-brainy svg { width: 100%; height: 100%; image-rendering: pixelated; overflow: visible; }
-.brainy .body { animation: bob 1.6s ease-in-out infinite; transform-origin: 50% 100%; }
-@keyframes bob { 50% { transform: translateY(-4px) scaleY(1.02); } }
-.brainy .eyes, .foot-brainy .eyes { animation: blinkeye 4.2s infinite; transform-origin: 50% 40%; transform-box: fill-box; }
-@keyframes blinkeye { 0%, 94%, 100% { transform: scaleY(1); } 96% { transform: scaleY(0.1); } }
-.brainy .mouth-open { opacity: 0; }
-.brainy.chomp .mouth-open { opacity: 1; } .brainy.chomp .mouth-shut { opacity: 0; }
-.brainy.chomp .body { animation: chomp 0.32s var(--bounce); }
-@keyframes chomp { 40% { transform: scale(1.1, 0.9); } }
+.brainy { position: absolute; left: 50%; top: 46%; width: 330px; height: 214px; transform: translate(-50%, -50%); }
+.brainy canvas { display: block; }
+.foot-brainy svg { width: 100%; height: 100%; }
 .feed { position: absolute; inset: 0; }
 .chipfly { position: absolute; font: 12px var(--mono); padding: 6px 10px; border-radius: 6px; white-space: nowrap; color: #000;
   transition: transform 1.5s cubic-bezier(0.5, 0, 0.75, 0), opacity 0.2s; will-change: transform; }
@@ -270,7 +262,7 @@ details[open] summary::after { transform: rotate(45deg); }
 details p { color: var(--dim); margin: 10px 0 0; font-size: 15px; }
 
 footer { text-align: center; padding: 100px 20px 40px; color: var(--dim); font-size: 14px; }
-.foot-brainy { width: 72px; height: 72px; margin: 0 auto 10px; cursor: pointer; }
+.foot-brainy { width: 84px; height: 54px; margin: 0 auto 10px; cursor: pointer; }
 .foot-brainy:hover { animation: jiggle 0.5s var(--bounce); }
 
 /* ---------- drawer ---------- */
@@ -319,7 +311,9 @@ body.drawer-open { overflow: hidden; }
   .step { grid-template-columns: 1fr; }
   .code pre { padding-right: 14px; padding-top: 42px; }
   .stage { height: 320px; }
-  .brainy { width: 140px; height: 140px; }
+  .brainy { width: 250px; height: 162px; }
+.brainy canvas { display: block; }
+.foot-brainy svg { width: 100%; height: 100%; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
