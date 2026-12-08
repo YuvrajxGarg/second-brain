@@ -10,6 +10,8 @@ one small markdown file, grouped by topic and tagged so it can be found again.
 |---|---|
 | MCP server (connect it as a custom connector, no auth, read-only) | `https://brainy.pxlvzn.in/mcp` |
 | Same server with writing on (Yuvraj only, secret key) | `https://brainy.pxlvzn.in/mcp?key=<CAPTURE_KEY>` |
+| Writing limited to one project (for a project's own agent) | `https://brainy.pxlvzn.in/mcp?key=<CAPTURE_KEY>&project=<slug>` |
+| Session rules to paste into other projects and agents | [tools/session-rules/README.md](tools/session-rules/README.md) |
 | Start here, how to use the brain | https://brainy.pxlvzn.in/AGENTS.md |
 | Index of everything (llmstxt.org) | https://brainy.pxlvzn.in/llms.txt |
 | Every note in one file | https://brainy.pxlvzn.in/llms-full.txt |
@@ -36,11 +38,17 @@ one small markdown file, grouped by topic and tagged so it can be found again.
   links, proposed links), made by `scripts/link_doctor.py`. Proposals are answered on
   the site (LINK DOCTOR, key D), and a weekly check runs every Sunday
   ([links/](links/)).
-- **Projects:** [projects/](projects/) holds one folder per project of his, synced each
-  night from `Documents/Vault` on his Mac (9:30 PM) and PC (10 PM) by
-  [tools/vault-sync](tools/vault-sync/). Saying "log this to my brain" adds a dated
-  entry to that project's `log.md`; "log this playtest" adds one entry per build played
-  to a game's `playtests.md` (what worked, broke, felt, and what to fix next).
+- **Projects:** [projects/](projects/) holds one folder per project of his (every
+  `kind: project` note has one), synced each night from `Documents/Vault` on his Mac
+  (9:30 PM) and PC (10 PM) by [tools/vault-sync](tools/vault-sync/). Each folder has a
+  `project.md` (`note: <slug>` attaches it to the existing note), and public
+  (`share: full`) ones also a `log.md` and an `AGENTS.md`: the project's contract for
+  agents (what to read first, what not to load, the process, where outputs go, its
+  checks). Private ones stay `share: summary`, so only `project.md` is in this repo.
+  The folder shows as FOLDER in a note's panel and on the Board's project cards.
+  Saying "log this to my brain" adds a dated entry to that project's `log.md`; "log
+  this playtest" adds one entry per build played to a game's `playtests.md` (what
+  worked, broke, felt, and what to fix next).
 - **Using it while building:** before working on a project, an agent calls the MCP tool
   `get_briefing` (or `node scripts/brain.mjs brief <project>`) and gets one lean brief:
   where it's at, past mistakes, checks, the taste that applies and the saved notes that
@@ -54,13 +62,28 @@ one small markdown file, grouped by topic and tagged so it can be found again.
   the asset library), [IDEAS.md](IDEAS.md)
   lists ideas and to-dos, and `https://brainy.pxlvzn.in/mcp` is an MCP server any
   AI app can connect to (compact answers: taste summary first, fetch for detail).
+- **The brain as files (Brain FS):** the MCP server also works like a folder. `ls`,
+  `read_file` and `grep` browse notes, project docs, skills and rule files straight from
+  `main` (so nothing waits for a deploy), and every file is an MCP resource
+  (`brain://<path>`, skills as `skill://<name>/SKILL.md`), so clients that mount MCP
+  servers as folders see it too. With the key, `write_file`, `append_file`, `move_file`
+  and `delete_file` edit it safely: markdown only, notes must pass the filing check,
+  rules/skills/generated files are protected, deletes go to `.archive/`, one commit each.
+  `&project=<slug>` limits writing to one project. Code: [api/_fs.js](api/_fs.js),
+  [api/_fswrite.js](api/_fswrite.js).
+- **Session rules:** every chat that uses the brain briefs first (`get_briefing`), and
+  right after a finished task, verdict or decision asks once "Log this to your brain?";
+  nothing is logged without a yes. The server sends this to every client, read tools
+  end with a one-line reminder, and [tools/session-rules](tools/session-rules/README.md)
+  has the same rules to paste into Claude projects, `~/.claude/CLAUDE.md` and other agents.
 - **Me:** [ME.md](ME.md), a personality read, stats and insights for Yuvraj himself
   (with charts at [brainy.pxlvzn.in/me.html](https://brainy.pxlvzn.in/me.html)).
 - **Daily ideas:** [suggestions/](suggestions/) holds the build ideas a scheduled
   task sends Yuvraj every morning, made from combinations of his saved notes, plus one
   unread save from his pile (one that fits an active project when there is one).
-- **Build your own:** [HANDOFF.md](HANDOFF.md) explains how to set up this whole system
-  for yourself (engine only, no notes).
+- **Build your own:** [HANDOFF.md](HANDOFF.md) explains how to clone and set up this
+  whole system for yourself (engine only, no notes): repo, Claude project, site, MCP
+  connector (with Brain FS and writing), session rules, vault sync and the skills.
 - **Rules:** [CLAUDE.md](CLAUDE.md) explains how entries are filed, tagged, linked and searched.
 - **Checks:** when an agent repeats a mistake it becomes a check, not another rule
   line: [CHECKS.md](CHECKS.md) for every agent, a project's `checks.md` for one
@@ -101,6 +124,8 @@ one small markdown file, grouped by topic and tagged so it can be found again.
 - **Deploys:** every note is pushed to `main` right away, but the site rebuilds in
   batches: once 5 notes are pending, when code changes, on the morning ideas run, or
   on a `[deploy]` commit ([scripts/vercel_ignore.sh](scripts/vercel_ignore.sh)).
+  Project docs count toward the batch like notes, except `project.md`, `log.md`,
+  `playtests.md` and `todo.md`, which deploy at once since briefings read them.
 
 Fix links and rebuild the index after adding entries:
 

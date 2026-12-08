@@ -9,7 +9,7 @@
 // GITHUB_TOKEN (already set for the write tools) lifts the GitHub rate limit.
 
 const API = "https://api.github.com";
-const REPO = "YuvrajxGarg/second-brain";
+const REPO = process.env.GITHUB_REPO || "YuvrajxGarg/second-brain";
 const BRANCH = "main";
 const SITE = "https://brainy.pxlvzn.in";
 

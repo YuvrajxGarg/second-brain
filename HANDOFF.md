@@ -199,6 +199,7 @@ tags, summaries, links, indexes).
  you ──click──▶ quick-capture extension ──commits──▶ inbox/ ──Claude sorts──┐
  you ──share / hotkey / voice──▶ /api/capture ──commits──▶ inbox/ ───────────┤
  any Claude chat ──"save this"──▶ MCP capture (?key=) ──commits──▶ topics/ ───┤
+ any agent ──ls / read_file / grep / write_file (Brain FS)──▶ live main via GitHub API
                                               ▼                              ▼
                               GitHub repo  topics/<topic>/<slug>.md
  Documents/Vault (Mac, PC) ──brain_sync.py nightly──▶ projects/<slug>/
@@ -216,7 +217,8 @@ tags, summaries, links, indexes).
             Vercel build: build_index.py + scripts/build_graph.mjs
                                               ▼
      <site-domain>          graph site (site/), me.html
-     <site-domain>/mcp      MCP server (api/mcp.js; write tools with ?key=)
+     <site-domain>/mcp      MCP server (api/mcp.js; Brain FS files api/_fs.js;
+                            write tools with ?key=, &project=<slug> to scope them)
      <site-domain>/api/capture  phone/desktop capture (api/capture.js, CAPTURE_KEY)
      <site-domain>/api/edit passcode-locked edit API (api/edit.js)
      <site-domain>/llms.txt, /TASTE.md, /IDEAS.md, /data/brain.json
@@ -244,7 +246,9 @@ LINKS.md           generated: link health, broken/one-way links, proposed links
 categories.json    categories grown from busy tags: mode (propose/auto), colours, no's
 inbox/             unsorted captures from the extension
 topics/<topic>/    one folder per topic, one file per note
-projects/<slug>/   synced from your Documents/Vault: one project.md + its docs each
+projects/<slug>/   synced from your Documents/Vault: one project.md + its docs each,
+                   plus AGENTS.md (the project's contract for agents)
+.archive/          files archived by the Brain FS delete_file (restore with git mv)
 canvases/          moodboards as JSON Canvas files (open in Obsidian too)
 views/             saved gallery/table views as JSON
 links/             Link Doctor: dismissed.json + the weekly check's steps (README)
@@ -268,7 +272,12 @@ site/              the static site: graph (index.html), board, timeline, canvas,
 api/mcp.js         MCP server (Vercel function, no dependencies)
 api/_write.js      MCP write tools: capture, update_note, log_project, log_playtest,
                    start_project (only with ?key=<CAPTURE_KEY>)
-api/_brief.js      shared logic: project briefing, resurfacing, idea -> project
+api/_fs.js         Brain FS: ls, read_file, grep + every file as an MCP resource
+                   (brain://<path>, skill://<name>/SKILL.md), read live from GitHub
+api/_fswrite.js    Brain FS writes (?key=): write_file, append_file, move_file,
+                   delete_file, with guards (zones, filing check, archive on delete)
+api/_brief.js      shared logic: project briefing, resurfacing, idea -> project,
+                   the per-project AGENTS.md contract (projectContract)
 api/edit.js        edit API for the site (Vercel function)
 api/capture.js     plain HTTP capture endpoint for phone and desktop (CAPTURE_KEY)
 tools/quick-capture/     the browser extension
@@ -276,6 +285,7 @@ tools/device-capture/    iPhone shortcuts (build steps), Mac and Windows hotkey 
                          right-click scripts
 tools/capture-to-brain/  skill: "save this to my brain" from any Claude chat
 tools/project-briefing/  skill: brief before building, idea -> project
+tools/session-rules/     paste-in rules: brief first, ask before logging
 tools/mistakes-to-checks/ skill: repeat agent mistakes -> checks
 tools/social-reader/     the Instagram/X link reader (MCP connector, deploys on its own)
 tools/vault-sync/        brain_sync.py (vault sync) + the log-to-brain skill
@@ -301,7 +311,7 @@ the old notes in its first session. With a terminal:
 ```sh
 git clone --depth 1 https://github.com/YuvrajxGarg/second-brain.git <repo>
 cd <repo>
-rm -rf .git topics inbox catalog projects site/look.json
+rm -rf .git topics inbox catalog projects .archive site/look.json
 rm -f suggestions/2*.md digests/2*.md canvases/*.canvas views/*.json LINKS.md
 rm -f health/latest.md health/history.jsonl
 echo '{ "pairs": {} }' > links/dismissed.json
@@ -309,7 +319,7 @@ for t in ai tech business design productivity health finance learning life misc;
   mkdir -p topics/$t && touch topics/$t/.gitkeep
 done
 mkdir inbox && touch inbox/.gitkeep
-mkdir -p canvases views && touch canvases/.gitkeep views/.gitkeep
+mkdir -p canvases views projects && touch canvases/.gitkeep views/.gitkeep projects/.gitkeep
 git init -b main
 ```
 
@@ -326,6 +336,13 @@ The copied `CLAUDE.md`, `AGENTS.md`, `TASTE.md`, `ME.md`, `README.md` and a few
 strings in the code still describe the original owner. **Don't edit them by hand**:
 the starter prompt in section 5 tells your Claude to make them yours in its first
 session (it's a find-and-replace plus a rewrite of the curated parts).
+
+Check the engine still runs on an empty brain (Python 3 and Node 18+, nothing to
+install):
+
+```sh
+python3 scripts/link_doctor.py && python3 scripts/build_index.py && node scripts/build_graph.mjs
+```
 
 Public or private? Public is simpler: the MCP server and `llms.txt` can be read by
 any AI with no auth, and raw GitHub links work. Private works too (Vercel can deploy
@@ -499,6 +516,21 @@ These come for free once the site is deployed:
   `get_taste_profile`, `search`, `fetch`, `list_notes`, `get_catalog`,
   `recall_ideas`, `get_briefing`, `get_checks`. Add it as a custom connector in Claude (or any MCP client:
   Cursor, Claude Code, etc.) and every AI you use can pull your taste and notes.
+- **Brain FS** (same server): `ls`, `read_file` and `grep` let an agent browse the brain
+  like a folder (notes, project docs, skills, rule files; site code stays hidden), and
+  every file is an MCP resource (`brain://<path>`, skills also `skill://<name>/SKILL.md`),
+  so clients that mount MCP servers as folders show it as files. Reads come live from
+  `main` through the GitHub API, so new notes show before the next deploy. Set
+  `GITHUB_TOKEN` (3.4) so it isn't rate-limited, and `GITHUB_REPO` if you renamed the
+  repo. `grep` uses `site/data/files.json`, which the build writes.
+- **Session rules** (built into the server): every client is told to call
+  `get_briefing` before working on one of your projects, and right after a finished
+  task, verdict or decision to ask you once "Log this to your brain?". Nothing is
+  logged without your yes. Read tools end with a one-line reminder because many apps
+  hide server instructions. For a reliable result, also paste the snippets from
+  [`tools/session-rules/README.md`](tools/session-rules/README.md) into your Claude
+  projects' instructions, `~/.claude/CLAUDE.md` (Claude Code) and other agents' rules
+  files. Change the name in them to yours.
 - The MCP outputs are kept **lean** so a chat doesn't burn its context on your
   brain: `get_taste_profile` returns only the curated part of `TASTE.md` (pass
   `evidence` for the generated block), `get_catalog` and the lists are one short
@@ -653,6 +685,18 @@ Documents/Vault/
    `note: <slug>` in `project.md` so the docs attach to it instead of making a copy.
 5. **If your repo is public**, set `share: summary` (only `project.md` goes up) or
    `none` for anything confidential.
+6. **Every project gets an `AGENTS.md`**: a short contract for any agent working on it
+   (read first: the briefing, project.md, the newest log entry, open to-dos and
+   playtest fixes, checks, context.md; don't load other projects or the whole brain;
+   process: brief, work, check, ask to log; where each output goes; its checks). The sync writes it into each vault folder that lacks
+   one and never overwrites yours, `start_project` and `log_project` (new project) write
+   it too, and `get_briefing` points agents to it. The template lives twice,
+   `projectContract()` in `api/_brief.js` and `agents_md()` in `brain_sync.py`; if you
+   change it, change both identically or your two computers write conflict copies.
+7. **A project folder for every project note.** If you already have `kind: project`
+   notes, ask Claude to give each one `projects/<note-slug>/project.md` with `note:
+   <slug>` (plus `log.md` and `AGENTS.md` for public ones), so every project can take
+   logs. The site shows the folder as FOLDER in the note's panel and on Board cards.
 
 **Offline search and backups (comes with the sync).** After the first run, do
 `brain_sync.py shortcut` on each computer: it adds a `brain` command that searches every
@@ -720,15 +764,20 @@ phone), not only the brain project: "save this to my brain", "add this link to m
    brain connector (or add one) with `https://<site-domain>/mcp?key=<CAPTURE_KEY>`. The
    tools `capture`, `update_note`, `log_project`, `log_playtest` and `start_project` appear next to the read tools. Keep
    the plain `/mcp` URL for anything you share: without the key it's read-only. Treat the
-   keyed URL like a password.
+   keyed URL like a password. The key also adds the Brain FS writes `write_file`,
+   `append_file`, `move_file` and `delete_file` (markdown only; topics, inbox and the
+   docs of `share: full` projects; notes must pass the filing check and keep `## Raw`;
+   rules, skills and generated files are protected; deletes archive to `.archive/`).
+   For a project's own agent, add `&project=<slug>` to the URL: it can still read
+   everything but write only inside that project.
 3. **Add the skill.** Zip `tools/capture-to-brain/` and upload it in Claude's skills
    settings (like log-to-brain). It routes project work to log-to-brain and everything
    else to a note, reads X/Instagram links with Social Reader, searches before it files
    so nothing is saved twice, and fills the fields the same way the brain project does.
 
 The server checks every note before committing it (short title, tags, required
-fields), refuses a link that's already saved (also ones not deployed yet), and only
-ever adds: no deletes, one commit each, so anything wrong is one `git revert`.
+fields), refuses a link that's already saved (also ones not deployed yet), never
+hard-deletes, and makes one commit per change, so anything wrong is one `git revert`.
 Notes it files carry `captured: ... via brain MCP`, and the brain project's filing
 steps check for an existing note first, so dumping the same link in both places
 doesn't make a copy.
@@ -898,7 +947,10 @@ Follow CLAUDE.md in that repo for every filing, search and edit.
   dated entry to that project's log.md (see the log-to-brain skill), not a new note.
   "Log this playtest" adds an entry to the game's playtests.md.
 - Before working on one of my projects, read its briefing (MCP get_briefing or
-  node scripts/brain.mjs brief <project>) and treat its mistakes and checks as rules.
+  node scripts/brain.mjs brief <project>) and its projects/<slug>/AGENTS.md, and treat
+  its mistakes and checks as rules.
+- Right after you finish a task, give a verdict or settle a decision on one of my
+  projects, ask me once: "Log this to your brain?" Only log on my yes.
 - When I say "deploy now", push an empty commit with [deploy] in the message.
 ```
 
@@ -912,7 +964,7 @@ Make it mine. My name is <you>, my GitHub repo is <github-user>/<repo>, my site 
 will be) at https://<site-domain>, and my time zone is <tz>.
 
 0. If the old notes are still here (topics/*/ files other than .gitkeep, inbox/
-   captures, catalog/, projects/, canvases/*.canvas, views/*.json, LINKS.md,
+   captures, catalog/, projects/, .archive/, canvases/*.canvas, views/*.json, LINKS.md,
    suggestions/ and digests/ day files, health/latest.md and history.jsonl,
    site/look.json), delete them, and reset links/dismissed.json to { "pairs": {} }.
    Empty the rows of CHECKS.md (keep its intro and table headers). Keep the empty topic folders with a
@@ -920,9 +972,11 @@ will be) at https://<site-domain>, and my time zone is <tz>.
 1. Replace the previous owner's name, repo, site URL and company/personal details
    everywhere: CLAUDE.md, README.md, AGENTS.md, HANDOFF.md links, scripts/build_index.py
    (SITE, RAW and the description strings), scripts/build_graph.mjs, api/mcp.js
-   (SITE, tool descriptions, serverInfo), api/edit.js (default GITHUB_REPO and
+   (SITE, tool descriptions, serverInfo, SESSION_RULES), api/_fs.js and
+   api/_fswrite.js (REPO, SITE, comments), api/edit.js (default GITHUB_REPO and
    comments), api/_write.js, api/_brief.js, api/capture.js, site/*.html, site/*.js,
    tools/capture-to-brain/, tools/project-briefing/, tools/mistakes-to-checks/,
+   tools/session-rules/README.md,
    scripts/link_doctor.py, tools/quick-capture/lib.js
    (DEFAULTS), tools/device-capture/ (site and repo in the scripts and README), tools/vault-sync/brain_sync.py (REPO_URL and the compare link),
    tools/vault-sync/README.md, tools/vault-sync/log-to-brain/SKILL.md,
@@ -961,9 +1015,10 @@ About me: <one paragraph about yourself>
 - [ ] Optional: `ANTHROPIC_API_KEY` (and `SOCIAL_READER_URL`) set for the site's INBOX sort button
 - [ ] Quick-capture extension loaded with your token, owner and repo (3.5)
 - [ ] MCP server added to your other AI tools (3.6)
+- [ ] Session-rules snippets pasted into your Claude projects, `~/.claude/CLAUDE.md` and other agents (3.6)
 - [ ] Daily ideas scheduled task created (3.7)
 - [ ] Weekly link check scheduled task created (3.8)
-- [ ] Optional: vault sync installed on each computer, log-to-brain skill added (3.9)
+- [ ] Optional: vault sync installed on each computer, log-to-brain skill added; each project has an `AGENTS.md` (3.9)
 - [ ] Optional: `CAPTURE_KEY` set, keyed connector URL, capture-to-brain skill added (3.11)
 - [ ] Optional: iPhone shortcuts, Mac and Windows hotkeys and right-click items set up (3.12)
 - [ ] Optional: mistakes-to-checks skill added (3.10)
@@ -992,6 +1047,13 @@ About me: <one paragraph about yourself>
 - **No `capture` tool in a chat:** the connector URL is missing `?key=`, the key doesn't
   match `CAPTURE_KEY`, or the deploy after adding it hasn't run. Connectors attach when a
   chat starts, so open a new chat after changing it.
+- **A chat never briefs or asks to log:** many apps hide server instructions. Paste
+  the snippet from `tools/session-rules/README.md` into that project's instructions or
+  `~/.claude/CLAUDE.md`, and start a new chat.
+- **`ls`/`read_file` errors with a rate limit:** set `GITHUB_TOKEN` in Vercel (3.4).
+  **`write_file` refuses a path:** it's outside the writable zones (an unknown topic, a
+  `share: summary` project, a rule or generated file) or outside the connector's
+  `&project=`; the error names the reason.
 - **iPhone shortcut says "network connection was lost":** an empty extra header row in
   *Get Contents of URL*. Keep only `Authorization`. **"Not saved: wrong key":** the key after
   `Bearer ` doesn't match `CAPTURE_KEY` (too many wrong tries locks it for 15 minutes).
