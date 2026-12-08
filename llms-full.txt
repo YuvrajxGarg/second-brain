@@ -2390,7 +2390,7 @@ whether to smooth the hair texture.
 - [[revolio-media-studio]]: the studio this job was for
 - [[agent-mistakes-to-checks]]: same idea of turning agent mistakes into standing checks
 
-vault docs (full text via MCP fetch or https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/<path>): projects/album-cover-composite/log.md
+vault docs (full text via MCP fetch or https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/<path>): projects/album-cover-composite/AGENTS.md, projects/album-cover-composite/log.md
 
 ============================================================
 Tabworthy site directory  (topics/tech/tabworthy-site-directory.md)

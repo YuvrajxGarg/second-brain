@@ -236,6 +236,8 @@ function briefing(brain, { project, about } = {}) {
     out.push(`# Briefing: ${p.title}`);
     out.push([p.type, p.state, p.stack?.length && `stack: ${p.stack.join(", ")}`, p.vaultDir && `vault: Documents/Vault/<${p.title}>`].filter(Boolean).join(" · "));
     if (p.why) out.push(`Made for: ${clip(p.why, 200)}`);
+    const contract = doc(p, "AGENTS.md");
+    if (contract) out.push(`How to work on it: projects/${p.vaultDir || shortId(p)}/AGENTS.md (read_file it: what to read, where outputs go, its checks).`);
     out.push("", "## Where it's at");
     if (logs[0]) {
       out.push(`Last log ${logs[0].date}: ${logs[0].head}. ${clip(statusLine(logs[0].body), 260)}`);
@@ -244,7 +246,9 @@ function briefing(brain, { project, about } = {}) {
     } else out.push(clip(p.summary || ownText(p), 300) || "No log yet.");
     if (todos.length) out.push("Open to-dos: " + todos.map((x) => clip(x, 70)).join("; "));
     if (mistakes.length) out.push("", "## Mistakes made here before", ...mistakes.map((m) => `- ${clip(m, 170)}`));
-    out.push("", "## Checks (run every 'proved' one before saying done)", ...(pChecks.length ? pChecks : ["- (no project checks.md yet)"]), ...globalChecks);
+    const cSec = (/^## Check[ \t]*\n([\s\S]*?)(?=^## |(?![\s\S]))/m.exec(contract) || [])[1] || "";
+    const cChecks = cSec.split("\n").filter((l) => /^- /.test(l) && !/proved|Add this project/.test(l)).map((l) => `${l} (AGENTS.md)`);
+    out.push("", "## Checks (run every 'proved' one before saying done)", ...(pChecks.length ? pChecks : ["- (no project checks.md yet)"]), ...cChecks, ...globalChecks);
     const taste = tasteLines(brain.taste, terms);
     if (taste.length) out.push("", "## Taste that applies", ...taste);
     const g = grouped(ranked);
@@ -302,6 +306,55 @@ function markIdeaStarted(text, dir, date = istToday()) {
   if (!t.includes(`[[${dir}]]`)) t = addNoteLine(t, `- [[${dir}]]: started as a project on ${date}`);
   return t;
 }
+// projects/<slug>/AGENTS.md: the project's contract for any agent, ICM style (from
+// RinDig/icm-architect, Yuvraj's go 2026-12-08): what to read, how work runs, where
+// outputs go, how it's checked. Small and stable; content lives in the other docs.
+// Mirrored in tools/vault-sync/brain_sync.py (AGENTS_TEMPLATE): keep the two in step.
+function projectContract({ title, slug, type, why }) {
+  const game = type === "game";
+  return [
+    `# ${title}: how to work on this project`,
+    "",
+    `One job: ${String(why || title).replace(/[\r\n]+/g, " ").trim()}.`,
+    "This file routes; it holds no status. Status lives in log.md and todo.md.",
+    "",
+    "## Read first (inputs)",
+    "",
+    `- Brain: \`get_briefing\` with project "${slug}" (where it's at, past mistakes, checks, taste, saved notes that fit)`,
+    "- `project.md`: what it is, state, stack, share level",
+    "- `log.md`: the newest entry only (status, learned, mistakes, next)",
+    "- `todo.md`: open `- [ ]` items",
+    ...(game ? ["- `playtests.md`: the newest entry's **Fix next**"] : []),
+    "- `checks.md` (if present): rules from past mistakes",
+    "- `context.md`: stack, conventions, decisions",
+    "",
+    "Do NOT load: other projects' folders, the whole brain, archived files.",
+    "",
+    "## Process",
+    "",
+    "1. Brief from the inputs above. If one is missing, say which and carry on.",
+    "2. Do the work where the project lives (its repo, edit or files), not in this folder.",
+    "3. Run the checks below before calling anything done.",
+    "4. Right after a finished task, verdict or decision, ask him once: \"Log this to your brain?\" Only on yes, add a dated entry to log.md (log-to-brain skill / `log_project`).",
+    "",
+    "## Outputs (where things go)",
+    "",
+    "- Status, what was learned, mistakes and fixes: `log.md`, newest first",
+    "- To-dos: `todo.md` as `- [ ]` items",
+    ...(game ? ["- Playtests: `playtests.md`, one entry per build played (`log_playtest`)"] : []),
+    "- Stack, conventions, decisions: `context.md`",
+    "- Longer docs: `notes/<name>.md`",
+    "- A mistake seen twice: a row in `checks.md` (mistakes-to-checks skill)",
+    "",
+    "## Check",
+    "",
+    "- Every `proved` check in `checks.md` and the brain's CHECKS.md passes.",
+    ...(game ? ["- The build runs start to finish; anything that broke goes in playtests.md as Fix next."] : ["- He has seen the result (a link, file or screenshot), not just a description of it."]),
+    "- Add this project's own checks here as they come up.",
+    "",
+  ].join("\n");
+}
+
 // Files for projects/<dir>/ built from an idea note (brain.json shape). opts: title,
 // type, stack, state, share, takenDirs (existing projects/ folders), today.
 function ideaToProject(idea, notes, opts = {}) {
@@ -393,11 +446,12 @@ function ideaToProject(idea, notes, opts = {}) {
       { path: `projects/${dir}/context.md`, content: contextMd },
       { path: `projects/${dir}/todo.md`, content: todoMd },
       { path: `projects/${dir}/log.md`, content: logMd },
+      { path: `projects/${dir}/AGENTS.md`, content: projectContract({ title, slug: dir, type, why: idea.why }) },
     ],
   };
 }
 
 module.exports = {
-  SITE, briefing, activeProjects, isProject, focusPicks, ideaToProject, markIdeaStarted, findProject,
+  SITE, briefing, activeProjects, projectContract, isProject, focusPicks, ideaToProject, markIdeaStarted, findProject,
   logEntries, doc, shortId, clip, slugify, istToday, daysBetween, checkRows, NOT_PILE,
 };

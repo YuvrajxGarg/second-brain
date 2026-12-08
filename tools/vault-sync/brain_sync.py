@@ -111,6 +111,72 @@ TEMPLATE_TODO = """# {title}: to-do
 
 - [ ]
 """
+def agents_md(title, slug, type_="", why=""):
+    """projects/<slug>/AGENTS.md: the project's contract for any agent, ICM style.
+    Mirrors projectContract() in api/_brief.js: keep the two in step."""
+    game = type_ == "game"
+    one_job = " ".join(str(why or title).split())
+    lines = [
+        f"# {title}: how to work on this project",
+        "",
+        f"One job: {one_job}.",
+        "This file routes; it holds no status. Status lives in log.md and todo.md.",
+        "",
+        "## Read first (inputs)",
+        "",
+        f'- Brain: `get_briefing` with project "{slug}" (where it\'s at, past mistakes, checks, taste, saved notes that fit)',
+        "- `project.md`: what it is, state, stack, share level",
+        "- `log.md`: the newest entry only (status, learned, mistakes, next)",
+        "- `todo.md`: open `- [ ]` items",
+        *(["- `playtests.md`: the newest entry's **Fix next**"] if game else []),
+        "- `checks.md` (if present): rules from past mistakes",
+        "- `context.md`: stack, conventions, decisions",
+        "",
+        "Do NOT load: other projects' folders, the whole brain, archived files.",
+        "",
+        "## Process",
+        "",
+        "1. Brief from the inputs above. If one is missing, say which and carry on.",
+        "2. Do the work where the project lives (its repo, edit or files), not in this folder.",
+        "3. Run the checks below before calling anything done.",
+        '4. Right after a finished task, verdict or decision, ask him once: "Log this to your brain?" Only on yes, add a dated entry to log.md (log-to-brain skill / `log_project`).',
+        "",
+        "## Outputs (where things go)",
+        "",
+        "- Status, what was learned, mistakes and fixes: `log.md`, newest first",
+        "- To-dos: `todo.md` as `- [ ]` items",
+        *(["- Playtests: `playtests.md`, one entry per build played (`log_playtest`)"] if game else []),
+        "- Stack, conventions, decisions: `context.md`",
+        "- Longer docs: `notes/<name>.md`",
+        "- A mistake seen twice: a row in `checks.md` (mistakes-to-checks skill)",
+        "",
+        "## Check",
+        "",
+        "- Every `proved` check in `checks.md` and the brain's CHECKS.md passes.",
+        ("- The build runs start to finish; anything that broke goes in playtests.md as Fix next." if game
+         else "- He has seen the result (a link, file or screenshot), not just a description of it."),
+        "- Add this project's own checks here as they come up.",
+        "",
+    ]
+    return "\n".join(lines)
+
+
+def ensure_agents_md(d, repo_has=False):
+    """Backfill: every vault project gets an AGENTS.md if it has none (never overwritten).
+    If the repo already has one (made by the other computer or a chat), the sync pulls
+    that instead, so the two machines never make competing copies."""
+    f = d / "AGENTS.md"
+    if repo_has or f.exists() or any(x.name.lower() == "agents.md" for x in d.iterdir()):
+        return False
+    fm = {}
+    pm = d / "project.md"
+    if pm.exists():
+        fm = frontmatter(pm.read_text(encoding="utf-8", errors="replace"))
+    with open(f, "w", encoding="utf-8", newline="\n") as out:  # same bytes on Mac and Windows
+        out.write(agents_md(fm.get("title") or d.name, slugify(d.name), fm.get("type", ""), fm.get("why", "")))
+    return True
+
+
 VAULT_README = """# Vault
 
 Project docs that sync into the second brain once a day (projects/<name>/ in the repo).
@@ -122,6 +188,8 @@ One folder per project. Each one has:
     context.md    context for AI tools: stack, conventions, decisions.
     todo.md       open tasks.
     log.md        dated status, learnings, mistakes, taste (the log-to-brain skill writes here).
+    AGENTS.md     how any agent works on the project: what to read, where outputs go, its
+                  checks. Made for you if missing; add the project's own checks to it.
     playtests.md  games only: one entry per build you played (log-to-brain, playtest mode).
     checks.md     mistakes that repeated, each turned into a check (mistakes-to-checks skill).
                   Agents read it before working on the project.
@@ -502,6 +570,10 @@ def apply(cfg, dry_run=False):
         else:
             write_template(d, d.name)
             log(f"created {d / 'project.md'} (fill in its frontmatter)")
+    if not dry_run:
+        for slug, d in project_dirs(vault).items():
+            if ensure_agents_md(d, (repo / "projects" / slug / "AGENTS.md").exists()):
+                log(f"created {d / 'AGENTS.md'} (how agents work on {d.name})")
     state_file, base, vfiles, rfiles, actions, skipped, _ = plan(cfg)
     dirs = project_dirs(vault)
     for p, why in skipped:
@@ -727,6 +799,7 @@ def write_template(d, title):
         f = d / name
         if not f.exists():
             f.write_text(tpl.format(title=title, today=today), encoding="utf-8")
+    ensure_agents_md(d)
 
 
 def cmd_init(args):

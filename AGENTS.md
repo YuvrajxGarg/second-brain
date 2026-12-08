@@ -28,6 +28,8 @@ generic defaults.
    project (context.md, todo.md, log.md with dated status, learnings and mistakes,
    checks.md, and for games playtests.md: one entry per build played, with open
    "Fix next" checkboxes), synced from his own vault. Read these before working on one of his projects.
+   **Start with the project's `AGENTS.md`**: its contract (what to read first, what not to
+   load, how work runs, where each output goes, how it's checked).
    **Checks first:** [CHECKS.md](CHECKS.md) lists mistakes agents already made for him and
    the check that stops each one; a project's `checks.md` adds its own. MCP:
    `get_checks` with the project slug. Run every `proved` check before saying "done".

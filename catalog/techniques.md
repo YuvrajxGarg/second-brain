@@ -277,7 +277,7 @@ Nikita (@fluxxrider) posted a Claude artifact made by Opus 5.6 on xhigh effort: 
 
 - **Why saved:** what worked (and what didn't) fixing a 4-person album-cover group shot with Claude Code and Higgsfield
 - **Kit:** vfx
-- **Vault docs:** [log.md](../projects/album-cover-composite/log.md)
+- **Vault docs:** [AGENTS.md](../projects/album-cover-composite/AGENTS.md), [log.md](../projects/album-cover-composite/log.md)
 - **Tags:** #workflow #claude #photo-compositing #retouching #reference
 
 How Claude Code and Higgsfield (FLUX 3, Nano Banana Pro) were used to finish a photoreal group shot for a Revolio Media album-cover job, from an approved base frame through 134 versions. The rules below came out of his corrections along the way. Client and artist names are left out because this repo is public.

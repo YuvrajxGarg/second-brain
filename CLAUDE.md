@@ -602,6 +602,14 @@ and Windows PC. `tools/vault-sync/brain_sync.py` (scheduled daily on each machin
 rules in its README) syncs them both ways with `projects/<slug>/` and pushes one
 commit to `main`. To keep the brain uncluttered:
 
+- Each project folder has an `AGENTS.md` contract (Yuvraj's go 2026-12-08, ICM style from
+  RinDig/icm-architect): what an agent reads first and must not load, the process (brief,
+  work, check, ask to log), where each output goes, and its checks. Made by
+  `start_project`, `log_project` new_project and the vault sync (`ensure_agents_md`,
+  backfills every vault project, never overwrites, skips when the repo already has one);
+  `get_briefing` points to it and adds its Check lines. One template in two languages:
+  `projectContract()` in `api/_brief.js` and `agents_md()` in `brain_sync.py`; keep them
+  byte-identical (a diff makes the two machines write conflict copies).
 - Each project is ONE entry: `projects/<slug>/project.md` (kind `project`). Its other
   files are "vault docs" attached to it (catalog, graph panel, llms-full, MCP), never
   separate notes. `note: <slug>` in project.md attaches them to an existing note instead.

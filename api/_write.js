@@ -618,8 +618,9 @@ async function doLog(a, brain) {
     const sha = await commit(`log: ${oneLine(np.title)} ${today()} (from chat)\n\nNew project from the brain MCP; the vault sync creates Documents/Vault/${dir}/.`, [
       { path: `projects/${dir}/project.md`, content: fm.join("\n") },
       { path: `projects/${dir}/log.md`, content: log },
+      { path: `projects/${dir}/AGENTS.md`, content: BR.projectContract({ title: oneLine(np.title), slug: dir, type: np.type, why: np.why }) },
     ]);
-    return ok(`New project ${np.title}: projects/${dir}/project.md + log.md (commit ${sha.slice(0, 7)}). The next daily vault sync creates Documents/Vault/${dir}/.`);
+    return ok(`New project ${np.title}: projects/${dir}/project.md, log.md and AGENTS.md (how agents work on it) (commit ${sha.slice(0, 7)}). The next daily vault sync creates Documents/Vault/${dir}/.`);
   }
   if (!dir) {
     const near = brain.notes

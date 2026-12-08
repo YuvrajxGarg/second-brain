@@ -38,6 +38,10 @@ Then:
   ref you're matching). Don't fetch every id.
 - When you lean on a saved note, say which one ("going with the Sharma Sweets look").
 - Don't paste the brief back to him; use it.
+- If the brief says the project has an `AGENTS.md`, read it (`read_file
+  projects/<slug>/AGENTS.md`) and follow it: what to load (and not), where each output
+  goes, and its checks. Missing ones are made by the vault sync; for a project folder
+  without one, write it with `write_file` from the same sections.
 
 ## 2. Idea -> project
 

@@ -39,7 +39,10 @@ added: 2026-11-26
 ```
 
 If you drop a folder in without a `project.md`, the next run creates the standard
-files for you.
+files for you. Every project also gets an `AGENTS.md` if it has none: its contract for
+any agent (what to read first, how work runs, where outputs go, how it's checked), in the
+ICM style of RinDig/icm-architect. It's made once and never overwritten, so add the
+project's own checks to it. Same template as `projectContract()` in `api/_brief.js`.
 
 ## What lands in the brain (without crowding it)
 
