@@ -2,9 +2,9 @@
 html.view, html.view body { overflow: auto; height: auto; min-height: 100%; }
 /* .vnav base look lives in base.css (shared with search.html and me.html) */
 /* graph page: between phone and wide, the centre collides with the search box and stats */
-@media (max-width: 1180px) { .vnav:not(.hud) { right: 24px; left: auto; margin: 0; } .vnav.hud { top: 94px; left: 24px; right: auto; margin: 0; } }
+@media (max-width: 1180px) { .vnav:not(.hud) { right: 24px; left: auto; margin: 0; } .vnav.hud { top: 22px; left: 364px; right: auto; margin: 0; transition: left 0.5s var(--ease); } body:has(.sidebar.collapsed) .vnav.hud { left: 44px; } }
 @media (max-width: 900px) { .vnav:not(.hud) { top: auto; bottom: 12px; left: 0; right: 0; margin: 0 auto; } }
-@media (max-width: 760px) { .vnav { top: auto; bottom: 12px; overflow-x: auto; scrollbar-width: none; } .vnav.hud { top: 94px; bottom: auto; left: 16px; } }
+@media (max-width: 760px) { .vnav { top: auto; bottom: 12px; overflow-x: auto; scrollbar-width: none; } .vnav.hud { top: 14px; bottom: auto; left: 40px; right: 16px; } body:not(:has(.sidebar.collapsed)) .vnav.hud { visibility: hidden; } }
 
 .vhead { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding: 70px 24px 0; }
 .vhead > div:first-child { position: absolute; top: 22px; left: 24px; }

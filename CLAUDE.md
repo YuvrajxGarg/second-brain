@@ -582,15 +582,15 @@ Every page links `site/base.css` first (colour/font tokens, thin dark scrollbars
 brand, view tabs; Yuvraj's ask 2026-11-26: one consistent UI). Don't redefine those per page,
 and link it from any new page.
 Menus (Yuvraj's ask 2026-12-08: "too scattered, no proper navigation"): the **left sidebar**
-(`#dock` in `site/index.html`) is one framed column under the search box with two captioned
-groups under a MENU header that folds the whole sidebar to one line (key `[`): LENS (TOPICS T /
-SHOW / FILTER F, an accordion: opening one folds the others, `data-acc="lens"`), LAYOUT
-(CLUSTER G, SIZE Z), DISPLAY
-(LABELS L, SIGNALS S, QUALITY Q, SOUND M), TOOLS (LINK DOCTOR D, INBOX, CUSTOMISE C, EDIT E),
-then a footer (ME ↗, SHORTCUTS ?, HIDE H). The **bottom bar** (folds to its ◂ button) is
-captioned segments of joined buttons, each with its key: EXPLORE (RANDOM N, TOUR P) · CAMERA
-(RESET R). `fit()` frames the graph right of the sidebar on
-desktop. A new control goes in the group it belongs to, with a `<kbd>`, not as a loose button.
+(`#sidebar` in `site/index.html`) is docked to the window edge, full height, and slides OVER
+the graph (never shift or offset the graph for it; `fit()` centres on the full width). It holds
+brand + search, then captioned groups: LENS (TOPICS T / SHOW / FILTER F, an accordion,
+`data-acc="lens"`), LAYOUT (CLUSTER G, SIZE Z), DISPLAY (LABELS L, SIGNALS S, QUALITY Q,
+SOUND M), TOOLS (LINK DOCTOR D, INBOX, CUSTOMISE C, EDIT E), and a footer (ME ↗, SHORTCUTS ?,
+HIDE H). The tab on its edge or `[` slides it away (`ui.collapsed.side`; `/` reopens it to
+search; closed by default on phones). The **bottom bar** (folds to its ◂ button) has EXPLORE
+(RANDOM N, TOUR P) · CAMERA (RESET R). A new control goes in the group it belongs to, with a
+`<kbd>`, not as a loose button.
 Graph view tools (Yuvraj's ask 2026-12-06), all in `site/app.js`, no build changes:
 **CLUSTER** (key G, remembered per browser) pulls notes onto one island per topic with
 soft dashed outlines; off = the free layout. **SIZE** (Z) sizes nodes by importance, roughly linear in link count so hubs are several times bigger (Yuvraj 2026-12-07: variation must be obvious)

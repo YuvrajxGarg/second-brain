@@ -941,7 +941,7 @@
         return;
       }
       if (typing || e.metaKey || e.ctrlKey || e.altKey) return;
-      if (e.key === "/") { e.preventDefault(); q.focus(); }
+      if (e.key === "/") { e.preventDefault(); if (ui.collapsed.side) toggleDock("side"); q.focus(); }
       else if (e.key === "r" || e.key === "R") { go(null); fit(); }
       else if (e.key === "s" || e.key === "S") toggleSignals();
       else if (e.key === "l" || e.key === "L") toggleLabels();
@@ -1155,7 +1155,7 @@
   function showHelp() {
     const rows = [
       ["/", "Search notes, tags and topics"], ["Esc", "Close the note or clear search"], ["N", "Open a random note"],
-      ["R", "Reset the view"], ["T", "Collapse or expand topics"], ["[", "Fold or open the left menu"], ["H", "Hide or show all panels"],
+      ["R", "Reset the view"], ["T", "Collapse or expand topics"], ["[", "Open or close the sidebar"], ["H", "Hide or show all panels"],
       ["S", "Signals on or off"], ["L", "Labels on or off"], ["E", "Edit mode"],
       ["G", "Cluster by topic on or off (islands)"], ["Z", "Size by importance on or off"], ["F", "Filters: kind, tag, date, time slider"],
       ["Zoom", "Out: hubs only · mid: short titles · in: thumbnails"], ["Hover", "Preview card: picture, summary, tags"],
@@ -1194,12 +1194,11 @@
     if (!list.length) return;
     const b = bounds(list);
     const vp = viewport();
-    // on desktop, frame the graph in the space right of the left sidebar
-    const side = !isMobile() && ui.hud && !ui.collapsed.side ? Math.min(vp.w * 0.4, $("dock").getBoundingClientRect().right || 0) : 0;
-    const padX = isMobile() ? 150 : side ? 160 : 260, padY = isMobile() ? 220 : 200;
-    const k = clamp(Math.min((vp.w - side - padX) / Math.max(1, b.x1 - b.x0), (vp.h - padY) / Math.max(1, b.y1 - b.y0)), 0.15, 1.8);
+    // the sidebar slides over the graph, so the graph stays centred on the full width
+    const padX = isMobile() ? 150 : 260, padY = isMobile() ? 220 : 200;
+    const k = clamp(Math.min((vp.w - padX) / Math.max(1, b.x1 - b.x0), (vp.h - padY) / Math.max(1, b.y1 - b.y0)), 0.15, 1.8);
     const cx = (b.x0 + b.x1) / 2, cy = (b.y0 + b.y1) / 2;
-    const t = d3.zoomIdentity.translate(side + (vp.w - side) / 2 - cx * k - (isMobile() ? 30 : side ? 0 : 60), vp.oy + vp.h / 2 - cy * k + (isMobile() ? 20 : 0)).scale(k);
+    const t = d3.zoomIdentity.translate(vp.w / 2 - cx * k, vp.oy + vp.h / 2 - cy * k + (isMobile() ? 20 : 0)).scale(k);
     d3.select(canvas).transition().duration(duration).ease(d3.easeCubicInOut).call(zoom.transform, t);
   }
   function flyTo(n) {

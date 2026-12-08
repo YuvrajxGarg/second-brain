@@ -24,18 +24,6 @@
   <div class="vignette"></div>
   <div class="grain"></div>
 
-  <header class="hud hud-tl">
-    <div class="brand">
-      <span class="brand-mark"></span>
-      <span class="brand-name" data-scramble>SECOND BRAIN</span>
-      <span class="brand-sub mono">/ yuvraj</span>
-    </div>
-    <label class="search">
-      <span class="search-key mono">/</span>
-      <input id="q" type="search" placeholder="search notes, tags, topics" autocomplete="off" spellcheck="false" />
-    </label>
-    <ul id="results" class="results" hidden></ul>
-  </header>
 
   <aside class="hud hud-tr mono">
     <div class="stat"><span class="stat-k">NOTES</span><span class="stat-v" id="s-notes">000</span></div>
@@ -43,8 +31,21 @@
     <div class="stat"><span class="stat-k">LINKS</span><span class="stat-v" id="s-links">000</span></div>
   </aside>
 
-  <nav class="hud hud-bl side dock mono" id="dock" data-dock="side" aria-label="Graph menu">
-    <button class="dock-h side-top" type="button" aria-expanded="true" title="Fold or open the menu ([)"><span class="caret"></span>MENU<kbd>[</kbd></button>
+  <aside class="hud sidebar dock" id="sidebar" data-dock="side">
+    <button class="dock-h side-tab" type="button" aria-expanded="true" aria-label="Open or close the sidebar" title="Open or close the sidebar ([)"><span class="caret"></span></button>
+    <header class="side-head">
+      <div class="brand">
+        <span class="brand-mark"></span>
+        <span class="brand-name" data-scramble>SECOND BRAIN</span>
+        <span class="brand-sub mono">/ yuvraj</span>
+      </div>
+      <label class="search">
+        <span class="search-key mono">/</span>
+        <input id="q" type="search" placeholder="search notes, tags, topics" autocomplete="off" spellcheck="false" />
+      </label>
+      <ul id="results" class="results" hidden></ul>
+    </header>
+  <nav class="side mono" id="dock" aria-label="Graph menu">
     <div class="side-cap">LENS<span>what's on the graph</span></div>
     <section class="dock" data-dock="topics" data-acc="lens">
       <button class="dock-h" type="button" aria-expanded="true" title="Topics: hide, solo, recolour (T)"><span class="caret"></span>TOPICS<span class="dock-n" id="topics-n"></span><kbd>T</kbd></button>
@@ -86,6 +87,7 @@
       <button id="b-hide" type="button" title="Hide all panels (H)">HIDE <kbd>H</kbd></button>
     </div>
   </nav>
+  </aside>
 
   <div class="hud hud-br mono">
     <div class="coords" id="coords">X 000.00 · Y 000.00 · Z 1.00</div>
