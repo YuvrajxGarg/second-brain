@@ -62,6 +62,17 @@ MCP tools: `get_taste_profile`, `search`, `fetch`, `list_notes`, `get_catalog`
 (including `kit`, the asset library, with an optional `area`), `recall_ideas` (also
 returns build ideas tracked as concept projects), `get_briefing` (one lean brief before working on a project), `get_checks`.
 
+**Files** (Brain FS, read-only): `ls`, `read_file` and `grep` browse the brain like
+folders, live from `main` (notes filed minutes ago included): `topics/<topic>/`,
+`projects/<slug>/` (project docs), `tools/*/SKILL.md` (skills), the rule files. Every file
+is also an MCP resource `brain://<path>`, and each skill is `skill://<name>/SKILL.md`, so
+[openai/mcpfs](https://github.com/openai/mcpfs) can mount the server as a folder on Linux.
+
+**Session rules** (Yuvraj's rule): brief at the start (`get_briefing`), and at the end of
+a work session **ask him** "Log this session to your brain?" before calling `log_project`.
+Never log without his yes. Snippets for project instructions, CLAUDE.md and other agents:
+[tools/session-rules/README.md](tools/session-rules/README.md).
+
 **Writing** (only when Yuvraj's connector URL carries `?key=`; otherwise these aren't
 listed): `capture` files one note, `update_note` adds to an existing one (his words,
 a follow-up line, links, an idea's stage), `log_project` adds a dated entry to a

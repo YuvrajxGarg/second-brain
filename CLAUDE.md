@@ -23,6 +23,8 @@ INDEX.md           generated: every entry, grouped by topic, newest first
 TAGS.md            generated: every tag with its entries
 LINKS.md           generated: link health report and link proposals (scripts/link_doctor.py)
 api/mcp.js         MCP server served at https://brainy.pxlvzn.in/mcp (read-only; +write tools with ?key=)
+api/_fs.js         Brain FS for the MCP: ls/read_file/grep + files as resources (brain://, skill://)
+tools/session-rules/ snippets so every session briefs at start and ASKS before logging
 api/_write.js      the MCP write tools: capture, update_note, log_project, log_playtest, start_project (CAPTURE_KEY)
 api/edit.js        edit API for the graph site (passcode-locked, commits to main)
 api/capture.js     plain HTTP capture for iPhone/Mac/Windows (CAPTURE_KEY), writes inbox/
@@ -460,6 +462,18 @@ deploy, so they lag by the same batch.
   log_project, start_project with `?key=`, see "Capture from any chat"; get_briefing, see
   "Using what's saved"). It reads `/data/brain.json`, which
   `scripts/build_graph.mjs` writes on every deploy, so new notes show up on their own.
+- **Brain FS** (Yuvraj's ask 2026-12-08, idea from openai/mcpfs): `api/_fs.js` adds
+  read-only file verbs `ls`, `read_file`, `grep` and serves every visible text file as an
+  MCP resource `brain://<path>` (skills also as `skill://<name>/SKILL.md`). Reads go to
+  live `main` through the GitHub API (`GITHUB_TOKEN`), so batched deploys don't hide new
+  notes; `grep` uses `site/data/files.json` (written by `build_graph.mjs`) plus files
+  changed since. Code folders (api/, scripts/, site/, tool code) are hidden; `visible()`
+  decides. Writes are phase 2 (not built): keep them markdown-only and respect `share:`.
+- **Session rules** (Yuvraj's rule 2026-12-08): the server's instructions (`SESSION_RULES`
+  in `api/mcp.js`) tell every client to brief at the start and to ASK him "Log this
+  session to your brain?" before `log_project`; never log without his yes. The same rules
+  as paste-in snippets for claude.ai projects, CLAUDE.md and other agents:
+  `tools/session-rules/README.md`. Keep the three in step.
 - MCP outputs stay lean (Yuvraj's ask 2026-11-26, a chat spent ~12% of its tokens on
   one taste read): `get_taste_profile` returns only the curated part of TASTE.md unless
   `evidence` is passed, `get_catalog` is one line per note unless `detail: "full"`, lists

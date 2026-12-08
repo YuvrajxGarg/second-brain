@@ -4,9 +4,12 @@
 // scripts/build_graph.mjs writes on every deploy.
 // With ?key=<CAPTURE_KEY> in the URL it also lists the write tools in api/_write.js
 // (capture, update_note, log_project); without it, it stays read-only.
+// Brain FS (api/_fs.js): ls / read_file / grep over the repo's files, every file as an MCP
+// resource (brain://<path>) and every skill as skill://<name>/SKILL.md (mountable with mcpfs).
 
 const W = require("./_write.js");
 const BR = require("./_brief.js");
+const FS = require("./_fs.js");
 
 const SITE = "https://brainy.pxlvzn.in";
 const PROTOCOLS = ["2025-06-18", "2025-03-26", "2024-11-05"];
@@ -260,12 +263,18 @@ const TOOLS = [
   },
 ];
 
+// Every session that connects gets these (Yuvraj's rule 2026-12-08): brief at the start,
+// and never log a session without asking him first. Mirrored in AGENTS.md "Session rules".
+const SESSION_RULES =
+  "Session rules for any project work: at the start call get_briefing (project, or about for something new) and follow its checks. At the end of a work session, or when a new project gets its first real work, ASK Yuvraj in chat one line: 'Log this session to your brain?' Call log_project (with new_project for a project the brain doesn't have yet; check get_catalog('projects') first) only after he says yes; never log without his yes. Files: ls, read_file and grep browse the brain like folders (topics/, projects/<slug>/, tools/*/SKILL.md). ";
+
 const text = (t) => ({ content: [{ type: "text", text: t }] });
 const fail = (t) => ({ content: [{ type: "text", text: t }], isError: true });
 
 async function callTool(name, a = {}, req) {
   const brain = await loadBrain(req);
   const notes = brain.notes;
+  if (FS.FS_TOOLS.some((t) => t.name === name)) return FS.callFsTool(name, a, req);
   if (W.WRITE_TOOLS.some((t) => t.name === name)) {
     if (W.access(req) !== "ok") return fail("Writing needs the capture key in the connector URL (https://brainy.pxlvzn.in/mcp?key=...). This connection is read-only.");
     return W.callWriteTool(name, a, brain, KINDS, STAGES);
@@ -389,24 +398,31 @@ async function handle(msg, req) {
       case "initialize":
         return ok({
           protocolVersion: PROTOCOLS.includes(params.protocolVersion) ? params.protocolVersion : PROTOCOLS[0],
-          capabilities: { tools: { listChanged: false } },
-          serverInfo: { name: "yuvraj-second-brain", title: "Yuvraj's second brain", version: "1.4.0" },
+          capabilities: { tools: { listChanged: false }, resources: { listChanged: false } },
+          serverInfo: { name: "yuvraj-second-brain", title: "Yuvraj's second brain", version: "1.5.0" },
           instructions:
             (W.access(req) === "ok"
               ? "Writing is on. When he says save/add/remember this to my brain: search first (extend a match with update_note), then capture one note per item; project work goes to log_project. Rules: the capture-to-brain skill, or fetch 'agents'. "
               : "") +
+            SESSION_RULES +
             "Yuvraj's personal knowledge base and taste profile. Starting work on a project? get_briefing (project or about) gives the brief in one call. Otherwise call get_taste_profile first (curated summary, no evidence needed) to learn his visual taste, the games he likes and his preferred stack. Then pull only what the question needs: search for specific references and libraries, recall_ideas for his own ideas and to-dos, get_catalog('projects') for what he has already built. Every list is compact (id + one line); fetch an id only for notes you will actually use. Prefer what he has saved when suggesting designs, UI libraries, assets or tools.",
         });
       case "ping":
         return ok({});
       case "tools/list":
-        return ok({ tools: W.access(req) === "ok" ? [...TOOLS, ...W.WRITE_TOOLS] : TOOLS });
+        return ok({ tools: W.access(req) === "ok" ? [...TOOLS, ...FS.FS_TOOLS, ...W.WRITE_TOOLS] : [...TOOLS, ...FS.FS_TOOLS] });
       case "tools/call": {
         const r = await callTool(params.name, params.arguments || {}, req);
         return r ? ok(r) : err(-32602, `Unknown tool: ${params.name}`);
       }
       case "resources/list":
-        return ok({ resources: [] });
+        return ok(await FS.listResources(params.cursor, req));
+      case "resources/templates/list":
+        return ok({ resourceTemplates: FS.RESOURCE_TEMPLATES });
+      case "resources/read": {
+        const r = await FS.readResource(params.uri, req);
+        return r ? ok(r) : err(-32002, `Resource not found: ${params.uri}`);
+      }
       case "prompts/list":
         return ok({ prompts: [] });
       default:
@@ -437,7 +453,7 @@ module.exports = async function handler(req, res) {
     res.setHeader("Allow", "POST, OPTIONS");
     return res.status(405).json({
       name: "Yuvraj's second brain MCP server",
-      usage: `Add ${SITE}/mcp as a remote MCP server (Streamable HTTP, no auth). Tools: ${TOOLS.map((t) => t.name).join(", ")}.`,
+      usage: `Add ${SITE}/mcp as a remote MCP server (Streamable HTTP, no auth). Tools: ${[...TOOLS, ...FS.FS_TOOLS].map((t) => t.name).join(", ")}. Resources: every file as brain://<path>, skills as skill://<name>/SKILL.md.`,
       writing: { ok: "on (capture, update_note, log_project, start_project)", bad: "wrong key", none: "off (read-only; add ?key=<CAPTURE_KEY> to write)" }[W.access(req)],
     });
   }

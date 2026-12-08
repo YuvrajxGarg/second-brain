@@ -10,6 +10,7 @@ import { createRequire } from "node:module";
 
 const BR = createRequire(import.meta.url)("../api/_brief.js");
 const CAT = createRequire(import.meta.url)("../api/_categories.js");
+const FS = createRequire(import.meta.url)("../api/_fs.js");
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const OUT = path.join(ROOT, "site", "data");
@@ -324,3 +325,21 @@ for (const f of ["llms.txt", "llms-full.txt", "AGENTS.md", "TASTE.md", "IDEAS.md
   if (fs.existsSync(path.join(ROOT, f))) fs.copyFileSync(path.join(ROOT, f), path.join(ROOT, "site", f));
 }
 console.log(`brain: ${brain.notes.length} notes, ${Object.keys(catalogs).length} catalogs`);
+
+// Brain FS snapshot (api/_fs.js): every visible text file with its text, so the MCP
+// grep works without cloning; ls/read_file read live main and fall back to this.
+let fsPaths;
+try {
+  fsPaths = execSync("git ls-files", { cwd: ROOT, maxBuffer: 32 << 20 }).toString().split("\n").filter(Boolean);
+} catch {
+  fsPaths = walk(ROOT).map((f) => path.relative(ROOT, f).split(path.sep).join("/")).filter((p) => !p.startsWith(".git/"));
+}
+const fsFiles = fsPaths.filter((p) => FS.visible(p) && fs.existsSync(path.join(ROOT, p))).sort().map((p) => {
+  const buf = fs.readFileSync(path.join(ROOT, p));
+  const text = buf.length <= 200_000 ? buf.toString("utf8").replace(/\r\n/g, "\n") : null;
+  const fm = p.endsWith(".md") && text ? /^---\n([\s\S]*?)\n---/.exec(text) : null;
+  const title = fm ? ((/^title:\s*["']?(.+?)["']?\s*$/m.exec(fm[1]) || [])[1] || "").trim() : "";
+  return { path: p, size: buf.length, ...(title ? { title } : {}), text };
+});
+fs.writeFileSync(path.join(OUT, "files.json"), JSON.stringify({ commit: graph.commit, files: fsFiles }));
+console.log(`files: ${fsFiles.length} in the Brain FS snapshot`);

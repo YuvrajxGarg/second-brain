@@ -81,8 +81,8 @@ Review them on the graph site (LINK DOCTOR, bottom left) or say "apply links 1, 
 
 ### Add these links
 
-1. [ ] VZN session replay <-> VZN cost per thread · 0.854 · both to-build, feature-idea, vzn  `vzn-session-replay` `vzn-cost-per-thread`
-2. [ ] VZN agent handoff board <-> VZN session replay · 0.822 · both to-build, feature-idea, agent-ui  `vzn-agent-handoff-board` `vzn-session-replay`
+1. [ ] VZN session replay <-> VZN cost per thread · 0.854 · both feature-idea, to-build, vzn  `vzn-session-replay` `vzn-cost-per-thread`
+2. [ ] VZN agent handoff board <-> VZN session replay · 0.822 · both feature-idea, to-build, vzn  `vzn-agent-handoff-board` `vzn-session-replay`
 3. [ ] VZN cost per thread <-> VZN smart project memory · 0.818 · both feature-idea, to-build, vzn  `vzn-cost-per-thread` `vzn-smart-project-memory`
 4. [ ] VZN session replay <-> VZN smart project memory · 0.805 · both feature-idea, to-build, vzn  `vzn-session-replay` `vzn-smart-project-memory`
 5. [ ] VZN agent handoff board <-> VZN cost per thread · 0.803 · both feature-idea, to-build, vzn  `vzn-agent-handoff-board` `vzn-cost-per-thread`
