@@ -111,11 +111,11 @@ h1 { font: 800 clamp(52px, 8.2vw, 112px)/0.92 var(--sans); letter-spacing: -0.04
 .stage { position: relative; height: clamp(340px, 46vh, 460px);
   background: radial-gradient(circle at 50% 60%, rgba(57,255,106,0.08), transparent 60%),
               radial-gradient(rgba(242,242,242,0.09) 1px, transparent 1px) 0 0/16px 16px; overflow: hidden; }
-.brainy { position: absolute; left: 50%; top: 46%; width: 330px; height: 214px; transform: translate(-50%, -50%); }
+.brainy { position: absolute; left: 0; right: 0; top: 40px; bottom: 56px; }
 .brainy canvas { display: block; }
 .foot-brainy svg { width: 100%; height: 100%; }
 .feed { position: absolute; inset: 0; }
-.chipfly { position: absolute; font: 12px var(--mono); padding: 6px 10px; border-radius: 6px; white-space: nowrap; color: #000;
+.chipfly { position: absolute; z-index: 2; font: 12px var(--mono); padding: 6px 10px; border-radius: 6px; white-space: nowrap; color: #000;
   transition: transform 1.5s cubic-bezier(0.5, 0, 0.75, 0), opacity 0.2s; will-change: transform; }
 .notes-count { position: absolute; left: 16px; top: 14px; font: 11px var(--mono); color: var(--dim); letter-spacing: 0.1em; }
 .notes-count b { color: var(--lime); font-size: 18px; margin-left: 6px; font-weight: 600; }
@@ -311,7 +311,6 @@ body.drawer-open { overflow: hidden; }
   .step { grid-template-columns: 1fr; }
   .code pre { padding-right: 14px; padding-top: 42px; }
   .stage { height: 320px; }
-  .brainy { width: 250px; height: 162px; }
 .brainy canvas { display: block; }
 .foot-brainy svg { width: 100%; height: 100%; }
 }

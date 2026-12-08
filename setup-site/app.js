@@ -93,51 +93,11 @@ const BMASK = (() => {
 function brainSvg(lit = 0.18) {
   let s = "";
   BMASK.forEach((d, i) => {
-    const on = (i * 37 % 100) / 100 < lit, [r, g, b] = LOBES[d.lobe];
-    s += `<circle cx="${d.x + 0.5}" cy="${d.y + 0.5}" r="0.4" fill="rgba(${r},${g},${b},${on ? 1 : 0.4})"/>`;
+    const on = (i * 37 % 100) / 100 < lit;
+    s += `<circle cx="${d.x + 0.5}" cy="${d.y + 0.5}" r="0.4" fill="rgba(57,255,106,${on ? 1 : 0.45})"/>`;
   });
   return `<svg viewBox="0 0 ${BCOLS} ${BROWS}" xmlns="http://www.w3.org/2000/svg">${s}</svg>`;
 }
-function brainCanvas(host, opts = {}) {
-  const cv = document.createElement("canvas"); host.appendChild(cv);
-  const ctx = cv.getContext("2d");
-  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
-  let W, H, cell, ox, oy, dpr;
-  function size() {
-    dpr = Math.min(devicePixelRatio || 1, 2); W = host.clientWidth; H = host.clientHeight;
-    cv.width = W * dpr; cv.height = H * dpr; cv.style.width = W + "px"; cv.style.height = H + "px";
-    cell = Math.min(W / BCOLS, H / BROWS); ox = (W - cell * BCOLS) / 2; oy = (H - cell * BROWS) / 2;
-  }
-  size(); addEventListener("resize", size);
-  const dots = BMASK.map((d) => ({ ...d, e: 0, wait: 0 }));
-  let t = 0;
-  function draw() {
-    t++;
-    if (!reduce && Math.random() < (opts.rate || 0.5)) { const d = dots[Math.floor(Math.random() * dots.length)]; d.e = Math.max(d.e, 0.7 + Math.random() * 0.3); }
-    ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.clearRect(0, 0, W, H);
-    for (const d of dots) {
-      if (d.wait > 0 && --d.wait === 0) d.e = 1;
-      d.e *= 0.94;
-      const breath = 0.42 + 0.08 * Math.sin(t * 0.04 + d.x * 0.3 + d.y * 0.2);
-      const v = Math.max(breath, d.e);
-      const px = ox + (d.x + 0.5) * cell, py = oy + (d.y + 0.5) * cell;
-      const [r, g, b] = LOBES[d.lobe], w = Math.max(0, d.e - 0.55) * 2.2; // very hot dots go white
-      if (d.e > 0.35) { ctx.fillStyle = `rgba(${r},${g},${b},${d.e * 0.16})`; ctx.beginPath(); ctx.arc(px, py, cell * 0.95, 0, 7); ctx.fill(); }
-      ctx.fillStyle = `rgba(${r + (255 - r) * w | 0},${g + (255 - g) * w | 0},${b + (255 - b) * w | 0},${Math.min(1, v + 0.12)})`;
-      ctx.beginPath(); ctx.arc(px, py, cell * (0.3 + d.e * 0.1), 0, 7); ctx.fill();
-    }
-    if (!reduce) requestAnimationFrame(draw);
-  }
-  draw();
-  return {
-    // a ripple of lit dots from a point (grid coords), like a note being wired in
-    pulse(gx = 13, gy = 0.5) {
-      for (const d of dots) d.wait = 1 + Math.round(Math.hypot(d.x - gx, (d.y - gy) * 1.2) * 1.6);
-    },
-    point: () => ({ x: ox + 14 * cell, y: oy + 0.5 * cell }),
-  };
-}
-
 // 10x10 pixel icons: # = currentColor, o = light
 const ICONS = {
   chat:   ["..........", ".########.", ".#oooooo#.", ".#o#o#oo#.", ".#oooooo#.", ".#o###oo#.", ".########.", "...##.....", "..##......", ".........."],
@@ -498,7 +458,79 @@ function setBrain(v, quiet) {
 }
 function refresh() { renderSnippets(); renderAgent(); }
 
-// ---------------------------------------------------------------- hero: Brainy eats your links
+// Hero: a live mini graph in the vault site's look (black, thin white arcs, small coloured
+// squares, mono labels). Each saved thing flies in and is wired into its topic.
+function heroGraph(host) {
+  const cv = document.createElement("canvas"); host.appendChild(cv);
+  const ctx = cv.getContext("2d");
+  const TOPICS = { "design/": "#ff7eb6", "ai/": "#8c9bff", "gamedev/": "#39ff6a", "learning/": "#ff5a4d", "life/": "#ff8a3d",
+    "tech/": "#f2f2f2", "health/": "#ffb36b", "business/": "#ffe14d", "productivity/": "#5ef2c6" };
+  let W, H, dpr; const hubs = {}, notes = [], links = [];
+  function size() { dpr = Math.min(devicePixelRatio || 1, 2); W = host.clientWidth; H = host.clientHeight; cv.width = W * dpr; cv.height = H * dpr; cv.style.width = W + "px"; cv.style.height = H + "px"; }
+  size(); addEventListener("resize", size);
+  Object.keys(TOPICS).forEach((t, k, all) => {
+    const a = (k / all.length) * Math.PI * 2 - Math.PI / 2;
+    hubs[t] = { t, c: TOPICS[t], a, x: W / 2 + Math.cos(a) * W * 0.3, y: H / 2 + Math.sin(a) * H * 0.3, n: 0 };
+  });
+  const topicKeys = Object.keys(hubs);
+  function addNote(topic, label, fresh) {
+    const h = hubs[topic] || hubs["life/"]; h.n++;
+    const a = Math.random() * Math.PI * 2, r = 26 + Math.random() * 26;
+    const n = { h, x: fresh ? fresh.x : h.x + Math.cos(a) * r, y: fresh ? fresh.y : h.y + Math.sin(a) * r, tx: h.x + Math.cos(a) * r, ty: h.y + Math.sin(a) * r,
+      off: [Math.cos(a) * r, Math.sin(a) * r], born: performance.now(), label, s: 3 + Math.random() * 2.5 };
+    notes.push(n); links.push({ a: n, b: h });
+    if (notes.length > 6 && Math.random() < 0.45) { const o = notes[Math.floor(Math.random() * (notes.length - 1))]; if (o.h !== h) links.push({ a: n, b: o, dash: true }); }
+    if (notes.length > 70) { const old = notes.shift(); for (let i = links.length - 1; i >= 0; i--) if (links[i].a === old || links[i].b === old) links.splice(i, 1); }
+    return n;
+  }
+  for (let k = 0; k < 36; k++) addNote(topicKeys[k % topicKeys.length]);
+  let t0 = performance.now();
+  function arc(ax, ay, bx, by, bend) {
+    const mx = (ax + bx) / 2, my = (ay + by) / 2, dx = bx - ax, dy = by - ay;
+    ctx.beginPath(); ctx.moveTo(ax, ay); ctx.quadraticCurveTo(mx - dy * bend, my + dx * bend, bx, by); ctx.stroke();
+  }
+  function frame(now) {
+    requestAnimationFrame(frame);
+    const t = (now - t0) / 1000;
+    for (const h of Object.values(hubs)) {
+      h.x = W / 2 + Math.cos(h.a + t * 0.03) * W * 0.31; h.y = H / 2 + Math.sin(h.a + t * 0.03) * H * 0.3;
+    }
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.clearRect(0, 0, W, H);
+    for (const n of notes) { n.tx = n.h.x + n.off[0]; n.ty = n.h.y + n.off[1]; n.x += (n.tx - n.x) * 0.06; n.y += (n.ty - n.y) * 0.06; }
+    ctx.lineWidth = 1;
+    for (const l of links) {
+      const age = Math.min(1, (now - l.a.born) / 700);
+      ctx.strokeStyle = l.dash ? `rgba(242,242,242,${0.18 * age})` : `rgba(242,242,242,${0.16 + 0.5 * (1 - age)})`;
+      ctx.setLineDash(l.dash ? [2, 4] : []);
+      arc(l.a.x, l.a.y, l.b.x, l.b.y, l.dash ? 0.25 : 0.12);
+    }
+    ctx.setLineDash([]);
+    for (const n of notes) {
+      const age = Math.min(1, (now - n.born) / 500), s = n.s * (1 + (1 - age) * 1.6);
+      ctx.fillStyle = n.h.c; ctx.fillRect(n.x - s / 2, n.y - s / 2, s, s);
+      if (n.label && now - n.born < 2600) {
+        ctx.globalAlpha = Math.min(1, (2600 - (now - n.born)) / 600);
+        ctx.font = "10px 'JetBrains Mono', monospace"; ctx.fillStyle = "#f2f2f2"; ctx.fillText(n.label, n.x + 7, n.y + 3); ctx.globalAlpha = 1;
+      }
+    }
+    ctx.font = "10px 'JetBrains Mono', monospace"; ctx.textAlign = "center";
+    for (const h of Object.values(hubs)) {
+      const sz = 9 + Math.min(8, h.n * 0.4);
+      ctx.strokeStyle = h.c; ctx.lineWidth = 1.2; ctx.strokeRect(h.x - sz / 2, h.y - sz / 2, sz, sz);
+      ctx.fillStyle = h.c; ctx.fillRect(h.x - 2, h.y - 2, 4, 4);
+      ctx.fillStyle = "rgba(242,242,242,0.55)"; ctx.fillText(h.t.replace("/", "").toUpperCase(), h.x, h.y - sz / 2 - 6);
+    }
+    ctx.textAlign = "start";
+  }
+  requestAnimationFrame(frame);
+  return {
+    hub: (topic) => { const h = hubs[topic] || hubs["life/"]; const r = host.getBoundingClientRect(); return { x: h.x, y: h.y, rx: r.left, ry: r.top }; },
+    add: (topic, label, at) => addNote(topic, label, at),
+    color: (topic) => (hubs[topic] || hubs["life/"]).c,
+  };
+}
+
+// ---------------------------------------------------------------- hero loop
 const FOOD = [
   ["instagram reel", "#ff7eb6", "design/"], ["x thread", "#8c9bff", "ai/"], ["youtube video", "#ff5a4d", "learning/"],
   ["idea: cricket wordle", "#39ff6a", "gamedev/"], ["screenshot.png", "#ffe14d", "design/"], ["voice note", "#ff8a3d", "life/"],
@@ -508,7 +540,7 @@ const FOOD = [
 ];
 function heroLoop() {
   const stage = $("#stage"), feed = $("#feed"), brainy = $("#brainy"), shelf = $("#shelf");
-  const brain = brainCanvas(brainy, { rate: 0.6 });
+  const g = heroGraph(brainy);
   let count = 184, i = Math.floor(Math.random() * FOOD.length);
   const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
   function spawn() {
@@ -522,20 +554,21 @@ function heroLoop() {
     el.style.left = "0px"; el.style.top = "0px";
     el.style.transform = `translate(${fromLeft ? sx - 120 : sx}px, ${sy}px) rotate(${(Math.random() - 0.5) * 20}deg)`;
     feed.appendChild(el);
-    const br = brainy.getBoundingClientRect(), sr = stage.getBoundingClientRect(), bp = brain.point();
-    const mx = br.left - sr.left + bp.x - el.offsetWidth / 2, my = br.top - sr.top + bp.y - 10;
+    const hp = g.hub(topic), sr = stage.getBoundingClientRect();
+    const mx = hp.rx - sr.left + hp.x - el.offsetWidth / 2, my = hp.ry - sr.top + hp.y - 12;
     requestAnimationFrame(() => requestAnimationFrame(() => {
       el.style.transform = `translate(${mx}px, ${my}px) scale(0.2) rotate(${fromLeft ? 30 : -30}deg)`;
     }));
     setTimeout(() => {
       el.style.opacity = "0";
-      brain.pulse(14, 0);
-      setTimeout(() => el.remove(), 320);
+      const name = t.replace(/^idea: /, "").split(/[ .]/)[0];
+      const hp2 = g.hub(topic); g.add(topic, `${topic}${name}.md`, { x: hp2.x, y: hp2.y });
+      setTimeout(() => el.remove(), 200);
       $("#noteCount").textContent = ++count;
       const p = document.createElement("div"); p.className = "plus1"; p.textContent = "+1 NOTE";
-      p.style.left = `${W / 2 + 40}px`; p.style.top = `${my - 10}px`; stage.appendChild(p); setTimeout(() => p.remove(), 950);
+      p.style.left = `${mx + 20}px`; p.style.top = `${my - 6}px`; stage.appendChild(p); setTimeout(() => p.remove(), 950);
       const f = document.createElement("span"); f.className = "filed";
-      f.innerHTML = `<i style="background:${c}"></i>${esc(topic)}${esc(t.replace(/^idea: /, "").split(" ")[0])}.md`;
+      f.innerHTML = `<i style="background:${g.color(topic)}"></i>${esc(topic)}${esc(name)}.md`;
       shelf.prepend(f); while (shelf.children.length > 6) shelf.lastChild.remove();
     }, 1500);
   }
