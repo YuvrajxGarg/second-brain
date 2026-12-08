@@ -81,12 +81,12 @@ Review them on the graph site (LINK DOCTOR, bottom left) or say "apply links 1, 
 
 ### Add these links
 
-1. [ ] VZN session replay <-> VZN cost per thread · 0.854 · both to-build, feature-idea, vzn  `vzn-session-replay` `vzn-cost-per-thread`
-2. [ ] VZN agent handoff board <-> VZN session replay · 0.822 · both to-build, feature-idea, vzn  `vzn-agent-handoff-board` `vzn-session-replay`
-3. [ ] VZN cost per thread <-> VZN smart project memory · 0.818 · both to-build, feature-idea, vzn  `vzn-cost-per-thread` `vzn-smart-project-memory`
-4. [ ] VZN session replay <-> VZN smart project memory · 0.805 · both to-build, feature-idea, vzn  `vzn-session-replay` `vzn-smart-project-memory`
-5. [ ] VZN agent handoff board <-> VZN cost per thread · 0.803 · both to-build, feature-idea, vzn  `vzn-agent-handoff-board` `vzn-cost-per-thread`
-6. [ ] VZN agent handoff board <-> VZN smart project memory · 0.771 · both to-build, feature-idea, vzn  `vzn-agent-handoff-board` `vzn-smart-project-memory`
+1. [ ] VZN session replay <-> VZN cost per thread · 0.854 · both feature-idea, to-build, vzn  `vzn-session-replay` `vzn-cost-per-thread`
+2. [ ] VZN agent handoff board <-> VZN session replay · 0.822 · both feature-idea, to-build, vzn  `vzn-agent-handoff-board` `vzn-session-replay`
+3. [ ] VZN cost per thread <-> VZN smart project memory · 0.818 · both feature-idea, to-build, vzn  `vzn-cost-per-thread` `vzn-smart-project-memory`
+4. [ ] VZN session replay <-> VZN smart project memory · 0.805 · both feature-idea, to-build, vzn  `vzn-session-replay` `vzn-smart-project-memory`
+5. [ ] VZN agent handoff board <-> VZN cost per thread · 0.803 · both feature-idea, to-build, vzn  `vzn-agent-handoff-board` `vzn-cost-per-thread`
+6. [ ] VZN agent handoff board <-> VZN smart project memory · 0.771 · both feature-idea, to-build, vzn  `vzn-agent-handoff-board` `vzn-smart-project-memory`
 7. [ ] Claude Code agent tree <-> Try orchestrator workflow · 0.721 · both claude, agents  `claude-code-agent-tree` `try-orchestrator-workflow`
 8. [ ] Pixel sprite search <-> Sprite stacking skill · 0.708 · both sprites, game-assets, pixel-art  `pixel-search-sprite-database` `sprite-stacking-canvas-skill`
 9. [ ] Meter Down concept <-> Tukaram Munde game · 0.7 · both game-idea, indian-setting  `meter-down-concept` `tukaram-munde-game`

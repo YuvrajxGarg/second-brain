@@ -12,6 +12,16 @@ Read TASTE.md first for the gist, then the catalog for what you need. Live graph
 - [IDEAS.md](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/IDEAS.md): his own ideas and to-dos by stage, to call back
 - [llms-full.txt](https://vault.pxlvzn.in/llms-full.txt): every note in one file
 
+## Concept pages
+
+Synthesis pages that tie many notes together under one theme, with links to each note. Read one for the big picture; use search or the notes themselves for precise facts.
+
+- [3D character pipeline](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/concepts/3d-character-pipeline.md): getting from a concept image to a rigged, dressed, animated game character, mostly with AI and Blender (21 notes)
+- [Agent reliability](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/concepts/agent-reliability.md): what makes AI agents dependable, from code checks to model routing and shared config (13 notes)
+- [Agent UI](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/concepts/agent-ui.md): how to show agents at work, from status cards and toasts to boards, replays and workspaces (9 notes)
+- [AI video generation](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/concepts/ai-video-generation.md): making and fixing video with AI models, from prompting and relighting to upscaling and compositing (11 notes)
+- [Browser games](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/concepts/browser-games.md): small games that run in a browser tab, his own and the ones he saved as references (14 notes)
+
 ## Catalogs
 
 - [Libraries, design systems and asset sources](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/catalog/libraries.md): Code, components and assets Yuvraj wants to build with. Reach for these first.
@@ -19,6 +29,7 @@ Read TASTE.md first for the gist, then the catalog for what you need. Live graph
 - [Tools and apps](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/catalog/tools.md): Apps and services he has saved to use or benchmark against.
 - [Techniques and advice](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/catalog/techniques.md): Workflows, how-tos and tips he wants to reuse.
 - [Ideas, thoughts and to-dos](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/catalog/ideas.md): His own ideas, thoughts and open to-dos.
+- [Answers filed back](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/catalog/answers.md): Questions he asked an AI about his own notes, with the answer filed back as a note and the notes it drew on.
 - [His projects and companies](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/catalog/projects.md): Things Yuvraj has built himself (games, apps, tools, sites) and the companies he works in. Use them as context: his real stack, his shipped looks, and what already exists before suggesting something new.
 - [Asset library](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/catalog/kit.md): what he uses on shoots, edits and game builds (LUTs, sound, VFX, motion, 3D, 2D), by area
 

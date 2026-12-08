@@ -10,6 +10,7 @@ import { createRequire } from "node:module";
 
 const BR = createRequire(import.meta.url)("../api/_brief.js");
 const CAT = createRequire(import.meta.url)("../api/_categories.js");
+const CONCEPTS = createRequire(import.meta.url)("../api/_concepts.js");
 const FS = createRequire(import.meta.url)("../api/_fs.js");
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -274,6 +275,12 @@ try { catConfig = JSON.parse(fs.readFileSync(path.join(ROOT, "categories.json"),
 const categories = CAT.detect(brainNotes, catConfig);
 const topicColors = catConfig.colors || {};
 
+// Concept pages (concepts/*.md): the synthesis layer, read by get_concepts and capture hints.
+const conceptDir = path.join(ROOT, "concepts");
+const concepts = fs.existsSync(conceptDir)
+  ? fs.readdirSync(conceptDir).filter((f) => f.endsWith(".md") && f.toUpperCase() !== "README.MD").sort()
+      .map((f) => CONCEPTS.parseConcept(f.slice(0, -3), fs.readFileSync(path.join(conceptDir, f), "utf8")))
+  : [];
 const graph = {
   generated: new Date().toISOString(),
   commit: sha(),
@@ -283,6 +290,7 @@ const graph = {
   focus,
   categories,
   topicColors,
+  concepts: concepts.map(({ slug, title, about, members, synthesized }) => ({ slug, title, about, members, synthesized })),
   nodes,
   links,
 };
@@ -323,6 +331,7 @@ const brain = {
   catalogs,
   topicColors,
   categoriesMade: catConfig.created || {},
+  concepts,
   notes: brainNotes,
 };
 fs.writeFileSync(path.join(OUT, "brain.json"), JSON.stringify(brain));

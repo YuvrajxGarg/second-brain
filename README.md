@@ -38,6 +38,15 @@ one small markdown file, grouped by topic and tagged so it can be found again.
   links, proposed links), made by `scripts/link_doctor.py`. Proposals are answered on
   the site (LINK DOCTOR, key D), and a weekly check runs every Sunday
   ([links/](links/)).
+- **Concept pages, log and lint** (from Karpathy's LLM-wiki idea): [concepts/](concepts/)
+  holds one page per theme ("3D character pipeline", "Agent reliability", "Browser games"):
+  an agent-written synthesis of what the notes say, every claim linked to its note, with a
+  member list code keeps current. They're the map; search is still the way to exact facts.
+  [LOG.md](LOG.md) is an append-only line per event (`ingest`, `query`, `concept`, `lint`...)
+  built from the commit history. An answer an AI gave from several notes can be filed back
+  as a note of its own (`kind: answer`, MCP `file_answer`). The Sunday check adds a wiki
+  lint ([health/lint.md](health/lint.md)): contradictions, stale claims, orphans and
+  concept pages that are behind or missing.
 - **Projects:** [projects/](projects/) holds one folder per project of his (every
   `kind: project` note has one), synced each night from `Documents/Vault` on his Mac
   (9:30 PM) and PC (10 PM) by [tools/vault-sync](tools/vault-sync/). Each folder has a

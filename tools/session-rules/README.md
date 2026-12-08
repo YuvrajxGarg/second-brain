@@ -4,6 +4,8 @@ Yuvraj's rule (2026-12-08): every work session in any chat or agent starts with 
 briefing from the brain, and **asks him** whether to log it. A chat never knows when it
 ends, so the ask comes right after a task is finished, a verdict given or a decision
 settled: once per chat, and not again after a no. Nothing is logged without his yes.
+When the finished thing is an answer built from his notes, the same single ask becomes
+"Save this answer to your brain?" (`file_answer`, Yuvraj's go 2026-12-08).
 The read tools (get_catalog, get_taste_profile, recall_ideas, list_notes, get_briefing)
 also end with a one-line reminder, because many clients don't show server instructions. The brain MCP sends these rules to every client when it connects
 (`SESSION_RULES` in `api/mcp.js`); the snippets below put them where each tool reads its
@@ -19,6 +21,8 @@ Second brain (Brain connector, https://vault.pxlvzn.in/mcp?key=...):
 - New project the brain doesn't have yet: check get_catalog('projects') first, never make a duplicate.
 - Right after you finish a task, give a verdict or we settle a decision, ask me once per chat, one line: "Log this to your brain?" Only after I say yes, call log_project (with new_project for a new project), following the log-to-brain skill. Never log without my yes; after a no, don't ask again in that chat.
 - Saving a link, thought or idea I ask for: capture-to-brain skill (search first, then capture).
+- When you answer a question from several of my notes and the answer is worth keeping, the one ask is "Save this answer to your brain?" and on my yes call file_answer.
+- Big picture: get_concepts (concept pages, the map). Precise facts: search and fetch the note.
 ```
 
 ## Claude Code: CLAUDE.md
@@ -36,6 +40,9 @@ for one repo only, to that repo's `CLAUDE.md`:
   session, one line: "Log this to your brain?" Only on his yes, follow the log-to-brain
   skill (vault `log.md`, or MCP `log_project`; `new_project` for a project the brain
   doesn't have yet). Never log without asking; after a no, don't ask again.
+- An answer built from several of his notes and worth keeping: the one ask is "Save this
+  answer to your brain?"; on his yes, MCP `file_answer` (or a `kind: answer` note).
+- Concept pages (`concepts/`, MCP `get_concepts`) are the map; search for precise facts.
 ```
 
 ## One project per connector (optional)

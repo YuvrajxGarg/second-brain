@@ -15,6 +15,9 @@ IST, steps in `links/README.md`). `scripts/health_report.py` builds it:
 Files here:
 
 - `latest.md`: the full report from the last run (tables per section).
+- `lint.md`: the wiki lint from `scripts/brain_lint.py` (contradictions, pairs to read, stale
+  claims, concept pages behind or missing, orphans), worked through in step 5c of
+  `links/README.md`. `lint-ok.json` holds what was judged fine, so it isn't flagged again.
 - `history.jsonl`: one line per week, so the report can say "MCP cost up 4,100 -> 5,300".
 
 Run it yourself any time: `python3 scripts/health_report.py` (prints the message, writes

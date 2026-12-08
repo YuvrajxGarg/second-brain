@@ -21,6 +21,11 @@ rules are in the repo's `CLAUDE.md`; this is the short version that every chat c
   person, a screenshot): a note. Carry on below.
 - Both in one message (he logs a session and also wants a link he found kept): do both,
   the log with log-to-brain, the link as a note.
+- **An answer you gave him from his notes** ("save this answer", or his yes to "Save this
+  answer to your brain?"): MCP `file_answer` (his question verbatim, your answer, the 2-6
+  notes it drew on). With a shell: a note with `kind: answer`, `type: note`, his question
+  under `## Raw`, the answer under `## Summary`, the sources under `## Notes`, commit
+  `answer: <title>`.
 
 ## 1. Split and understand
 
@@ -80,6 +85,15 @@ for linking. Don't read more than the search results; `fetch` only a note you'll
    any chat").
 
 Never commit secrets, client names, prices, emails or private repo details: the repo is public.
+
+## 4b. Concept pages
+
+`capture` ends with the concept pages the note joins (`concepts/<slug>.md`, see
+`concepts/README.md` in the repo). If the note adds something a page doesn't say yet (a
+new step, tool, claim, or a disagreement), read it with `get_concepts` and rewrite its
+Overview / Key points / Open questions with `write_file`, citing the note as `[[slug]]`.
+If it only repeats the page, skip it. With a shell, `python3 scripts/concepts.py check`
+shows the same. Never more than the one or two pages the note joined.
 
 ## 5. Reply
 

@@ -46,10 +46,17 @@ refreshes the generated files) and adds backlinks itself.
    name it in the end line. Never ask about it in chat.
    Then `python3 scripts/link_doctor.py --fix`, `python3 scripts/build_index.py`, then
    `python3 scripts/check_notes.py --changed` and fix every error.
+5b. Concept pages (`concepts/README.md`): `python3 scripts/concepts.py check`. For each page
+   marked NEEDS SYNTHESIS by today's notes, read the new members and rewrite its Overview /
+   Key points / Open questions where they add something (a new step, tool, claim, or a
+   disagreement with what the page says), linking them as `[[slug]]`; set `synthesized:` to
+   today either way. A proposal with 3+ notes on a clear theme he'd look up: make the page
+   (`concepts.py new ...`) and write it; at most one new page per run. Run `build_index.py`
+   again after.
 6. **Can't read it, or the type/topic isn't obvious** (dead link, JS-only page,
    connector failed): don't guess. Leave it in `inbox/` (still `unsorted`) and add one
    frontmatter line `needs: <one-line question for Yuvraj>`. Only these need him.
-7. Commit `file: N inbox captures` and push straight to `main` (standing auto-merge
+7. Commit `file: N inbox captures` (concept page changes go in the same commit) and push straight to `main` (standing auto-merge
    rule; no branches or PRs). `git pull --rebase` and retry up to 4 times if the push
    is rejected or the network drops. Don't add `[deploy]`: `scripts/vercel_ignore.sh`
    batches deploys (5+ notes, or the next morning's `suggest:` flush).
@@ -58,5 +65,5 @@ refreshes the generated files) and adds backlinks itself.
    end with the same lines. Otherwise end with one plain line (`Filed N: <titles>`)
    and send nothing.
 
-Touch only `inbox/`, `topics/`, `categories.json`, `canvases/` (paths fixed by a promote) and generated files. Never edit `projects/`, never
+Touch only `inbox/`, `topics/`, `concepts/`, `categories.json`, `canvases/` (paths fixed by a promote) and generated files. Never edit `projects/`, never
 remove a link he wrote in `## Raw`, never ask questions in chat.

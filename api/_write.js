@@ -13,6 +13,7 @@
 
 const crypto = require("node:crypto");
 const BR = require("./_brief.js");
+const CC = require("./_concepts.js");
 
 const REPO = process.env.GITHUB_REPO || "YuvrajxGarg/vault";
 // The repo is addressed by its numeric id, so renaming it on GitHub never breaks the API
@@ -383,13 +384,58 @@ const START = {
   annotations: { readOnlyHint: false, destructiveHint: false, idempotentHint: false },
 };
 
-const WRITE_TOOLS = [CAPTURE, UPDATE, LOG, PLAYTEST, START];
+// Karpathy's "file good answers back into the wiki" (Yuvraj's go 2026-12-08): an answer
+// built from several notes becomes a note of its own (kind answer), so it isn't lost in
+// chat history. His question is the ## Raw, the answer the ## Summary, the notes it drew on
+// are linked (with backlinks). Logged as `query` in LOG.md (commit prefix answer:).
+const ANSWER = {
+  name: "file_answer",
+  title: "Save an answer to the brain",
+  description:
+    "Only after he says yes to 'Save this answer to your brain?'. Files an answer you gave him, built from his notes, as a note of its own (kind answer) so it can be found again: his question verbatim, your answer, and the 2-6 notes it drew on (ids from search/fetch/get_concepts, each with a short reason; backlinks are added to them). Same filing checks as capture. Not for project work (log_project) or a new link or thought (capture).",
+  inputSchema: {
+    type: "object",
+    properties: {
+      title: { type: "string", description: "2-4 words naming what it answers, e.g. 'Best Tripo cleanup route'. No colons or commas." },
+      question: { type: "string", description: "His question, verbatim. Goes under ## Raw." },
+      answer: { type: "string", description: "The answer, tight (a short paragraph or a few bullets), in plain words, naming the notes it rests on. Goes under ## Summary." },
+      topic: { type: "string", description: "Existing topic folder the answer is mostly about (same list as capture)." },
+      tags: { type: "array", items: { type: "string" }, description: "3-6 kebab-case tags, reused from the notes it drew on." },
+      why: { type: "string", description: "Optional: why it's worth keeping, in his words if he said. Defaults to the question." },
+      sources: {
+        type: "array",
+        minItems: 1,
+        maxItems: 6,
+        items: { type: "object", properties: { id: { type: "string" }, reason: { type: "string" } }, required: ["id", "reason"], additionalProperties: false },
+        description: "The notes the answer drew on, each with what it contributed.",
+      },
+    },
+    required: ["title", "question", "answer", "topic", "tags", "sources"],
+    additionalProperties: false,
+  },
+  annotations: { readOnlyHint: false, destructiveHint: false, idempotentHint: false },
+};
+
+async function doAnswer(a, brain, kinds, stages) {
+  const q = oneLine(a.question);
+  const args = {
+    title: a.title, type: "note", topic: a.topic, tags: a.tags, kind: "answer",
+    why: oneLine(a.why) || `to keep the answer to: ${q.slice(0, 140)}`,
+    summary: a.answer, raw: a.question, related: a.sources,
+  };
+  return doCapture(args, brain, kinds.includes("answer") ? kinds : [...kinds, "answer"], stages, {
+    message: `answer: ${oneLine(a.title).slice(0, 60)} (from chat)\n\nAn answer filed back with the brain MCP file_answer tool.`,
+    maxRelated: 6, minRelated: 1, notesHeading: "## Notes", via: "(answer)",
+  });
+}
+
+const WRITE_TOOLS = [CAPTURE, ANSWER, UPDATE, LOG, PLAYTEST, START];
 const ok = (t) => ({ content: [{ type: "text", text: t }] });
 const no = (t) => ({ content: [{ type: "text", text: t }], isError: true });
 
-async function relatedWrites(related, newSlug, paths, brain, skipPath) {
+async function relatedWrites(related, newSlug, paths, brain, skipPath, max = 4) {
   const lines = [], writes = [], warn = [];
-  for (const r of (related || []).slice(0, 4)) {
+  for (const r of (related || []).slice(0, max)) {
     const p = findNote(r.id, brain, paths);
     if (!p || p === skipPath) { warn.push(`related '${r.id}' not found, skipped`); continue; }
     const s = slugOf(p);
@@ -401,7 +447,7 @@ async function relatedWrites(related, newSlug, paths, brain, skipPath) {
   return { lines, writes, warn };
 }
 
-async function doCapture(a, brain, kinds, stages) {
+async function doCapture(a, brain, kinds, stages, opts = {}) {
   const { head, paths } = await tree();
   const topics = [...new Set(paths.filter((p) => p.startsWith("topics/")).map((p) => p.split("/")[1]))].sort();
   const errs = problems(a, kinds, stages, topics);
@@ -445,13 +491,16 @@ async function doCapture(a, brain, kinds, stages) {
       warn.push(`image not saved (${e.message})`);
     }
   }
-  const rel = await relatedWrites(a.related, slug, paths, brain);
+  const rel = await relatedWrites(a.related, slug, paths, brain, null, opts.maxRelated || 4);
   warn.push(...rel.warn);
+  if (opts.minRelated && rel.lines.length < opts.minRelated) {
+    return no(`Not filed: an answer must cite at least ${opts.minRelated} existing note(s) it drew on (sources, ids from search). ${rel.warn.join("; ")}`);
+  }
 
   const tags = [...new Set(list(a.tags))];
   const style = list(a.style).map((s) => s.replace(/,/g, ""));
   const idea = ["idea", "todo"].includes(a.kind);
-  const status = a.topic === "inbox" ? "unsorted" : idea || ["thought", "project", "org"].includes(a.kind) ? "" : "unread";
+  const status = a.topic === "inbox" ? "unsorted" : idea || ["thought", "project", "org", "answer"].includes(a.kind) ? "" : "unread";
   const fm = [
     "---",
     `title: ${yamlStr(a.title)}`,
@@ -466,7 +515,7 @@ async function doCapture(a, brain, kinds, stages) {
     a.source && `source: ${oneLine(a.source)}`,
     `added: ${today()}`,
     status && `status: ${status}`,
-    `captured: ${new Date().toISOString()} via brain MCP`,
+    `captured: ${new Date().toISOString()} via brain MCP${opts.via ? " " + opts.via : ""}`,
     "---",
   ].filter(Boolean);
   const body = [
@@ -476,18 +525,19 @@ async function doCapture(a, brain, kinds, stages) {
     "",
     "## Raw",
     String(a.raw).trim(),
-    ...(rel.lines.length ? ["", "## Notes", ...rel.lines] : []),
+    ...(rel.lines.length ? ["", opts.notesHeading || "## Notes", ...rel.lines] : []),
     "",
   ];
   writes.unshift({ path, content: [...fm, ...body].join("\n") });
   writes.push(...rel.writes);
 
-  const sha = await commit(`add: ${oneLine(a.title).slice(0, 60)} (from chat)\n\nFiled through the brain MCP capture tool.`, writes);
+  const sha = await commit(opts.message || `add: ${oneLine(a.title).slice(0, 60)} (from chat)\n\nFiled through the brain MCP capture tool.`, writes);
   void head;
   return ok(
     `Filed: ${a.title} | ${a.topic} | ${tags.join(", ")}\nid: ${slug}\nfile: ${path}\ncommit: ${sha.slice(0, 7)}\n` +
       (rel.lines.length ? `linked: ${rel.lines.length} note(s), backlinks added\n` : "") +
       (warn.length ? `warnings: ${warn.join("; ")}\n` : "") +
+      CC.joinHint({ slug, tags }, brain.concepts) +
       "On GitHub now; the site and MCP search pick it up with the next batched deploy (5 notes or the morning run). Tell him in one line: title, topic, tags."
   );
 }
@@ -674,6 +724,7 @@ async function doStart(a, brain) {
 async function callWriteTool(name, a, brain, kinds, stages) {
   try {
     if (name === "capture") return await doCapture(a, brain, kinds, stages);
+    if (name === "file_answer") return await doAnswer(a, brain, kinds, stages);
     if (name === "update_note") return await doUpdate(a, brain, stages);
     if (name === "log_project") return await doLog(a, brain);
     if (name === "log_playtest") return await doPlaytest(a, brain);

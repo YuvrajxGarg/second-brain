@@ -3,7 +3,8 @@
 //
 // Rules, enforced here rather than trusted to the agent:
 // - Markdown only (.md). No dot folders, no new topic folders.
-// - Writable: topics/<topic>/<slug>.md (notes), inbox/<name>.md, projects/<slug>/**.md.
+// - Writable: topics/<topic>/<slug>.md (notes), inbox/<name>.md, concepts/<slug>.md
+//   (concept pages: synthesis only, the GENERATED member block is kept), projects/<slug>/**.md.
 //   Everything else is protected: generated files, rules (CLAUDE/AGENTS/CHECKS/TASTE),
 //   skills, site code, suggestions, digests, health, canvases and views.
 // - Notes must pass the filing rules (same check as `capture`); an edit may not add new
@@ -17,6 +18,7 @@
 // - Text that looks like a key or token is refused.
 
 const W = require("./_write.js");
+const CC = require("./_concepts.js");
 
 const MAX = 200_000;
 const SECRET = /(sk-[A-Za-z0-9_-]{20,}|ghp_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16}|xox[abpr]-[A-Za-z0-9-]{10,}|-----BEGIN [A-Z ]*PRIVATE KEY|(postgres|mysql|mongodb(\+srv)?):\/\/[^\s:]+:[^\s@]+@)/;
@@ -51,7 +53,9 @@ function zoneOf(path) {
   if (m) return { zone: "inbox", slug: m[1] };
   m = /^projects\/([^/]+)\/(.+)\.md$/.exec(path);
   if (m) return { zone: "project", project: m[1], rest: m[2] + ".md" };
-  return { error: `'${path}' is protected (generated files, rules, skills, site files). Writable: topics/<topic>/<slug>.md, inbox/<name>.md, projects/<slug>/**.md.` };
+  m = /^concepts\/([a-z0-9]+(?:-[a-z0-9]+)*)\.md$/.exec(path);
+  if (m && m[1] !== "readme") return { zone: "concept", slug: m[1] };
+  return { error: `'${path}' is protected (generated files, rules, skills, site files). Writable: topics/<topic>/<slug>.md, inbox/<name>.md, concepts/<slug>.md, projects/<slug>/**.md.` };
 }
 
 function checkScope(z, scope) {
@@ -123,7 +127,7 @@ const FSW_TOOLS = [
     name: "write_file",
     title: "Write a brain file",
     description:
-      "Create or replace one markdown file: a note in topics/<topic>/<slug>.md (must pass the filing rules: frontmatter per templates/entry.md, ## Summary, ## Raw with his exact words), an inbox/<name>.md capture, or a project doc in projects/<slug>/ (context.md, todo.md, notes/...; the project must exist and be share: full). Read the file first when replacing it. Generated files, rules and skills are protected; only .md. For a new note from a chat, `capture` is simpler. For a session log use log_project.",
+      "Create or replace one markdown file: a note in topics/<topic>/<slug>.md (must pass the filing rules: frontmatter per templates/entry.md, ## Summary, ## Raw with his exact words), an inbox/<name>.md capture, a concept page concepts/<slug>.md (frontmatter title/about/match, ## Overview citing notes as [[slug]]; its GENERATED member list is kept and rewritten by code), or a project doc in projects/<slug>/ (context.md, todo.md, notes/...; the project must exist and be share: full). Read the file first when replacing it. Generated files, rules and skills are protected; only .md. For a new note from a chat, `capture` is simpler. For a session log use log_project.",
     inputSchema: {
       type: "object",
       properties: {
@@ -219,6 +223,14 @@ async function callFswTool(name, a, kinds, stages, req) {
       if (text.length > MAX) return no(`Too big (${text.length} characters, max ${MAX}). Split it into smaller files.`);
       if (SECRET.test(text)) return no("That text looks like it holds a key, token or password. This repo is public: nothing written.");
       if (before === text) return ok(`No change: ${path} already has that text.`);
+      if (z.zone === "concept") {
+        // Concept pages: synthesis only; the member block stays as code wrote it.
+        const known = (s) => [...blobs.keys()].some((p) => p === `concepts/${s}.md` || (/^topics\/[^/]+\//.test(p) && p.endsWith(`/${s}.md`)));
+        const g = CC.gateConcept(text, before, known);
+        if (g.errors) return no(`Not written. Fix and call again:\n- ${g.errors.join("\n- ")}`);
+        const sha = await W.commit(`concept: ${exists ? "refresh" : "new"} ${z.slug}${a.message ? ` · ${W.oneLine(a.message).slice(0, 80)}` : ""}${TAG}`, [{ path, content: g.text }]);
+        return done(`${exists ? "Refreshed" : "Created"} ${path} (synthesized: today; its member list updates on the next build)`, sha, z);
+      }
       const probs = noteGate(text, before, z, topics, kinds, stages);
       if (probs.length) return no(`Not written. Fix and call again:\n- ${probs.join("\n- ")}`);
       const verb = exists ? "edit" : "add";

@@ -91,7 +91,7 @@ def notes():
 
 
 NOTE_RX = re.compile(r"^topics/.*\.md$")
-QUIET_RX = re.compile(r"^(topics|inbox|suggestions|catalog)/|\.md$|^llms(-full)?\.txt$|^projects/\.sync/[^/]+\.health\.json$")
+QUIET_RX = re.compile(r"^(topics|inbox|suggestions|catalog|concepts)/|\.md$|^llms(-full)?\.txt$|^projects/\.sync/[^/]+\.health\.json$")
 
 
 def deploy_decision(prev, sha, msg, pending):

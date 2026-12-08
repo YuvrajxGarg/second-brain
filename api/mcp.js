@@ -11,10 +11,11 @@ const W = require("./_write.js");
 const BR = require("./_brief.js");
 const FS = require("./_fs.js");
 const FSW = require("./_fswrite.js");
+const CC = require("./_concepts.js");
 
 const SITE = "https://vault.pxlvzn.in";
 const PROTOCOLS = ["2025-06-18", "2025-03-26", "2024-11-05"];
-const KINDS = ["style-ref", "website-ref", "game-ref", "library", "asset-source", "tool", "technique", "advice", "idea", "thought", "todo", "project", "org"];
+const KINDS = ["style-ref", "website-ref", "game-ref", "library", "asset-source", "tool", "technique", "advice", "idea", "thought", "todo", "answer", "project", "org"];
 const STAGES = ["new", "exploring", "doing", "done", "dropped"];
 // catalog name -> kinds, mirrors CATALOGS in scripts/build_index.py
 const CATALOG_KINDS = {
@@ -23,6 +24,7 @@ const CATALOG_KINDS = {
   tools: ["tool"],
   techniques: ["technique", "advice"],
   ideas: ["idea", "thought", "todo"],
+  answers: ["answer"],
   projects: ["org", "project"],
 };
 // asset library: notes with a `kit` field, by area (mirrors KIT in scripts/build_index.py)
@@ -249,6 +251,18 @@ const TOOLS = [
     annotations: { readOnlyHint: true },
   },
   {
+    name: "get_concepts",
+    title: "Concept pages (the map)",
+    description:
+      "Concept pages are syntheses over many notes on one theme (e.g. '3D character pipeline', 'agent reliability'), each claim linked to the notes behind it. Call with no id for the list (one line each), or with an id for the page: overview, key points, open questions and its member notes. Use them for the big picture and to see what's already known before suggesting something; for precise facts (a name, a number, a link) use search and fetch the note itself.",
+    inputSchema: {
+      type: "object",
+      properties: { id: { type: "string", description: "Concept page slug from the list, e.g. 'agent-reliability'. Leave out for the list." } },
+      additionalProperties: false,
+    },
+    annotations: { readOnlyHint: true },
+  },
+  {
     name: "get_checks",
     title: "Get checks before working",
     description:
@@ -267,9 +281,9 @@ const TOOLS = [
 // Every session that connects gets these (Yuvraj's rule 2026-12-08): brief at the start,
 // and never log a session without asking him first. Mirrored in AGENTS.md "Session rules".
 const SESSION_RULES =
-  "Session rules (any chat, any agent): before advising on or working on anything for his projects or games, call get_briefing (project, or about for something new) and follow its checks. A chat never knows when it ends, so don't wait for the end: right after you finish a task, give a verdict or settle a decision with him, ask ONE line, once per chat: 'Log this to your brain?' Only on his yes call log_project (new_project for a project the brain doesn't have yet; check get_catalog('projects') first). Never log without his yes; if he says no, don't ask again in this chat. Files: ls, read_file and grep browse the brain like folders (topics/, projects/<slug>/, tools/*/SKILL.md). ";
+  "Session rules (any chat, any agent): before advising on or working on anything for his projects or games, call get_briefing (project, or about for something new) and follow its checks. A chat never knows when it ends, so don't wait for the end: right after you finish a task, give a verdict or settle a decision with him, ask ONE line, once per chat: 'Log this to your brain?' Only on his yes call log_project (new_project for a project the brain doesn't have yet; check get_catalog('projects') first). Never log without his yes; if he says no, don't ask again in this chat. Answers: when you answer a question from several of his notes and the answer is worth keeping, the one ask is 'Save this answer to your brain?' and on his yes call file_answer (his question, your answer, the notes it drew on). Big picture first from get_concepts (concept pages), precise facts from search and fetch. Files: ls, read_file and grep browse the brain like folders (topics/, concepts/, projects/<slug>/, LOG.md, tools/*/SKILL.md). ";
 const FS_WRITE_RULES =
-  "File writes (write_file, append_file, move_file, delete_file): markdown only; notes in topics/ must pass the filing rules and keep his words under ## Raw; project docs only in existing share: full projects; deletes go to an archive; rules, skills and generated files are protected. Read a file before replacing it. ";
+  "File writes (write_file, append_file, move_file, delete_file): markdown only; notes in topics/ must pass the filing rules and keep his words under ## Raw; concept pages in concepts/<slug>.md need title/about/match, an ## Overview citing notes as [[slug]], and keep their GENERATED member block; project docs only in existing share: full projects; deletes go to an archive; rules, skills and generated files are protected. Read a file before replacing it. ";
 
 // One line appended to the read tools agents call first, because many clients don't show
 // server instructions to the model (Yuvraj's test 2026-12-08: a chat used get_catalog,
@@ -278,7 +292,7 @@ const NUDGE =
   "\n\n[brain rules] Working on one of his projects? call get_briefing first. When this task or verdict is done, ask him once: 'Log this to your brain?' and call log_project only on his yes.";
 const NUDGE_BRIEF = "\n\n[brain rules] When this task or verdict is done, ask him once: 'Log this to your brain?' and call log_project only on his yes.";
 // search and fetch stay plain JSON (clients that follow the search/fetch spec parse them).
-const NUDGED = new Set(["get_catalog", "get_taste_profile", "recall_ideas", "list_notes", "get_briefing"]);
+const NUDGED = new Set(["get_catalog", "get_taste_profile", "recall_ideas", "list_notes", "get_briefing", "get_concepts"]);
 
 const text = (t) => ({ content: [{ type: "text", text: t }] });
 const fail = (t) => ({ content: [{ type: "text", text: t }], isError: true });
@@ -325,7 +339,12 @@ async function readTool(name, a = {}, req) {
           ...(n.style?.length ? { style: n.style.join(", ") } : {}),
           snippet: clip(n.summary, 180),
         }));
-      return text(JSON.stringify({ results: hits }));
+      // Concept pages whose title, about or match tags hit the query: the map next to the facts.
+      const cps = (brain.concepts || [])
+        .filter((c) => terms.some((t) => `${c.title} ${c.about} ${c.match.join(" ")}`.toLowerCase().includes(t)))
+        .slice(0, 2)
+        .map((c) => ({ id: c.slug, title: c.title, about: c.about, notes: c.members.length, read: `get_concepts('${c.slug}')` }));
+      return text(JSON.stringify({ results: hits, ...(cps.length ? { concepts: cps } : {}) }));
     }
     case "fetch": {
       const id = String(a.id || "").trim();
@@ -390,6 +409,25 @@ async function readTool(name, a = {}, req) {
       const r = BR.briefing(brain, { project: a.project, about: a.about });
       return r.error ? fail(r.error) : text(r.text);
     }
+    case "get_concepts": {
+      const all = brain.concepts || [];
+      if (!a.id) {
+        return text(all.length
+          ? `# Concept pages (${all.length})\nid | title | notes | what it covers\n` + CC.conceptLines(all).join("\n") + "\n\nRead one with get_concepts(id). For precise facts, search and fetch the notes."
+          : "No concept pages yet.");
+      }
+      const id = String(a.id).trim().toLowerCase();
+      const c = all.find((x) => x.slug === id || x.title.toLowerCase() === id) || all.find((x) => x.slug.includes(id.replace(/\s+/g, "-")));
+      if (!c) return fail(`No concept page '${a.id}'. Call get_concepts with no id for the list.`);
+      const byId = new Map(notes.map((n) => [n.slug, n]));
+      const members = c.members.map((s) => byId.get(s)).filter(Boolean)
+        .map((n) => `${shortId(n)} | ${n.title} | ${n.kind} | ${clip(n.why, 90)}`);
+      return text(
+        c.text.replace(/^---\n[\s\S]*?\n---\n?/, "") +
+          `\n\n## Notes in this page (${members.length})\nid | title | kind | why saved\n${members.join("\n")}` +
+          `\n\nfile: ${c.path} · synthesized: ${c.synthesized}`
+      );
+    }
     case "get_checks": {
       const out = [brain.checks || "No global checks yet."];
       const id = String(a.project || "").trim().toLowerCase();
@@ -424,13 +462,13 @@ async function handle(msg, req) {
         return ok({
           protocolVersion: PROTOCOLS.includes(params.protocolVersion) ? params.protocolVersion : PROTOCOLS[0],
           capabilities: { tools: { listChanged: false }, resources: { listChanged: false } },
-          serverInfo: { name: "yuvraj-second-brain", title: "Yuvraj's second brain", version: "1.5.0" },
+          serverInfo: { name: "yuvraj-second-brain", title: "Yuvraj's second brain", version: "1.6.0" },
           instructions:
             (W.access(req) === "ok"
-              ? FS_WRITE_RULES + "Writing is on. When he says save/add/remember this to my brain: search first (extend a match with update_note), then capture one note per item; project work goes to log_project. Rules: the capture-to-brain skill, or fetch 'agents'. "
+              ? FS_WRITE_RULES + "Writing is on. When he says save/add/remember this to my brain: search first (extend a match with update_note), then capture one note per item; project work goes to log_project. After a capture, follow its concept-page hint (refresh the page it joins when the note adds something new). Rules: the capture-to-brain skill, or fetch 'agents'. "
               : "") +
             SESSION_RULES +
-            "Yuvraj's personal knowledge base and taste profile. Starting work on a project? get_briefing (project or about) gives the brief in one call. Otherwise call get_taste_profile first (curated summary, no evidence needed) to learn his visual taste, the games he likes and his preferred stack. Then pull only what the question needs: search for specific references and libraries, recall_ideas for his own ideas and to-dos, get_catalog('projects') for what he has already built. Every list is compact (id + one line); fetch an id only for notes you will actually use. Prefer what he has saved when suggesting designs, UI libraries, assets or tools.",
+            "Yuvraj's personal knowledge base and taste profile. Concept pages (get_concepts) are the map over many notes; search and fetch are the way to precise facts. Starting work on a project? get_briefing (project or about) gives the brief in one call. Otherwise call get_taste_profile first (curated summary, no evidence needed) to learn his visual taste, the games he likes and his preferred stack. Then pull only what the question needs: search for specific references and libraries, recall_ideas for his own ideas and to-dos, get_catalog('projects') for what he has already built. Every list is compact (id + one line); fetch an id only for notes you will actually use. Prefer what he has saved when suggesting designs, UI libraries, assets or tools.",
         });
       case "ping":
         return ok({});
@@ -479,7 +517,7 @@ module.exports = async function handler(req, res) {
     return res.status(405).json({
       name: "Yuvraj's second brain MCP server",
       usage: `Add ${SITE}/mcp as a remote MCP server (Streamable HTTP, no auth). Tools: ${[...TOOLS, ...FS.FS_TOOLS].map((t) => t.name).join(", ")}. Resources: every file as brain://<path>, skills as skill://<name>/SKILL.md.`,
-      writing: { ok: "on (capture, update_note, log_project, log_playtest, start_project, write_file, append_file, move_file, delete_file)", bad: "wrong key", none: "off (read-only; add ?key=<CAPTURE_KEY> to write)" }[W.access(req)],
+      writing: { ok: "on (capture, file_answer, update_note, log_project, log_playtest, start_project, write_file, append_file, move_file, delete_file)", bad: "wrong key", none: "off (read-only; add ?key=<CAPTURE_KEY> to write)" }[W.access(req)],
     });
   }
   if (req.method !== "POST") return res.status(405).end();

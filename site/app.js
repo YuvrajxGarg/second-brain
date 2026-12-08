@@ -1351,7 +1351,7 @@
   // ---------- edit mode ----------
   // Unlock with the passcode (EDIT button, or press E). Saves go to /api/edit, which
   // commits to GitHub; Vercel then rebuilds the graph in about a minute.
-  const KINDS = ["style-ref", "website-ref", "game-ref", "library", "asset-source", "tool", "technique", "advice", "idea", "thought", "todo", "project", "org"];
+  const KINDS = ["style-ref", "website-ref", "game-ref", "library", "asset-source", "tool", "technique", "advice", "idea", "thought", "todo", "answer", "project", "org"];
   const STAGES = ["", "new", "exploring", "doing", "done", "dropped"];
   const STATUSES = ["", "unread", "read", "done", "archived"];
   const PASS_KEY = "sb-edit-pass";

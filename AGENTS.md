@@ -17,11 +17,16 @@ generic defaults.
    - [tools.md](catalog/tools.md): apps and services
    - [techniques.md](catalog/techniques.md): workflows, how-tos, advice
    - [ideas.md](catalog/ideas.md): his own ideas, thoughts, to-dos
+   - [answers.md](catalog/answers.md): questions he asked about his own notes, with the answer filed back
    - [projects.md](catalog/projects.md): what he has built himself (games, apps, tools,
      sites) and the companies he works in, with status, stack, links, next steps and
      playtest counts. Build ideas he is tracking sit here too, as `state: concept`
    - [kit.md](catalog/kit.md): his **asset library** for shoots, edits and game builds,
      grouped by area (`grade`, `sound`, `vfx`, `motion`, `shoot`, `edit`, `3d`, `2d`)
+2b. **[concepts/](concepts/)**: concept pages, one per theme ("3D character pipeline",
+   "Agent reliability"): a synthesis of what many notes say, every claim linked to its note.
+   The map for the big picture; for precise facts (a name, a number, a link) search and read
+   the note itself. How they work: [concepts/README.md](concepts/README.md).
 3. **[IDEAS.md](IDEAS.md)**: his own ideas and to-dos by stage. Call these back
    when they're relevant ("you had an idea for X on Nov 10, want to pick it up?").
 4. **Project docs** in `projects/<slug>/`: `project.md` plus his working docs for that
@@ -62,7 +67,10 @@ topic, [TAGS.md](TAGS.md) by tag.
 
 MCP tools: `get_taste_profile`, `search`, `fetch`, `list_notes`, `get_catalog`
 (including `kit`, the asset library, with an optional `area`), `recall_ideas` (also
-returns build ideas tracked as concept projects), `get_briefing` (one lean brief before working on a project), `get_checks`.
+returns build ideas tracked as concept projects), `get_briefing` (one lean brief before working on a project), `get_checks`,
+`get_concepts` (concept pages: the list, or one page with its member notes; `search` also
+names the pages that match). [LOG.md](LOG.md) is the append-only log of everything that
+happened to the brain (`ingest`, `query`, `concept`, `lint`, ... one line each).
 
 **Files** (Brain FS, read-only): `ls`, `read_file` and `grep` browse the brain like
 folders, live from `main` (notes filed minutes ago included): `topics/<topic>/`,
@@ -70,7 +78,8 @@ folders, live from `main` (notes filed minutes ago included): `topics/<topic>/`,
 is also an MCP resource `brain://<path>`, and each skill is `skill://<name>/SKILL.md`, so
 [openai/mcpfs](https://github.com/openai/mcpfs) can mount the server as a folder on Linux.
 With the write key: `write_file`, `append_file`, `move_file`, `delete_file` (markdown only;
-notes must pass the filing rules and keep `## Raw`; project docs only in existing
+notes must pass the filing rules and keep `## Raw`; concept pages `concepts/<slug>.md` need
+an `## Overview` citing notes and keep their generated member list; project docs only in existing
 `share: full` projects; deletes are archived, never lost; rules, skills and generated files
 are protected). Add `&project=<slug>` to the connector URL to limit an agent's writes to
 one project folder.
@@ -78,11 +87,14 @@ one project folder.
 **Session rules** (Yuvraj's rule): brief before advising on or working on his projects
 (`get_briefing`), and right after you finish a task, give a verdict or settle a decision,
 **ask him** once per chat "Log this to your brain?" before calling `log_project`. Never
-log without his yes. Snippets for project instructions, CLAUDE.md and other agents:
+log without his yes. When the finished thing is an answer built from his notes, the one ask
+is "Save this answer to your brain?" and his yes means `file_answer`. Snippets for project instructions, CLAUDE.md and other agents:
 [tools/session-rules/README.md](tools/session-rules/README.md).
 
 **Writing** (only when Yuvraj's connector URL carries `?key=`; otherwise these aren't
-listed): `capture` files one note, `update_note` adds to an existing one (his words,
+listed): `capture` files one note (and names the concept pages it joins: refresh one when
+the note adds something new), `file_answer` files an answer you gave him as a `kind:
+answer` note (his question under `## Raw`, the notes it drew on linked), `update_note` adds to an existing one (his words,
 a follow-up line, links, an idea's stage), `log_project` adds a dated entry to a
 project's `log.md`, `log_playtest` adds one entry per build played to a game's
 `playtests.md` (build, who played, worked, broke, felt, fix next). `start_project` turns an idea note into a project folder (related notes pre-linked,
@@ -130,6 +142,7 @@ status: unread                  # unread | read | done | archived
 | `idea` | his own idea | calling ideas back |
 | `thought` | a note or mental model | understanding how he thinks |
 | `todo` | a task he wants done | reminders, planning |
+| `answer` | an answer an AI gave him from his own notes, filed back (his question in `## Raw`) | reusing past research instead of redoing it |
 | `project` | something he has built (game, app, tool, site) | knowing what he has made and can reuse |
 | `org` | a company or label he works in (Revolio Media, Revolio Labs, PXLVZN) | context on who he builds for |
 
