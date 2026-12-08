@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Second Brain Quick Capture",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Save links, notes, images and videos to your second-brain repo inbox in one click.",
   "permissions": ["storage", "activeTab", "contextMenus", "notifications"],
   "host_permissions": ["https://api.github.com/*"],

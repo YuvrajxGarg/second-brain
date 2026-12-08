@@ -3596,7 +3596,7 @@ kind: project
 type: tool
 topic: productivity
 added: 2026-11-12
-source: https://brainy.pxlvzn.in
+source: https://vault.pxlvzn.in
 status: read
 why: to keep every link, idea and reference in one place, findable later and readable by any AI
 tags: own-project, agents, mcp, knowledge-base
@@ -3612,6 +3612,7 @@ This second brain: every link, idea and reference he dumps in chat filed as one 
 - [[pxlvzn-label]]: a PXLVZN side project
 - [[obsidian-hermes-agent-workflow]]: another agent-ready knowledge vault
 - [[agent-skill-drift-habits]]: same notes-in-git agent setup
+- 2026-12-08: renamed. Site is vault.pxlvzn.in (brainy.pxlvzn.in stays as an alias), repo is YuvrajxGarg/vault, Vercel project `vault`.
 
 vault docs (full text via MCP fetch or https://raw.githubusercontent.com/YuvrajxGarg/vault/main/<path>): projects/second-brain-repo/AGENTS.md, projects/second-brain-repo/log.md
 
@@ -4005,7 +4006,7 @@ tags: pxlvzn, own-project, desktop-app, open-source
 style: near-black surfaces, hairline strokes, single lime accent
 
 ## Summary
-PXLVZN (pxlvzn.in) is Yuvraj's own label for free, open-source desktop apps and side projects. The PXL app installs and updates every PXLVZN app; each app gets its own subdomain site (dwn, stm, lut, hop, canvas) in one shared design: near-black surfaces, hairline strokes, white primary buttons and one lime accent. games.pxlvzn.in lists his party games (Punchline so far), and this second brain lives at brainy.pxlvzn.in.
+PXLVZN (pxlvzn.in) is Yuvraj's own label for free, open-source desktop apps and side projects. The PXL app installs and updates every PXLVZN app; each app gets its own subdomain site (dwn, stm, lut, hop, canvas) in one shared design: near-black surfaces, hairline strokes, white primary buttons and one lime accent. games.pxlvzn.in lists his party games (Punchline so far), and this second brain lives at vault.pxlvzn.in (brainy.pxlvzn.in until 2026-12-08).
 
 ## Raw
 (Imported from his GitHub and Vercel accounts on 2026-11-12, after he asked: "add all the projects that I've already made ... from my GitHub and my Vercel account ... for the context of the second brain and for the agents to pick from.")

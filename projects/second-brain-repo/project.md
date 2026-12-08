@@ -7,7 +7,7 @@ kind: project
 why: to keep every link, idea and reference in one place, findable later and readable by any AI
 state: live
 stack: [markdown, python, nodejs, vercel]
-repo: https://github.com/YuvrajxGarg/second-brain
+repo: https://github.com/YuvrajxGarg/vault
 share: full               # full = every doc goes to the brain
 note: second-brain-repo
 added: 2026-12-08

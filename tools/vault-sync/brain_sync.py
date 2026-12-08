@@ -43,6 +43,7 @@ import sys
 from pathlib import Path
 
 REPO_URL = "https://github.com/YuvrajxGarg/vault.git"
+OLD_REPO_URLS = {"https://github.com/yuvrajxgarg/second-brain.git", "https://github.com/yuvrajxgarg/second-brain"}
 HOME = Path.home()
 STATE_DIR = HOME / ".brain-sync"
 CONFIG = STATE_DIR / "config.json"
@@ -367,6 +368,14 @@ def load_config():
     cfg = json.loads(CONFIG.read_text(encoding="utf-8"))
     cfg["vault"] = Path(cfg["vault"]).expanduser()
     cfg["repo"] = Path(cfg["repo"]).expanduser()
+    # The repo was renamed YuvrajxGarg/second-brain -> YuvrajxGarg/vault (2026-12-08).
+    # GitHub redirects the old URL, but move old configs to the new one so nothing
+    # depends on that redirect. The clone folder keeps its old name on purpose.
+    if cfg.get("repo_url", "").rstrip("/").lower() in OLD_REPO_URLS:
+        cfg["repo_url"] = REPO_URL
+        saved = json.loads(CONFIG.read_text(encoding="utf-8"))
+        saved["repo_url"] = REPO_URL
+        CONFIG.write_text(json.dumps(saved, indent=2) + "\n", encoding="utf-8")
     return cfg
 
 
@@ -652,6 +661,7 @@ def fresh_clone(cfg):
         r = subprocess.run(["git", "clone", "--quiet", cfg["repo_url"], str(repo)])
         if r.returncode != 0:
             die("git clone failed (is git installed and signed in to GitHub?)")
+    git(repo, "remote", "set-url", "origin", cfg["repo_url"])  # follows a repo rename
     git(repo, "config", "core.autocrlf", "false")  # byte-for-byte files, so hashes match on Windows
     git(repo, "fetch", "--quiet", "origin", "main")
     git(repo, "checkout", "--quiet", "-B", "main", "origin/main")

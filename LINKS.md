@@ -64,7 +64,7 @@ Strong ones (score 0.35+) get a backlink automatically with `--fix`.
 - Unreal November tutorials -> Agent config sync · 0.2
 - Patch gamedev tool -> Blender storybook hero · 0.195
 - Revolio Media studio -> Frame Tracker dashboard · 0.193
-- PXLVZN label -> BulkBros gym app · 0.178
+- PXLVZN label -> BulkBros gym app · 0.177
 - Claptrap agent app -> Claude Code reactive theme · 0.164
 - Sprite stacking skill -> Lastmaglab shooter style · 0.141
 - Revolio Labs -> Meter Down concept · 0.141
@@ -82,7 +82,7 @@ Review them on the graph site (LINK DOCTOR, bottom left) or say "apply links 1, 
 ### Add these links
 
 1. [ ] VZN session replay <-> VZN cost per thread · 0.854 · both feature-idea, to-build, vzn  `vzn-session-replay` `vzn-cost-per-thread`
-2. [ ] VZN agent handoff board <-> VZN session replay · 0.822 · both feature-idea, to-build, vzn  `vzn-agent-handoff-board` `vzn-session-replay`
+2. [ ] VZN agent handoff board <-> VZN session replay · 0.822 · both feature-idea, to-build, agent-ui  `vzn-agent-handoff-board` `vzn-session-replay`
 3. [ ] VZN cost per thread <-> VZN smart project memory · 0.818 · both feature-idea, to-build, vzn  `vzn-cost-per-thread` `vzn-smart-project-memory`
 4. [ ] VZN session replay <-> VZN smart project memory · 0.805 · both feature-idea, to-build, vzn  `vzn-session-replay` `vzn-smart-project-memory`
 5. [ ] VZN agent handoff board <-> VZN cost per thread · 0.803 · both feature-idea, to-build, vzn  `vzn-agent-handoff-board` `vzn-cost-per-thread`
@@ -127,19 +127,19 @@ Notes with no links in or out, with their best matches.
 
 - ARC 3D art dataset: nothing close yet
 - Delegate crew handoffs: nothing close yet
-- DriveDesk file manager: Ferry file manager (0.571), PXLVZN label (0.555), Dwn downloader (0.472)
+- DriveDesk file manager: Ferry file manager (0.571), PXLVZN label (0.553), Dwn downloader (0.472)
 - Early Discord bots: nothing close yet
 - Extract-taste skill: nothing close yet
 - Flat Finder map: Claude video edit (0.459)
 - Goalkeeper editor joke: Open-source GTA take (0.531)
 - Intelligence is adaptability: nothing close yet
 - Neural network data viz: Sleep alarm UI (0.472), Claude code paintings (0.472)
-- Open-source GTA take: Goalkeeper editor joke (0.531), GitHub CD-ROM ad (0.496)
+- Open-source GTA take: Goalkeeper editor joke (0.531), GitHub CD-ROM ad (0.497)
 - Roboflow re-ID tool: nothing close yet
 - Runaway Light Rig: TV Stack toy (0.67)
 - Stick It Up stickers: Astryx design system (0.558), Daily habits card (0.535)
 - TV Stack toy: Runaway Light Rig (0.67)
-- Vinyl for Windows: PXLVZN label (0.555), PXL app hub (0.46)
+- Vinyl for Windows: PXLVZN label (0.552), PXL app hub (0.46)
 - Wedding co-op game: nothing close yet
 
 ## Unlinked mentions

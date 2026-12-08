@@ -6,6 +6,11 @@ export const MAX_FILE_MB = 25; // bigger files bloat the repo; save a link inste
 
 export async function getSettings() {
   const s = await chrome.storage.local.get(DEFAULTS);
+  // Repo renamed second-brain -> vault (2026-12-08): move old saved settings over.
+  if (s.owner?.toLowerCase() === "yuvrajxgarg" && s.repo === "second-brain") {
+    s.repo = "vault";
+    await chrome.storage.local.set({ repo: "vault" });
+  }
   return { ...DEFAULTS, ...s };
 }
 

@@ -45,7 +45,7 @@ The scheduled task follows these steps. Edit them here to change its behaviour.
    today's ideas. Add `resurfaced: <slug>` to the day file's frontmatter. Don't change the note.
 7. Finish with a short message (it becomes the phone notification): one line per
    idea, `Name: what to build, from <note> + <note>`, then
-   `From your pile: <title>, <why> (brainy.pxlvzn.in/#/n/<slug>)`, adding
+   `From your pile: <title>, <why> (vault.pxlvzn.in/#/n/<slug>)`, adding
    `, for <project>` when the pick fits a project.
 
 ## Day file format

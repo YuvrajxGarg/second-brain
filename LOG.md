@@ -1352,3 +1352,15 @@ Quick reads: `grep "^## \[" LOG.md | tail -20` (latest), `grep "] ingest |" LOG.
 ## [2026-12-08 13:56] system | rename: site to vault.pxlvzn.in, repo to YuvrajxGarg/vault · 916461c
 - M CLAUDE.md
 - M ME.md
+
+## [2026-12-08 15:17] system | feat: concept pages, LOG.md, wiki lint and filed answers (Karpathy LLM wiki) · e839e78
+- M CLAUDE.md
+- A concepts/3d-character-pipeline.md
+- A concepts/README.md
+- A concepts/agent-reliability.md
+- A concepts/agent-ui.md
+- A concepts/ai-video-generation.md
+- … 1 more files
+
+## [2026-12-08 15:20] system | site: group the graph menus into a sidebar and a segmented toolbar · f2a2c42
+- M CLAUDE.md

@@ -13,6 +13,9 @@ per entry, so it stays easy to append to and easy to grep.
   the old URLs). The API code addresses the repo by its numeric id (`REPO_ID` in
   `api/_fs.js`, `_write.js`, `edit.js`), so a rename never breaks it.
 - Local clone folders keep their old name (`~/.brain-sync/second-brain`), on purpose.
+  `brain_sync.py` moves old configs to the new repo URL and runs `git remote set-url` on
+  every sync, and the quick-capture extension moves a saved `second-brain` repo to `vault`,
+  so neither needs a hand fix.
 - "The vault" / "his Vault" in these rules still means `Documents/Vault` on his machines
   (synced into `projects/`); the repo is "the brain" or "the brain repo".
 

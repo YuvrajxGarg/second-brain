@@ -35,7 +35,7 @@ Revolio Labs is the experiments company set up under Revolio: games, tools and t
 - **Style:** near-black surfaces, hairline strokes, single lime accent
 - **Tags:** #pxlvzn #own-project #desktop-app #open-source
 
-PXLVZN (pxlvzn.in) is Yuvraj's own label for free, open-source desktop apps and side projects. The PXL app installs and updates every PXLVZN app; each app gets its own subdomain site (dwn, stm, lut, hop, canvas) in one shared design: near-black surfaces, hairline strokes, white primary buttons and one lime accent. games.pxlvzn.in lists his party games (Punchline so far), and this second brain lives at brainy.pxlvzn.in.
+PXLVZN (pxlvzn.in) is Yuvraj's own label for free, open-source desktop apps and side projects. The PXL app installs and updates every PXLVZN app; each app gets its own subdomain site (dwn, stm, lut, hop, canvas) in one shared design: near-black surfaces, hairline strokes, white primary buttons and one lime accent. games.pxlvzn.in lists his party games (Punchline so far), and this second brain lives at vault.pxlvzn.in (brainy.pxlvzn.in until 2026-12-08).
 
 ## project (41)
 
@@ -165,11 +165,11 @@ Sixer: a quick three.js cricket batting game. Time your swing as the ball reache
 
 ### [Second Brain repo](../topics/productivity/second-brain-repo.md)
 
-`project` · productivity · **live** · <https://brainy.pxlvzn.in>
+`project` · productivity · **live** · <https://vault.pxlvzn.in>
 
 - **Made for:** to keep every link, idea and reference in one place, findable later and readable by any AI
 - **Stack:** markdown, python, nodejs, vercel
-- **Repo:** https://github.com/YuvrajxGarg/second-brain
+- **Repo:** https://github.com/YuvrajxGarg/vault
 - **Vault docs:** [AGENTS.md](../projects/second-brain-repo/AGENTS.md), [log.md](../projects/second-brain-repo/log.md)
 - **Tags:** #own-project #agents #mcp #knowledge-base
 

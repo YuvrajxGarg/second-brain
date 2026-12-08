@@ -75,7 +75,7 @@ Sunday notification, not three. Edit them here to change its behaviour.
      line under `## Notes` with a reason, plus the backlink). Otherwise leave it.
    Rerun `python3 scripts/brain_lint.py --quiet` and `python3 scripts/build_index.py`.
 6. Health report (see `health/README.md`): if the Vercel connector is available, count
-   this week's production deploys of project `second-brain` (team `revolio`) with
+   this week's production deploys of project `vault` (team `revolio`, was `second-brain`) with
    `list_deployments` and pass it as `--deploys N`; otherwise skip that flag and the
    script estimates. Run
    `python3 scripts/health_report.py --save --link-before <health from step 1>`.

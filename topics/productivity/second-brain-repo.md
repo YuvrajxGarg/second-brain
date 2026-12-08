@@ -7,8 +7,8 @@ kind: project
 why: to keep every link, idea and reference in one place, findable later and readable by any AI
 state: live
 stack: [markdown, python, nodejs, vercel]
-source: https://brainy.pxlvzn.in
-repo: https://github.com/YuvrajxGarg/second-brain
+source: https://vault.pxlvzn.in
+repo: https://github.com/YuvrajxGarg/vault
 added: 2026-11-12
 status: read
 ---
@@ -24,3 +24,4 @@ This second brain: every link, idea and reference he dumps in chat filed as one 
 - [[pxlvzn-label]]: a PXLVZN side project
 - [[obsidian-hermes-agent-workflow]]: another agent-ready knowledge vault
 - [[agent-skill-drift-habits]]: same notes-in-git agent setup
+- 2026-12-08: renamed. Site is vault.pxlvzn.in (brainy.pxlvzn.in stays as an alias), repo is YuvrajxGarg/vault, Vercel project `vault`.
