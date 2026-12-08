@@ -15,10 +15,10 @@ const crypto = require("node:crypto");
 const BR = require("./_brief.js");
 const CC = require("./_concepts.js");
 
-const REPO = process.env.GITHUB_REPO || "YuvrajxGarg/vault";
+const REPO = process.env.GITHUB_REPO || (process.env.VERCEL_GIT_REPO_SLUG ? `${process.env.VERCEL_GIT_REPO_OWNER}/${process.env.VERCEL_GIT_REPO_SLUG}` : "YuvrajxGarg/vault");
 // The repo is addressed by its numeric id, so renaming it on GitHub never breaks the API
 // (YuvrajxGarg/vault, renamed from second-brain 2026-12-08). GITHUB_REPO=owner/name overrides.
-const REPO_ID = "1451703718";
+const REPO_ID = process.env.VERCEL_GIT_REPO_ID || "1451703718"; // a copy of the engine on Vercel uses its own repo
 const REPO_PATH = process.env.GITHUB_REPO ? `repos/${process.env.GITHUB_REPO}` : `repositories/${REPO_ID}`;
 const BRANCH = process.env.GITHUB_BRANCH || "main";
 const API = "https://api.github.com";
