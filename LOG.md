@@ -1412,3 +1412,17 @@ Quick reads: `grep "^## \[" LOG.md | tail -20` (latest), `grep "] ingest |" LOG.
 - A topics/design/artefakkita-archive-site-taste-scroll.png
 - A topics/design/artefakkita-archive-site-taste.json
 - A topics/design/artefakkita-archive-site-taste.png
+
+## [2026-12-08 16:03] system | tools: Site Reader, read_site MCP tool, extract-taste uses it when a site is blocked · 114d757
+- M CLAUDE.md
+
+## [2026-12-08 16:05] curate | taste: Artefakkita archive site · a94c731
+- M TASTE.md
+- A canvases/taste-artefakkita-archive-site.canvas
+- M canvases/taste-profile.canvas
+- D topics/design/artefakkita-archive-site-taste-hover.txt
+- D topics/design/artefakkita-archive-site-taste.json
+- M topics/design/artefakkita-archive-site.md
+- … 1 more files
+
+## [2026-12-08 16:05] system | tools: site reader skips borders with no visible colour · b1ff7b0

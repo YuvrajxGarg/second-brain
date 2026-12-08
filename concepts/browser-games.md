@@ -38,7 +38,7 @@ cricket dailies and silly culture games ([[cricle-daily-cricket-guessing-game]],
 <!-- GENERATED:START (scripts/concepts.py rewrites this block) -->
 ## Notes in this concept
 
-_14 notes. Members: notes tagged #browser-game._
+_15 notes. Members: notes tagged #browser-game._
 
 ### Built
 
@@ -56,6 +56,10 @@ _14 notes. Members: notes tagged #browser-game._
 ### Techniques and advice
 
 - [[shopify-bfcm-skate-game]] Shopify skate game: tech breakdown of a 4K 120fps browser skate game under 20MB that also runs on mobile
+
+### Tools
+
+- [[gameable-splat-character]] Gameable splat character: photoreal talking characters running in the browser, from a single image
 
 ### References
 

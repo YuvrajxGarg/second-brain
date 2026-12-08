@@ -28,3 +28,4 @@ https://x.com/linusekenstam/status/2129146113840070883?a=1RSiWHPNkvZ5K7GXr04&s=4
 
 - [[nedo-neural-cloth-solver]]: also fast real-time deformable physics on one GPU
 - [[pixel-art-gaussian-splats]]: gaussian splats used for a look
+- [[gameable-splat-character]]: both gaussian-splat
