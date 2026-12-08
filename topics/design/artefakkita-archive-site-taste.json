@@ -1,0 +1,104 @@
+{
+ "title": "Artefak Kita — Living Archive of Indonesia’s Visual History",
+ "url": "https://www.artefakkita.com/",
+ "fonts": [
+  {
+   "v": "Inter Display",
+   "c": 1454
+  },
+  {
+   "v": "Eczar",
+   "c": 626
+  }
+ ],
+ "ink": [
+  {
+   "v": "#232226",
+   "c": 1951
+  },
+  {
+   "v": "#a6a6a6",
+   "c": 129
+  }
+ ],
+ "ground": [
+  {
+   "v": "#ffffff",
+   "c": 2706439
+  },
+  {
+   "v": "#f6f5f3",
+   "c": 2305205
+  }
+ ],
+ "borders": [
+  {
+   "v": "3px null",
+   "c": 1
+  }
+ ],
+ "radii": [
+  {
+   "v": "400px",
+   "c": 1
+  }
+ ],
+ "shadows": [],
+ "transitions": [
+  {
+   "v": "all 0.15s ease",
+   "c": 5
+  }
+ ],
+ "animations": [],
+ "type": {
+  "p": [
+   {
+    "v": "2px/2.8px 400",
+    "c": 1325
+   },
+   {
+    "v": "15px/21px 400",
+    "c": 129
+   },
+   {
+    "v": "34px/40.8px 400 ls -0.34px",
+    "c": 96
+   },
+   {
+    "v": "16px/19.2px 400",
+    "c": 73
+   }
+  ],
+  "span": [
+   {
+    "v": "128px/102.4px 400 ls -5.12px",
+    "c": 11
+   }
+  ],
+  "other": [
+   {
+    "v": "16px/16px 400",
+    "c": 36
+   },
+   {
+    "v": "16px/14.4px 400",
+    "c": 19
+   }
+  ],
+  "h3": [
+   {
+    "v": "18px/21.6px 400",
+    "c": 391
+   }
+  ]
+ },
+ "fontFaces": [
+  "Eczar 500 normal",
+  "Eczar 400 normal",
+  "Inter Display 400 normal",
+  "Inter 400 normal",
+  "Eczar Placeholder normal normal",
+  "Inter Display Placeholder normal normal"
+ ]
+}
