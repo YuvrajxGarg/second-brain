@@ -6,12 +6,14 @@
 // (capture, update_note, log_project); without it, it stays read-only.
 // Brain FS (api/_fs.js): ls / read_file / grep over the repo's files, every file as an MCP
 // resource (brain://<path>) and every skill as skill://<name>/SKILL.md (mountable with mcpfs).
+// read_site (api/_site.js, key only): sees a website through the Site Reader (tools/site-reader/).
 
 const W = require("./_write.js");
 const BR = require("./_brief.js");
 const FS = require("./_fs.js");
 const FSW = require("./_fswrite.js");
 const CC = require("./_concepts.js");
+const ST = require("./_site.js");
 
 const SITE = "https://vault.pxlvzn.in";
 const PROTOCOLS = ["2025-06-18", "2025-03-26", "2024-11-05"];
@@ -299,6 +301,10 @@ const fail = (t) => ({ content: [{ type: "text", text: t }], isError: true });
 
 async function callTool(name, a = {}, req) {
   if (FS.FS_TOOLS.some((t) => t.name === name)) return FS.callFsTool(name, a, req);
+  if (ST.SITE_TOOLS.some((t) => t.name === name)) {
+    if (W.access(req) !== "ok") return fail("read_site needs the capture key in the connector URL (https://vault.pxlvzn.in/mcp?key=...): it starts a browser on each call, so it isn't public.");
+    return ST.callSiteTool(name, a);
+  }
   if (FSW.FSW_TOOLS.some((t) => t.name === name)) {
     if (W.access(req) !== "ok") return fail("Writing needs the capture key in the connector URL (https://vault.pxlvzn.in/mcp?key=...). This connection is read-only.");
     return FSW.callFswTool(name, a, KINDS, STAGES, req);
@@ -462,10 +468,10 @@ async function handle(msg, req) {
         return ok({
           protocolVersion: PROTOCOLS.includes(params.protocolVersion) ? params.protocolVersion : PROTOCOLS[0],
           capabilities: { tools: { listChanged: false }, resources: { listChanged: false } },
-          serverInfo: { name: "yuvraj-second-brain", title: "Yuvraj's second brain", version: "1.6.0" },
+          serverInfo: { name: "yuvraj-second-brain", title: "Yuvraj's second brain", version: "1.7.0" },
           instructions:
             (W.access(req) === "ok"
-              ? FS_WRITE_RULES + "Writing is on. When he says save/add/remember this to my brain: search first (extend a match with update_note), then capture one note per item; project work goes to log_project. After a capture, follow its concept-page hint (refresh the page it joins when the note adds something new). Rules: the capture-to-brain skill, or fetch 'agents'. "
+              ? FS_WRITE_RULES + "Writing is on. When he says save/add/remember this to my brain: search first (extend a match with update_note), then capture one note per item; project work goes to log_project. After a capture, follow its concept-page hint (refresh the page it joins when the note adds something new). Rules: the capture-to-brain skill, or fetch 'agents'. Need to see a website you can't open (blocked, JS-only)? read_site returns screenshots and the measured design; extract-taste uses it with save_to. "
               : "") +
             SESSION_RULES +
             "Yuvraj's personal knowledge base and taste profile. Concept pages (get_concepts) are the map over many notes; search and fetch are the way to precise facts. Starting work on a project? get_briefing (project or about) gives the brief in one call. Otherwise call get_taste_profile first (curated summary, no evidence needed) to learn his visual taste, the games he likes and his preferred stack. Then pull only what the question needs: search for specific references and libraries, recall_ideas for his own ideas and to-dos, get_catalog('projects') for what he has already built. Every list is compact (id + one line); fetch an id only for notes you will actually use. Prefer what he has saved when suggesting designs, UI libraries, assets or tools.",
@@ -473,7 +479,7 @@ async function handle(msg, req) {
       case "ping":
         return ok({});
       case "tools/list":
-        return ok({ tools: W.access(req) === "ok" ? [...TOOLS, ...FS.FS_TOOLS, ...W.WRITE_TOOLS, ...FSW.FSW_TOOLS] : [...TOOLS, ...FS.FS_TOOLS] });
+        return ok({ tools: W.access(req) === "ok" ? [...TOOLS, ...FS.FS_TOOLS, ...W.WRITE_TOOLS, ...FSW.FSW_TOOLS, ...ST.SITE_TOOLS] : [...TOOLS, ...FS.FS_TOOLS] });
       case "tools/call": {
         const r = await callTool(params.name, params.arguments || {}, req);
         return r ? ok(r) : err(-32602, `Unknown tool: ${params.name}`);
@@ -517,7 +523,7 @@ module.exports = async function handler(req, res) {
     return res.status(405).json({
       name: "Yuvraj's second brain MCP server",
       usage: `Add ${SITE}/mcp as a remote MCP server (Streamable HTTP, no auth). Tools: ${[...TOOLS, ...FS.FS_TOOLS].map((t) => t.name).join(", ")}. Resources: every file as brain://<path>, skills as skill://<name>/SKILL.md.`,
-      writing: { ok: "on (capture, file_answer, update_note, log_project, log_playtest, start_project, write_file, append_file, move_file, delete_file)", bad: "wrong key", none: "off (read-only; add ?key=<CAPTURE_KEY> to write)" }[W.access(req)],
+      writing: { ok: "on (capture, file_answer, update_note, log_project, log_playtest, start_project, write_file, append_file, move_file, delete_file, read_site)", bad: "wrong key", none: "off (read-only; add ?key=<CAPTURE_KEY> to write)" }[W.access(req)],
     });
   }
   if (req.method !== "POST") return res.status(405).end();

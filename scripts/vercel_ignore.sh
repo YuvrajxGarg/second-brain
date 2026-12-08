@@ -24,7 +24,7 @@ OTHER=$(git diff --name-only "$PREV" HEAD -- . \
   ':(exclude)topics' ':(exclude)inbox' ':(exclude)suggestions' ':(exclude)concepts' \
   ':(exclude)catalog' ':(exclude,glob)*.md' ':(exclude)llms.txt' ':(exclude)llms-full.txt' \
   ':(exclude,glob)projects/.sync/*.health.json' \
-  ':(exclude,glob)projects/**/*.md' ':(exclude).archive' ':(exclude)setup-site')
+  ':(exclude,glob)projects/**/*.md' ':(exclude).archive' ':(exclude)setup-site' ':(exclude)tools/site-reader')
 # Brain FS writes (api/_fswrite.js) to project docs wait for the batch, except the files
 # briefings read (project.md, log.md, playtests.md, todo.md), which deploy right away.
 LIVE=$(git diff --name-only "$PREV" HEAD -- ':(glob)projects/*/project.md' ':(glob)projects/*/log.md' ':(glob)projects/*/playtests.md' ':(glob)projects/*/todo.md')

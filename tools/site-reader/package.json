@@ -1,0 +1,11 @@
+{
+  "name": "site-reader",
+  "private": true,
+  "type": "module",
+  "description": "Opens one web page in headless Chromium on Vercel: screenshots, design digest, hover states, rendered HTML. Used by the brain MCP read_site tool.",
+  "engines": { "node": "22.x" },
+  "dependencies": {
+    "@sparticuz/chromium": "158.0.1",
+    "playwright-core": "1.65.2"
+  }
+}

@@ -72,6 +72,8 @@ tools/mistakes-to-checks/  the skill that turns repeat agent mistakes into check
 tools/extract-taste/   the skill: a visual ref -> `## Taste` section on its note + a canvas board
 scripts/taste_canvas.py note <slug> | profile | all: taste boards in canvases/ (Pillow for palettes)
 scripts/taste_measure.mjs <url> <out>: screenshots + measured fonts/colours/radii/motion of a site
+tools/site-reader/     Site Reader: own Vercel project that opens any site in Chromium (screenshots + design digest); MCP read_site
+api/_site.js           the MCP read_site tool (key only): calls the Site Reader, save_to commits the screenshots
 tools/capture-to-brain/    the skill that files notes from ANY chat (MCP capture / GitHub / shell)
 tools/inbox-sort/       steps for the twice-daily Inbox sort scheduled task
 tools/quick-capture/    browser extension that drops captures into inbox/
@@ -528,7 +530,7 @@ deploy, so they lag by the same batch.
 - MCP server: `api/mcp.js`, a dependency-free Streamable HTTP server at
   `https://vault.pxlvzn.in/mcp` (tools: get_taste_profile, search, fetch,
   list_notes, get_catalog, recall_ideas, get_checks, get_concepts; plus capture, file_answer,
-  update_note, log_project, start_project with `?key=`, see "Capture from any chat"; get_briefing, see
+  update_note, log_project, start_project, read_site with `?key=`, see "Capture from any chat"; get_briefing, see
   "Using what's saved"). It reads `/data/brain.json`, which
   `scripts/build_graph.mjs` writes on every deploy, so new notes show up on their own.
 - **Brain FS** (Yuvraj's ask 2026-12-08, idea from openai/mcpfs): `api/_fs.js` adds
@@ -559,6 +561,15 @@ deploy, so they lag by the same batch.
   one-line `[brain rules]` reminder (`NUDGE`), since many clients hide server instructions. The same rules
   as paste-in snippets for claude.ai projects, CLAUDE.md and other agents:
   `tools/session-rules/README.md`. Keep the three in step.
+- **Seeing websites** (Yuvraj's ask 2026-12-08: "why can't you see a website"): cloud sessions
+  can't open most sites (egress allowlist), so the brain has a **Site Reader**
+  (`tools/site-reader/`, own Vercel project `site-reader`, git-linked, root that folder, key
+  `SITE_READER_KEY`). MCP `read_site` (`api/_site.js`, listed with `?key=`) returns desktop,
+  phone and full-page screenshots as images plus the measured design digest and hover states;
+  `save_to: topics/<topic>/<slug>-taste` commits the screenshots so a shell can `git pull`.
+  `scripts/taste_measure.mjs` shares its measuring code (`tools/site-reader/lib/read.js`) and
+  exits 3 when blocked, which tells extract-taste to use `read_site`. One page per call,
+  robots.txt respected, bot checks reported as BLOCKED and never worked around.
 - MCP outputs stay lean (Yuvraj's ask 2026-11-26, a chat spent ~12% of its tokens on
   one taste read): `get_taste_profile` returns only the curated part of TASTE.md unless
   `evidence` is passed, `get_catalog` is one line per note unless `detail: "full"`, lists

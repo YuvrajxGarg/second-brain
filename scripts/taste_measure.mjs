@@ -1,71 +1,65 @@
 #!/usr/bin/env node
 // Measures a website's design language for the extract-taste skill (tools/extract-taste/).
-// Opens the page in Chromium (Playwright), takes a desktop and a phone screenshot, and
-// prints a JSON digest of what's actually used: fonts, type sizes by element, colours
-// (text, backgrounds, borders) by how much of the page they cover, radii, shadows,
-// transitions and animations. Values, not guesses, so the Taste section can be exact.
+// Opens the page in Chromium, takes desktop, phone and full-page screenshots, and prints a
+// JSON digest of what's actually used: fonts, type sizes by element, colours (text,
+// backgrounds, borders) by how much of the page they cover, gradients, radii, shadows,
+// transitions, animations, CSS variables and hover states. Values, not guesses.
+// The measuring code is shared with the Site Reader (tools/site-reader/lib/read.js).
 //
-//   node scripts/taste_measure.mjs <url> <out-prefix>
+//   node scripts/taste_measure.mjs <url> <out-prefix> [--remote]
 //   e.g. node scripts/taste_measure.mjs https://example.com topics/design/example-site-taste
-//        -> example-site-taste.png (1440 wide), example-site-taste-phone.png, JSON on stdout
+//        -> example-site-taste.png (1440 wide), -phone.png, -full.png, JSON on stdout
 //
-// Needs Playwright with a Chromium (`npm i -g playwright && npx playwright install chromium`
-// on a Mac/PC; cloud sessions have it). Without it, read the values by eye from screenshots.
+// Local first (Playwright: `npm i -g playwright && npx playwright install chromium` on a
+// Mac/PC; cloud sessions have it). If the site can't be opened from here (cloud sessions
+// sit behind an allowlist), it asks the Site Reader on Vercel when SITE_READER_URL and
+// SITE_READER_KEY are set (--remote forces that). Otherwise exit 3: call the brain MCP tool
+// `read_site` with url and save_to=<out-prefix> (it commits the screenshots), then git pull.
 import { createRequire } from "node:module";
+import { writeFileSync } from "node:fs";
+import { readPage } from "../tools/site-reader/lib/read.js";
 const require = createRequire(import.meta.url);
-let chromium;
-try { ({ chromium } = require("playwright")); } catch {
-  console.error("playwright not found: install it, or measure by eye from a screenshot"); process.exit(2);
-}
-const [url, out] = process.argv.slice(2);
-if (!url || !out) { console.error("usage: node scripts/taste_measure.mjs <url> <out-prefix>"); process.exit(1); }
 
-const browser = await chromium.launch();
-try {
-  const page = await browser.newPage({ viewport: { width: 1440, height: 900 } });
-  await page.goto(url, { waitUntil: "networkidle", timeout: 45000 }).catch(() => page.waitForTimeout(3000));
-  await page.waitForTimeout(1500);
-  if (!/^https?:/.test(page.url())) { console.error(`could not open ${url} (blocked or offline): screenshot it by hand instead`); process.exitCode = 3; throw new Error("unreachable"); }
-  await page.screenshot({ path: `${out}.png` });
-  const digest = await page.evaluate(() => {
-    const tally = (m, k, w = 1) => { if (k && k !== "none" && k !== "normal") m.set(k, (m.get(k) || 0) + w); };
-    const top = (m, n = 10) => [...m].sort((a, b) => b[1] - a[1]).slice(0, n).map(([v, c]) => ({ v, c: Math.round(c) }));
-    const hex = (c) => {
-      const m = /rgba?\(([\d.]+),\s*([\d.]+),\s*([\d.]+)(?:,\s*([\d.]+))?/.exec(c || "");
-      if (!m || (m[4] !== undefined && +m[4] < 0.05)) return null;
-      return "#" + [m[1], m[2], m[3]].map((x) => (+x | 0).toString(16).padStart(2, "0")).join("") + (m[4] !== undefined && +m[4] < 1 ? ` @${(+m[4]).toFixed(2)}` : "");
-    };
-    const fonts = new Map(), ink = new Map(), ground = new Map(), border = new Map(), radii = new Map(),
-      shadows = new Map(), trans = new Map(), anims = new Map();
-    const type = {};
-    const vis = (el, r) => r.width > 2 && r.height > 2 && r.bottom > 0 && r.top < innerHeight * 3;
-    for (const el of document.querySelectorAll("body *")) {
-      const r = el.getBoundingClientRect(); if (!vis(el, r)) continue;
-      const s = getComputedStyle(el); const area = Math.min(r.width * r.height, innerWidth * innerHeight);
-      const hasText = [...el.childNodes].some((n) => n.nodeType === 3 && n.textContent.trim());
-      if (hasText) {
-        const len = el.textContent.trim().length;
-        tally(fonts, s.fontFamily.split(",")[0].replace(/["']/g, "").trim(), len);
-        tally(ink, hex(s.color), len);
-        const tag = /^H[1-6]$|^P$|^A$|^BUTTON$|^LI$|^LABEL$|^SPAN$/.test(el.tagName) ? el.tagName.toLowerCase() : "other";
-        const key = `${s.fontSize}/${s.lineHeight} ${s.fontWeight} ${s.letterSpacing !== "normal" ? "ls " + s.letterSpacing : ""}${s.textTransform !== "none" ? " " + s.textTransform : ""}`.trim();
-        (type[tag] ||= new Map()); tally(type[tag], key, len);
-      }
-      tally(ground, hex(s.backgroundColor), area);
-      if (s.borderTopWidth !== "0px") tally(border, `${s.borderTopWidth} ${hex(s.borderTopColor)}`, 1);
-      if (s.borderRadius !== "0px") tally(radii, s.borderRadius, 1);
-      if (s.boxShadow !== "none") tally(shadows, s.boxShadow, 1);
-      if (s.transitionDuration !== "0s") tally(trans, `${s.transitionProperty} ${s.transitionDuration} ${s.transitionTimingFunction}`, 1);
-      if (s.animationName !== "none") tally(anims, `${s.animationName} ${s.animationDuration} ${s.animationTimingFunction} ${s.animationIterationCount}`, 1);
-    }
-    const out = { title: document.title, url: location.href, fonts: top(fonts, 6), ink: top(ink, 8), ground: top(ground, 8),
-      borders: top(border, 5), radii: top(radii, 6), shadows: top(shadows, 4), transitions: top(trans, 6), animations: top(anims, 6), type: {} };
-    for (const [t, m] of Object.entries(type)) out.type[t] = top(m, 4);
-    out.fontFaces = [...document.fonts].filter((f) => f.status === "loaded").map((f) => `${f.family} ${f.weight} ${f.style}`).slice(0, 12);
-    return out;
-  });
-  await page.setViewportSize({ width: 390, height: 844 });
-  await page.waitForTimeout(800);
-  await page.screenshot({ path: `${out}-phone.png` });
-  console.log(JSON.stringify(digest, null, 1));
-} catch (e) { if (e.message !== "unreachable") throw e; } finally { await browser.close(); }
+const args = process.argv.slice(2);
+const remoteOnly = args.includes("--remote");
+const [url, out] = args.filter((a) => !a.startsWith("--"));
+if (!url || !out) { console.error("usage: node scripts/taste_measure.mjs <url> <out-prefix> [--remote]"); process.exit(1); }
+
+const print = (digest, hover, files, via) => console.log(JSON.stringify({ via, files, ...digest, hover }, null, 1));
+
+async function local() {
+  let chromium;
+  try { ({ chromium } = require("playwright")); } catch { console.error("playwright not found locally"); return false; }
+  const browser = await chromium.launch();
+  try {
+    const page = await browser.newPage();
+    const r = await readPage(page, url, { shot: "png", html: false, deadline: Date.now() + 90000 });
+    if (r.error || r.blocked || !r.digest) { console.error(`local: ${r.error || r.blocked || "nothing rendered"} (${url})`); return false; }
+    const files = [];
+    for (const [k, buf] of Object.entries(r.shots)) if (buf) { const f = `${out}${k === "desktop" ? "" : "-" + k}.png`; writeFileSync(f, buf); files.push(f); }
+    for (const n of r.notes) console.error(n);
+    print(r.digest, r.hover, files, "local");
+    return true;
+  } catch (e) { console.error(`local: ${e.message.split("\n")[0]}`); return false; }
+  finally { await browser.close(); }
+}
+
+async function remote() {
+  const base = process.env.SITE_READER_URL, key = process.env.SITE_READER_KEY;
+  if (!base || !key) return false;
+  try {
+    const r = await fetch(`${base.replace(/\/$/, "")}/api/read?format=png&html=0&url=${encodeURIComponent(url)}`, { headers: { "x-key": key }, signal: AbortSignal.timeout(70000) });
+    const j = await r.json();
+    if (!r.ok || j.blocked || !j.digest) { console.error(`site reader: ${j.error || j.blocked || r.status}`); return false; }
+    const files = [];
+    for (const [k, s] of Object.entries(j.shots || {})) { const f = `${out}${k === "desktop" ? "" : "-" + k}.png`; writeFileSync(f, Buffer.from(s.data, "base64")); files.push(f); }
+    for (const n of j.notes || []) console.error(n);
+    print(j.digest, j.hover, files, "site-reader");
+    return true;
+  } catch (e) { console.error(`site reader: ${e.message}`); return false; }
+}
+
+if ((!remoteOnly && (await local())) || (await remote())) process.exit(0);
+console.error(`could not open ${url} from here. Use the brain MCP tool read_site (url, save_to: "${out}") ` +
+  `and git pull, or set SITE_READER_URL + SITE_READER_KEY, or ask for a screenshot.`);
+process.exit(3);

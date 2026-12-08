@@ -22,10 +22,16 @@ Worked example: `topics/design/ayush-soni-visual-design-post.md` and its board.
   Instagram through Social Reader). A saved note: `grep -ril` for it and use that note.
 - Get pictures of it next to the note (`topics/<topic>/<slug>-taste.png` and so on), embedded
   in `## Summary` with a line saying what's in them:
-  - **Website:** `node scripts/taste_measure.mjs <url> topics/<topic>/<slug>-taste` (desktop and
-    phone screenshots, JSON digest of fonts, type sizes per element, colours by coverage,
-    radii, shadows, transitions). Exit 3 = the site couldn't be opened from here: ask him for
-    a screenshot, or work from what's saved.
+  - **Website:** `node scripts/taste_measure.mjs <url> topics/<topic>/<slug>-taste` (desktop,
+    phone and full-page screenshots, JSON digest of fonts, type sizes per element, colours by
+    coverage, CSS variables, radii, shadows, transitions, hover states). It tries Playwright
+    here first, then the Site Reader if `SITE_READER_URL`/`SITE_READER_KEY` are set.
+    **Exit 3 = this machine can't open the site** (normal in cloud sessions): call the brain
+    MCP tool `read_site` with `url` and `save_to: "topics/<topic>/<slug>-taste"`. It opens the
+    page on the brain's server, shows you the screenshots, returns the same digest, and
+    commits `<slug>-taste.jpg`, `-phone.jpg`, `-full.jpg` to main: `git pull --rebase` and
+    embed them. With no shell at all, `read_site` alone is enough (screenshots + digest).
+    Only if it says BLOCKED (bot check, robots.txt) ask him for a screenshot.
   - **X / Instagram post or video:** the photos and frames Social Reader returns.
   - **Video file:** `ffmpeg -i in.mp4 -vf fps=1/2 -frames:v 6 frame-%02d.jpg`, keep the 1 or 2 best.
   - **Image:** the image itself.
