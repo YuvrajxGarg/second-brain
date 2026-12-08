@@ -61,6 +61,11 @@
       <button class="dock-h" type="button" aria-expanded="true" title="Filter by kind, tag and date (F)"><span class="caret"></span>FILTER<span class="dock-n" id="refine-n"></span><kbd>F</kbd></button>
       <div class="dock-body"><div id="refine" class="refine"></div></div>
     </section>
+    <div class="side-cap">LAYOUT<span>how notes sit and scale</span></div>
+    <div class="side-tools">
+      <button id="b-cluster" class="side-btn" type="button" title="Cluster by topic: notes gather on topic islands (G)"><span class="mark"></span><span class="lbl">CLUSTER</span><kbd>G</kbd></button>
+      <button id="b-size" class="side-btn on" type="button" title="Size by importance: links and activity make nodes bigger (Z)"><span class="mark"></span><span class="lbl">SIZE</span><kbd>Z</kbd></button>
+    </div>
     <div class="side-cap">DISPLAY<span>how the graph looks</span></div>
     <div class="side-tools">
       <button id="b-labels" class="side-btn on" type="button" title="Labels (L)"><span class="mark"></span><span class="lbl">LABELS</span><kbd>L</kbd></button>
@@ -86,10 +91,6 @@
     <div class="coords" id="coords">X 000.00 · Y 000.00 · Z 1.00</div>
     <div class="controls dock" data-dock="controls">
       <div class="dock-body controls-row">
-        <div class="cg"><span class="cg-k">LAYOUT</span><div class="cg-b">
-          <button id="b-cluster" title="Cluster by topic: notes gather on topic islands (G)">CLUSTER<kbd>G</kbd></button>
-          <button id="b-size" class="on" title="Size by importance: links and activity make nodes bigger (Z)">SIZE<kbd>Z</kbd></button>
-        </div></div>
         <div class="cg"><span class="cg-k">EXPLORE</span><div class="cg-b">
           <button id="b-random" title="Open a random note (N)">RANDOM<kbd>N</kbd></button>
           <button id="b-tour" title="Tour: hop between random notes (P)">TOUR<kbd>P</kbd></button>
