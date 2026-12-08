@@ -586,7 +586,9 @@ Menus (Yuvraj's ask 2026-12-08: "too scattered, no proper navigation"): the **le
 the graph (never shift or offset the graph for it; `fit()` centres on the full width). It holds
 brand + search, then captioned groups: LENS (TOPICS T / SHOW / FILTER F, an accordion,
 `data-acc="lens"`), LAYOUT (CLUSTER G, SIZE Z), DISPLAY (LABELS L, SIGNALS S, QUALITY Q,
-SOUND M), TOOLS (LINK DOCTOR D, INBOX, CUSTOMISE C, EDIT E), and a footer (ME ↗, SHORTCUTS ?,
+SOUND M), TOOLS (LINK DOCTOR D, INBOX, CUSTOMISE C, EDIT E), BRAIN (links into the FILES and
+CONCEPTS views: CONCEPTS, LOG, HEALTH, LINT, DIGEST, IDEAS, ANSWERS, RULES, ALL FILES, with counts
+and a yellow mark when something needs a look, from `graph.json` `brainStatus`), and a footer (ME ↗, SHORTCUTS ?,
 HIDE H). The tab on its edge or `[` slides it away (`ui.collapsed.side`; `/` reopens it to
 search; closed by default on phones). The **bottom bar** (folds to its ◂ button) has EXPLORE
 (RANDOM N, TOUR P) · CAMERA (RESET R). A new control goes in the group it belongs to, with a
@@ -640,6 +642,17 @@ from the GRAPH / BOARD / TIMELINE tabs at the top (`site/views.js` + `views.css`
   left, the page on the right with every `[[slug]]` as a link to the note in the graph and
   the member notes as cards (new since the last synthesis marked NEW). Deep link
   `concepts.html#<slug>`. Data: `site/data/concepts.json` from `build_graph.mjs`.
+
+- `site/files.html` (Yuvraj's ask 2026-12-08: "all features we added should be viewable"): the
+  brain as folders, read-only. Home = an overview of everything kept as files (log, daily ideas,
+  digest, saved answers, health report, wiki lint, Link Doctor, TASTE/ME refresh status, concepts,
+  project folders, catalogs, session rules, AGENTS.md, CHECKS, skills, HANDOFF, CLAUDE.md), a tree
+  of every Brain FS file with a filter that also greps text, and a markdown reader (`[[slug]]` ->
+  graph, relative links stay in the view). `#log` = LOG.md newest first with event chips, `#answers`
+  = kind answer notes, `#<path>` a file, `#<folder>/` a folder (project folders list AGENTS.md
+  first; Board project cards and the note panel's FOLDER open them here). Data: `data/files.json`
+  + `graph.json` `brainStatus` (`brainStatus()` in `build_graph.mjs`). A new generated report or
+  log goes in `brainStatus` and gets a card on the home and, if he'd check it often, a BRAIN link.
 
 New views go in the `VIEWS` list in `site/views.js` and the nav in `site/index.html`.
 `build_graph.mjs` copies `canvases/` and `views/` to `site/data/canvases.json` and `views.json`.

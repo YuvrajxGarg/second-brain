@@ -455,6 +455,19 @@ body.flash::after { content: ""; position: fixed; inset: 0; z-index: 30; backgro
 .side-btn .mark { width: 5px; height: 5px; margin: 0 1.5px; flex: none; background: rgba(242, 242, 242, 0.22); transition: background 0.2s, box-shadow 0.2s; }
 .side-btn.on { color: var(--fg); }
 .side-btn.on .mark, .side-btn:hover .mark { background: var(--accent); box-shadow: 0 0 6px var(--accent); }
+.side-links { display: grid; grid-template-columns: 1fr 1fr; border-top: 1px solid var(--line); }
+.side-links a {
+  display: flex; align-items: center; gap: 7px; padding: 8px 10px 8px 24px; font-size: 9.5px; letter-spacing: 0.16em; color: var(--dim);
+  text-decoration: none; border-top: 1px solid var(--line); transition: color 0.2s, background 0.2s; white-space: nowrap; min-width: 0;
+}
+.side-links a:nth-child(-n + 2) { border-top: 0; }
+.side-links a:nth-child(2n) { border-left: 1px solid var(--line); padding-left: 12px; }
+.side-links a.wide { grid-column: 1 / -1; border-left: 0; padding-left: 24px; }
+.side-links a:hover { color: var(--fg); background: rgba(255, 255, 255, 0.03); }
+.side-links .mark { width: 5px; height: 5px; flex: none; background: rgba(242, 242, 242, 0.22); transition: background 0.2s, box-shadow 0.2s; }
+.side-links a:hover .mark { background: var(--accent); box-shadow: 0 0 6px var(--accent); }
+.side-links a.warn .mark { background: #ffe14d; box-shadow: 0 0 6px #ffe14d; }
+.side-links .dock-n { margin-left: auto; }
 .side-foot {
   display: flex; align-items: center; gap: 14px; margin-top: auto; padding: 12px 20px 14px 24px; border-top: 1px solid var(--line);
   font-size: 9px; letter-spacing: 0.18em;

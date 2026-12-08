@@ -281,6 +281,41 @@ const concepts = fs.existsSync(conceptDir)
   ? fs.readdirSync(conceptDir).filter((f) => f.endsWith(".md") && f.toUpperCase() !== "README.MD").sort()
       .map((f) => CONCEPTS.parseConcept(f.slice(0, -3), fs.readFileSync(path.join(conceptDir, f), "utf8")))
   : [];
+// Brain status (site/files.html home + the sidebar's BRAIN group): the generated
+// reports, logs and refresh dates that live as files, summed up so the site can show them.
+function brainStatus() {
+  const read = (f) => { try { return fs.readFileSync(path.join(ROOT, f), "utf8"); } catch { return ""; } };
+  const latest = (dir) => {
+    const d = path.join(ROOT, dir);
+    const l = fs.existsSync(d) ? fs.readdirSync(d).filter((f) => /^\d{4}-\d\d-\d\d\.md$/.test(f)).sort() : [];
+    return l.length ? `${dir}/${l[l.length - 1]}` : null;
+  };
+  const log = read("LOG.md");
+  const logHeads = [...log.matchAll(/^## \[(\d{4}-\d\d-\d\d) [\d:]+\] (\w+)/gm)];
+  const health = read("health/latest.md");
+  const needs = (/## Needs a look\n+([\s\S]*?)(\n## |$)/.exec(health) || [])[1] || "";
+  const lint = read("health/lint.md");
+  const lintLine = (/^(\d+) contradictions? · .*$/m.exec(lint) || [])[0] || "";
+  const digest = latest("digests");
+  const ideas = latest("suggestions");
+  const ideasText = ideas ? read(ideas) : "";
+  const curated = ["TASTE.md", "ME.md"].map((f) => {
+    const last = (/_Last curated:\s*(\d{4}-\d\d-\d\d)/.exec(read(f)) || [])[1] || null;
+    const since = notes.filter((n) => n.path.startsWith("topics/") && (!last || n.added > last)).length;
+    return { file: f, last, since, due: since >= 15 };
+  });
+  return {
+    log: { entries: logHeads.length, last: logHeads.length ? logHeads[logHeads.length - 1][1] : null },
+    health: { date: (/Generated (\d{4}-\d\d-\d\d)/.exec(health) || [])[1] || null, needs: (needs.match(/^- /gm) || []).length },
+    lint: { date: (/Generated (\d{4}-\d\d-\d\d)/.exec(lint) || [])[1] || null, summary: lintLine, findings: lintLine.split("·").reduce((a, p) => a + (parseInt(p, 10) || 0), 0) },
+    digest: digest ? { path: digest, date: path.basename(digest, ".md") } : null,
+    ideas: ideas ? { path: ideas, date: path.basename(ideas, ".md"), count: ideasText.split(/^## \d+\./m).length - 1 } : null,
+    answers: notes.filter((n) => n.kind === "answer").length,
+    concepts: concepts.length,
+    projects: projectFiles.filter((f) => path.basename(f) === "AGENTS.md").length,
+    curated,
+  };
+}
 const graph = {
   generated: new Date().toISOString(),
   commit: sha(),
@@ -291,6 +326,7 @@ const graph = {
   categories,
   topicColors,
   concepts: concepts.map(({ slug, title, about, members, synthesized }) => ({ slug, title, about, members, synthesized })),
+  brainStatus: brainStatus(),
   nodes,
   links,
 };

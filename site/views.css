@@ -78,3 +78,4 @@ html.view, html.view body { overflow: auto; height: auto; min-height: 100%; }
 .pal li .k { margin-left: auto; font-size: 9.5px; letter-spacing: 0.16em; color: var(--dim); flex-shrink: 0; }
 .pal li.none { color: var(--dim); font-size: 11px; cursor: default; }
 .pal-f { border-top: 1px solid var(--line); font-size: 9.5px; letter-spacing: 0.16em; color: var(--faint); padding: 8px 16px; }
+.card-p[data-folder] { cursor: pointer; } .card-p[data-folder]:hover { color: var(--fg); }

@@ -15,7 +15,7 @@
 
   const VIEWS = [
     ["graph", "GRAPH", "./"], ["board", "BOARD", "board.html"], ["timeline", "TIMELINE", "timeline.html"],
-    ["canvas", "CANVAS", "canvas.html"], ["gallery", "GALLERY", "gallery.html"], ["concepts", "CONCEPTS", "concepts.html"], ["search", "SEARCH", "search.html"],
+    ["canvas", "CANVAS", "canvas.html"], ["gallery", "GALLERY", "gallery.html"], ["concepts", "CONCEPTS", "concepts.html"], ["files", "FILES", "files.html"], ["search", "SEARCH", "search.html"],
   ];
   // Offline copy (sw.js): add the site to the iPhone home screen and it opens without internet.
   if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
@@ -132,6 +132,9 @@
       { k: "VIEW", t: "Ideas board", href: "board.html#ideas" }, { k: "VIEW", t: "Projects board", href: "board.html#projects" },
       { k: "VIEW", t: "Reading board", href: "board.html#reading" }, { k: "VIEW", t: "Me: stats and personality", href: "me.html" },
       { k: "ACTION", t: "Link Doctor: review links", href: "./#/doctor" },
+      { k: "VIEW", t: "Brain log", href: "files.html#log" }, { k: "VIEW", t: "Health report", href: "files.html#health/latest.md" },
+      { k: "VIEW", t: "Wiki lint", href: "files.html#health/lint.md" }, { k: "VIEW", t: "Saved answers", href: "files.html#answers" },
+      { k: "VIEW", t: "Session rules", href: "files.html#tools/session-rules/README.md" }, { k: "VIEW", t: "Project folders", href: "files.html#projects/" },
       { k: "ACTION", t: "Random note", run: () => (location.href = "./#/n/" + encodeURIComponent(rnd(notesL).slug)) },
       { k: "ACTION", t: "Resurface something unread", run: () => (location.href = "./#/n/" + encodeURIComponent(rnd(unread).slug)) },
       ...cv.map((b) => ({ k: "CANVAS", t: b.id.replace(/-/g, " "), href: "canvas.html#" + b.id })),

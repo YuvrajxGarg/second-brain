@@ -2,6 +2,28 @@
 (() => {
   "use strict";
 
+  // BRAIN group in the sidebar: counts and "needs a look" marks from graph.brainStatus
+  // (build_graph.mjs), links into files.html / concepts.html.
+  function brainLinks(st) {
+    if (!st) return;
+    const set = (k, v, warn) => {
+      const el = document.querySelector(`#brain-links [data-bs="${k}"]`);
+      if (el) el.textContent = v ?? "";
+      if (el && warn) el.parentElement.classList.add("warn");
+    };
+    set("concepts", st.concepts || "");
+    set("log", st.log?.entries || "");
+    set("health", st.health?.needs || "", st.health?.needs > 0);
+    set("lint", st.lint?.findings || "");
+    set("ideas", st.ideas?.count || "");
+    set("answers", st.answers || "");
+    for (const [k, v] of [["digest", st.digest], ["ideas", st.ideas]]) {
+      const a = document.querySelector(`#brain-links [data-bs-href="${k}"]`);
+      if (a && v?.path) a.href = "files.html#" + v.path;
+    }
+    if ((st.curated || []).some((c) => c.due)) set("files", "DUE", true);
+  }
+
   // ---------- constants ----------
   const PALETTE = {
     gamedev: "#39ff6a", design: "#ff4fd8", ai: "#4d6bff", tech: "#ff6a1a",
@@ -923,6 +945,7 @@
     $("b-doctor").addEventListener("click", openDoctor);
     syncToggles();
     if (graph.linkHealth != null) $("doctor-n").textContent = graph.linkHealth;
+    brainLinks(graph.brainStatus);
     $("b-random").addEventListener("click", randomNote);
     $("b-tour").addEventListener("click", () => toggleTour());
     $("b-sound").addEventListener("click", () => { look.sound = !look.sound; saveLook(); syncSoundBtn(); if (look.sound) { sfx.unlock(); sfx.play("toggle", true); } });
@@ -1281,7 +1304,7 @@
         ${n.status ? `<dt>STATUS</dt><dd>${esc(n.status)}</dd>` : ""}
         ${n.source ? `<dt>SOURCE</dt><dd><a href="${esc(n.source)}" target="_blank" rel="noopener">${esc(host)} ↗</a></dd>` : ""}
         <dt>FILE</dt><dd><a href="${esc(graph.repo)}/blob/main/${esc(n.path)}" target="_blank" rel="noopener">${esc(n.path)}</a></dd>
-        ${n.project ? `<dt>FOLDER</dt><dd class="wrap"><a href="${esc(graph.repo)}/tree/main/${esc(n.project.dir)}" target="_blank" rel="noopener">${esc(n.project.dir)}/</a>${
+        ${n.project ? `<dt>FOLDER</dt><dd class="wrap"><a href="files.html#${esc(n.project.dir)}/">${esc(n.project.dir)}/</a>${
           n.project.share !== "full" ? ` · <span class="dim">PRIVATE: docs stay in your vault</span>`
             : ["AGENTS.md", "log.md", "todo.md", "playtests.md", "checks.md", "context.md"].filter((d) => n.project.docs.includes(d))
                 .map((d) => ` · <a href="${esc(graph.repo)}/blob/main/${esc(n.project.dir)}/${d}" target="_blank" rel="noopener">${d.replace(/\.md$/, "").toUpperCase()}</a>`).join("")
