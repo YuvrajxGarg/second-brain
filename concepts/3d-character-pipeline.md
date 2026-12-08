@@ -49,7 +49,7 @@ to separate, refittable, sim-ready garments ([[terzi-photo-to-garments]],
 <!-- GENERATED:START (scripts/concepts.py rewrites this block) -->
 ## Notes in this concept
 
-_22 notes. Members: notes tagged #3d-character, #rigging, #cloth-sim._
+_23 notes. Members: notes tagged #3d-character, #rigging, #cloth-sim._
 
 ### Techniques and advice
 
@@ -66,6 +66,7 @@ _22 notes. Members: notes tagged #3d-character, #rigging, #cloth-sim._
 
 ### Tools
 
+- [[human-generator-blender-addon]] Human Generator addon: realistic custom humans in Blender in seconds instead of days
 - [[gameable-splat-character]] Gameable splat character: photoreal talking characters running in the browser, from a single image
 - [[smart-outfit-weights-addon]] Smart Outfit Weights: weight transfer for baggy outfits without the weights bleeding onto the other leg or arm
 - [[nedo-neural-cloth-solver]] NeDO physics solver: a tiny neural solver for cloth, soft bodies and fracture that runs in real time on a laptop or phone

@@ -24,3 +24,4 @@ https://x.com/hino_alex_/status/2128740703903916519?a=CRPa6vcU7qYthAM8sfY&s=46
 ## Notes
 - [[hollow-warden-blender-repos]]: more Blender rigging tools for characters
 - [[ac9-cloth-sim-agent]]: same clothed-character work, but simulation instead of weights
+- [[human-generator-blender-addon]]: both plugin, blender, 3d-character

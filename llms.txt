@@ -16,11 +16,11 @@ Read TASTE.md first for the gist, then the catalog for what you need. Live graph
 
 Synthesis pages that tie many notes together under one theme, with links to each note. Read one for the big picture; use search or the notes themselves for precise facts.
 
-- [3D character pipeline](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/concepts/3d-character-pipeline.md): getting from a concept image to a rigged, dressed, animated game character, mostly with AI and Blender (21 notes)
+- [3D character pipeline](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/concepts/3d-character-pipeline.md): getting from a concept image to a rigged, dressed, animated game character, mostly with AI and Blender (22 notes)
 - [Agent reliability](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/concepts/agent-reliability.md): what makes AI agents dependable, from code checks to model routing and shared config (13 notes)
 - [Agent UI](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/concepts/agent-ui.md): how to show agents at work, from status cards and toasts to boards, replays and workspaces (9 notes)
 - [AI video generation](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/concepts/ai-video-generation.md): making and fixing video with AI models, from prompting and relighting to upscaling and compositing (11 notes)
-- [Browser games](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/concepts/browser-games.md): small games that run in a browser tab, his own and the ones he saved as references (14 notes)
+- [Browser games](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/concepts/browser-games.md): small games that run in a browser tab, his own and the ones he saved as references (15 notes)
 
 ## Catalogs
 
@@ -38,6 +38,7 @@ Synthesis pages that tie many notes together under one theme, with links to each
 - [Tripo game-ready character](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/topics/gamedev/tripo-to-game-ready-character.md): `technique` · gamedev · a pro workflow from one concept image to a game-ready Unreal character, with Claude doing the retopology wrap
 - [SYSTMS-Pose face rig](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/topics/video-editing/systms-pose-comfyui-face-rig.md): `tool` · video-editing · drive any face in AI video from music, keyposes or procedural FX inside ComfyUI
 - [OmniVoice voice cloning](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/topics/ai/omnivoice-voice-cloning.md): `tool` · ai · record my voice once, then type the rest of a script for voiceovers
+- [Human Generator addon](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/topics/gamedev/human-generator-blender-addon.md): `tool` · gamedev · realistic custom humans in Blender in seconds instead of days
 - [Gameable splat character](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/topics/gamedev/gameable-splat-character.md): `tool` · gamedev · photoreal talking characters running in the browser, from a single image
 - [Clouds Against Humanity](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/topics/learning/clouds-against-humanity-wiki.md): `technique` · learning · a free step-by-step way to learn cloud fundamentals from zero
 - [Artefakkita archive site](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/topics/design/artefakkita-archive-site.md): `website-ref` · design · extract taste

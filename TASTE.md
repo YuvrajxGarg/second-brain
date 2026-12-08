@@ -122,7 +122,7 @@ _Last curated: 2026-12-08, from 186 notes (added quiet museum-catalogue sites, a
 
 ## Evidence (generated)
 
-_From 187 entries, 97 with style notes. Rebuilt on every filing._
+_From 188 entries, 97 with style notes. Rebuilt on every filing._
 
 ### What he saves, by kind
 
@@ -131,7 +131,7 @@ _From 187 entries, 97 with style notes. Rebuilt on every filing._
 - `style-ref`: 22
 - `website-ref`: 7
 - `game-ref`: 4
-- `tool`: 34
+- `tool`: 35
 - `technique`: 43
 - `advice`: 10
 - `idea`: 3
@@ -142,7 +142,7 @@ _From 187 entries, 97 with style notes. Rebuilt on every filing._
 
 ### Top tags
 
-#own-project (42), #agents (35), #inspiration (33), #to-try (32), #open-source (31), #claude (22), #ui (21), #reference (20), #visual-design (19), #desktop-app (17), #mcp (17), #3d-character (16), #blender (15), #browser-game (15), #vfx (13), #workflow (13), #pxlvzn (12), #video-generation (11), #claude-code (10), #revolio-labs (10)
+#own-project (42), #agents (35), #inspiration (33), #to-try (32), #open-source (31), #claude (22), #ui (21), #reference (20), #visual-design (19), #3d-character (17), #desktop-app (17), #mcp (17), #blender (16), #browser-game (15), #vfx (13), #workflow (13), #pxlvzn (12), #video-generation (11), #claude-code (10), #revolio-labs (10)
 
 ### Style notes and where they come from
 
@@ -484,6 +484,7 @@ _From 187 entries, 97 with style notes. Rebuilt on every filing._
 
 - [SYSTMS-Pose face rig](topics/video-editing/systms-pose-comfyui-face-rig.md) (`tool`): drive any face in AI video from music, keyposes or procedural FX inside ComfyUI
 - [OmniVoice voice cloning](topics/ai/omnivoice-voice-cloning.md) (`tool`): record my voice once, then type the rest of a script for voiceovers
+- [Human Generator addon](topics/gamedev/human-generator-blender-addon.md) (`tool`): realistic custom humans in Blender in seconds instead of days
 - [Gameable splat character](topics/gamedev/gameable-splat-character.md) (`tool`): photoreal talking characters running in the browser, from a single image
 - [Artefakkita archive site](topics/design/artefakkita-archive-site.md) (`website-ref`): extract taste
 - [Smart Outfit Weights](topics/gamedev/smart-outfit-weights-addon.md) (`tool`): weight transfer for baggy outfits without the weights bleeding onto the other leg or arm

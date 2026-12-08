@@ -1426,3 +1426,12 @@ Quick reads: `grep "^## \[" LOG.md | tail -20` (latest), `grep "] ingest |" LOG.
 - … 1 more files
 
 ## [2026-12-08 16:05] system | tools: site reader skips borders with no visible colour · b1ff7b0
+
+## [2026-12-08 16:21] ingest | add: Gameable splat character · a7244ad
+- M ME.md
+- M TASTE.md
+- M concepts/3d-character-pipeline.md
+- M concepts/browser-games.md
+- M topics/gamedev/deformable-gaussian-splats-sim.md
+- A topics/gamedev/gameable-splat-character.jpg
+- … 2 more files
