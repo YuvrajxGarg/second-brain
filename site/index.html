@@ -43,26 +43,34 @@
     <div class="stat"><span class="stat-k">LINKS</span><span class="stat-v" id="s-links">000</span></div>
   </aside>
 
-  <nav class="hud hud-bl" id="dock">
-    <section class="dock" data-dock="topics">
-      <button class="dock-h mono" type="button" aria-expanded="true" title="Collapse or expand (T)"><span class="caret"></span>TOPICS<span class="dock-n" id="topics-n"></span></button>
+  <nav class="hud hud-bl side mono" id="dock" aria-label="Graph menu">
+    <div class="side-cap">LENS<span>what's on the graph</span></div>
+    <section class="dock" data-dock="topics" data-acc="lens">
+      <button class="dock-h" type="button" aria-expanded="true" title="Topics: hide, solo, recolour (T)"><span class="caret"></span>TOPICS<span class="dock-n" id="topics-n"></span><kbd>T</kbd></button>
       <div class="dock-body">
         <ul id="legend" class="legend"></ul>
-        <div class="dock-foot mono"><button id="b-all" type="button" hidden>SHOW ALL</button><span class="hint">click hide · double-click solo</span></div>
+        <div class="dock-foot"><button id="b-all" type="button" hidden>SHOW ALL</button><span class="hint">click hide · double-click solo</span></div>
       </div>
     </section>
-    <section class="dock" data-dock="filters">
-      <button class="dock-h mono" type="button" aria-expanded="true" title="Collapse or expand"><span class="caret"></span>SHOW<span class="dock-n" id="filters-n"></span></button>
+    <section class="dock" data-dock="filters" data-acc="lens">
+      <button class="dock-h" type="button" aria-expanded="true" title="Show made by me, ideas or saved refs"><span class="caret"></span>SHOW<span class="dock-n" id="filters-n"></span></button>
       <div class="dock-body"><ul id="groups" class="legend"></ul></div>
     </section>
-    <section class="dock" data-dock="refine">
-      <button class="dock-h mono" type="button" aria-expanded="true" title="Filter by kind, tag and date (F)"><span class="caret"></span>FILTER<span class="dock-n" id="refine-n"></span></button>
-      <div class="dock-body"><div id="refine" class="refine mono"></div></div>
+    <section class="dock" data-dock="refine" data-acc="lens">
+      <button class="dock-h" type="button" aria-expanded="true" title="Filter by kind, tag and date (F)"><span class="caret"></span>FILTER<span class="dock-n" id="refine-n"></span><kbd>F</kbd></button>
+      <div class="dock-body"><div id="refine" class="refine"></div></div>
     </section>
-    <div class="dock-links">
-      <button id="b-studio" class="dock-h mono" type="button" title="Customise the graph (C)"><span class="mark"></span>CUSTOMISE</button>
-      <button id="b-doctor" class="dock-h mono" type="button" title="Link Doctor: review suggested and weak links (D)"><span class="mark"></span>LINK DOCTOR<span class="dock-n" id="doctor-n"></span></button>
-      <a class="dock-h mono" href="me.html" title="My stats and personality page"><span class="mark arrow">↗</span>ME</a>
+    <div class="side-cap">TOOLS<span>open a panel or change notes</span></div>
+    <div class="side-tools">
+      <button id="b-doctor" class="side-btn" type="button" title="Link Doctor: review suggested and weak links (D)"><span class="mark"></span><span class="lbl">LINK DOCTOR</span><span class="dock-n" id="doctor-n"></span><kbd>D</kbd></button>
+      <button id="b-sort" class="side-btn" type="button" title="Sort the inbox with Claude"><span class="mark"></span><span class="lbl">INBOX</span><span class="dock-n" id="sort-n"></span></button>
+      <button id="b-studio" class="side-btn" type="button" title="Customise the graph (C)"><span class="mark"></span><span class="lbl">CUSTOMISE</span><kbd>C</kbd></button>
+      <button id="b-edit" class="side-btn" type="button" title="Unlock edit mode (E)"><span class="mark"></span><span class="lbl">EDIT</span><kbd>E</kbd></button>
+    </div>
+    <div class="side-foot">
+      <a href="me.html" title="My stats and personality page">ME ↗</a>
+      <button id="b-help" type="button" title="Keyboard shortcuts (?)">SHORTCUTS <kbd>?</kbd></button>
+      <button id="b-hide" type="button" title="Hide all panels (H)">HIDE <kbd>H</kbd></button>
     </div>
   </nav>
 
@@ -70,18 +78,23 @@
     <div class="coords" id="coords">X 000.00 · Y 000.00 · Z 1.00</div>
     <div class="controls dock" data-dock="controls">
       <div class="dock-body controls-row">
-        <button id="b-cluster" title="Cluster by topic: notes gather on topic islands (G)">CLUSTER</button>
-        <button id="b-size" class="on" title="Size by importance: links and activity make nodes bigger (Z)">SIZE</button>
-        <button id="b-signals" class="on" title="Signals (S)">SIGNALS</button>
-        <button id="b-labels" class="on" title="Labels (L)">LABELS</button>
-        <button id="b-quality" title="Colour links by quality (Q)">QUALITY</button>
-        <button id="b-random" title="Open a random note (N)">RANDOM</button>
-        <button id="b-tour" title="Tour: hop between random notes (P)">TOUR</button>
-        <button id="b-sound" title="Sound effects (M)">SOUND</button>
-        <button id="b-reset" title="Reset view (R)">RESET</button>
-        <button id="b-edit" title="Unlock edit mode (E)">EDIT</button>
-        <button id="b-sort" title="Sort the inbox with Claude">INBOX</button>
-        <button id="b-help" title="Keyboard shortcuts (?)">?</button>
+        <div class="cg"><span class="cg-k">LAYOUT</span><div class="cg-b">
+          <button id="b-cluster" title="Cluster by topic: notes gather on topic islands (G)">CLUSTER<kbd>G</kbd></button>
+          <button id="b-size" class="on" title="Size by importance: links and activity make nodes bigger (Z)">SIZE<kbd>Z</kbd></button>
+        </div></div>
+        <div class="cg"><span class="cg-k">DISPLAY</span><div class="cg-b">
+          <button id="b-labels" class="on" title="Labels (L)">LABELS<kbd>L</kbd></button>
+          <button id="b-signals" class="on" title="Signals (S)">SIGNALS<kbd>S</kbd></button>
+          <button id="b-quality" title="Colour links by quality (Q)">QUALITY<kbd>Q</kbd></button>
+          <button id="b-sound" title="Sound effects (M)">SOUND<kbd>M</kbd></button>
+        </div></div>
+        <div class="cg"><span class="cg-k">EXPLORE</span><div class="cg-b">
+          <button id="b-random" title="Open a random note (N)">RANDOM<kbd>N</kbd></button>
+          <button id="b-tour" title="Tour: hop between random notes (P)">TOUR<kbd>P</kbd></button>
+        </div></div>
+        <div class="cg"><span class="cg-k">CAMERA</span><div class="cg-b">
+          <button id="b-reset" title="Reset view (R)">RESET<kbd>R</kbd></button>
+        </div></div>
       </div>
       <button class="dock-h ctrl-toggle" type="button" aria-expanded="true" title="Collapse or expand the controls"><span class="caret"></span></button>
     </div>

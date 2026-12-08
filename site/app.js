@@ -928,6 +928,7 @@
     $("b-sound").addEventListener("click", () => { look.sound = !look.sound; saveLook(); syncSoundBtn(); if (look.sound) { sfx.unlock(); sfx.play("toggle", true); } });
     $("b-help").addEventListener("click", showHelp);
     $("b-hud").addEventListener("click", () => toggleHud(true));
+    $("b-hide").addEventListener("click", () => toggleHud(false));
 
     addEventListener("keydown", (e) => {
       const typing = document.activeElement === q;
@@ -1192,10 +1193,12 @@
     if (!list.length) return;
     const b = bounds(list);
     const vp = viewport();
-    const padX = isMobile() ? 150 : 260, padY = isMobile() ? 220 : 200;
-    const k = clamp(Math.min((vp.w - padX) / Math.max(1, b.x1 - b.x0), (vp.h - padY) / Math.max(1, b.y1 - b.y0)), 0.15, 1.8);
+    // on desktop, frame the graph in the space right of the left sidebar
+    const side = !isMobile() && ui.hud ? Math.min(vp.w * 0.4, $("dock").getBoundingClientRect().right || 0) : 0;
+    const padX = isMobile() ? 150 : side ? 160 : 260, padY = isMobile() ? 220 : 200;
+    const k = clamp(Math.min((vp.w - side - padX) / Math.max(1, b.x1 - b.x0), (vp.h - padY) / Math.max(1, b.y1 - b.y0)), 0.15, 1.8);
     const cx = (b.x0 + b.x1) / 2, cy = (b.y0 + b.y1) / 2;
-    const t = d3.zoomIdentity.translate(vp.w / 2 - cx * k - (isMobile() ? 30 : 60), vp.oy + vp.h / 2 - cy * k + (isMobile() ? 20 : 0)).scale(k);
+    const t = d3.zoomIdentity.translate(side + (vp.w - side) / 2 - cx * k - (isMobile() ? 30 : side ? 0 : 60), vp.oy + vp.h / 2 - cy * k + (isMobile() ? 20 : 0)).scale(k);
     d3.select(canvas).transition().duration(duration).ease(d3.easeCubicInOut).call(zoom.transform, t);
   }
   function flyTo(n) {
@@ -1376,7 +1379,7 @@
   function syncEditButton() {
     const b = $("b-edit");
     b.classList.toggle("on", !!editor.pass);
-    b.textContent = editor.pass ? "EDITING" : "EDIT";
+    b.querySelector(".lbl").textContent = editor.pass ? "EDITING" : "EDIT";
     b.title = editor.pass ? "Edit mode is on. Click to lock (E)" : "Unlock edit mode (E)";
     const sel = selectedId && byId.get(selectedId);
     if (sel && panel.classList.contains("open") && !editor.node) openPanel(sel);
@@ -1634,10 +1637,10 @@
       const d = await r.json();
       inboxState.data = d;
       const n = d.unsorted ?? 0;
-      b.textContent = n ? `INBOX · ${n}` : "INBOX";
+      $("sort-n").textContent = n || "";
       b.classList.toggle("on", n > 0);
       b.title = n ? `${n} unsorted capture${n === 1 ? "" : "s"}${d.waiting?.length ? `, ${d.waiting.length} waiting on you` : ""}. Click to sort with Claude.` : "Inbox is empty";
-    } catch { b.textContent = "INBOX"; }
+    } catch { $("sort-n").textContent = ""; }
   }
 
   function openSort() {
@@ -2168,6 +2171,7 @@
     studio.classList.toggle("open", open);
     document.body.classList.toggle("studio-open", open);
     studio.setAttribute("aria-hidden", String(!open));
+    studioTab.classList.toggle("on", open);
     sfx.play(open ? "whoosh" : "close");
   }
   studioTab.addEventListener("click", () => toggleStudio());
@@ -2453,8 +2457,20 @@
       d.querySelector(".dock-h").setAttribute("aria-expanded", String(!c));
     });
   }
-  function toggleDock(name) { ui.collapsed[name] = !ui.collapsed[name]; saveUi(); syncDocks(); }
+  // LENS docks (topics / show / filter) are an accordion: opening one folds the others
+  function toggleDock(name) {
+    ui.collapsed[name] = !ui.collapsed[name];
+    const d = document.querySelector(`[data-dock="${name}"]`);
+    if (!ui.collapsed[name] && d && d.dataset.acc) {
+      document.querySelectorAll(`[data-acc="${d.dataset.acc}"]`).forEach((o) => { if (o !== d) ui.collapsed[o.dataset.dock] = true; });
+    }
+    saveUi(); syncDocks();
+  }
   document.querySelectorAll("[data-dock] > .dock-h").forEach((b) => b.addEventListener("click", () => toggleDock(b.parentElement.dataset.dock)));
+  { // older saved state could have several LENS docks open; keep the first
+    let seen = false;
+    document.querySelectorAll('[data-acc="lens"]').forEach((d) => { if (!ui.collapsed[d.dataset.dock]) { if (seen) ui.collapsed[d.dataset.dock] = true; seen = true; } });
+  }
   syncDocks();
   syncToggles();
   if (!ui.hud) { document.body.classList.add("hud-hidden"); $("b-hud").hidden = false; }

@@ -577,6 +577,14 @@ push other branches expecting a preview. Note-only pushes are batched; see "Batc
 Every page links `site/base.css` first (colour/font tokens, thin dark scrollbars, focus,
 brand, view tabs; Yuvraj's ask 2026-11-26: one consistent UI). Don't redefine those per page,
 and link it from any new page.
+Menus (Yuvraj's ask 2026-12-08: "too scattered, no proper navigation"): the **left sidebar**
+(`#dock` in `site/index.html`) is one framed column under the search box with two captioned
+groups: LENS (TOPICS T / SHOW / FILTER F, an accordion: opening one folds the others,
+`data-acc="lens"`) and TOOLS (LINK DOCTOR D, INBOX, CUSTOMISE C, EDIT E), then a footer
+(ME ↗, SHORTCUTS ?, HIDE H). The **bottom bar** is captioned segments of joined buttons, each
+with its key: LAYOUT (CLUSTER G, SIZE Z) · DISPLAY (LABELS L, SIGNALS S, QUALITY Q, SOUND M) ·
+EXPLORE (RANDOM N, TOUR P) · CAMERA (RESET R). `fit()` frames the graph right of the sidebar on
+desktop. A new control goes in the group it belongs to, with a `<kbd>`, not as a loose button.
 Graph view tools (Yuvraj's ask 2026-12-06), all in `site/app.js`, no build changes:
 **CLUSTER** (key G, remembered per browser) pulls notes onto one island per topic with
 soft dashed outlines; off = the free layout. **SIZE** (Z) sizes nodes by importance, roughly linear in link count so hubs are several times bigger (Yuvraj 2026-12-07: variation must be obvious)
