@@ -636,6 +636,11 @@ from the GRAPH / BOARD / TIMELINE tabs at the top (`site/views.js` + `views.css`
   KIT chips narrow by area and LOOK chips (words from `style`) search by look.
   SAVE VIEW commits a new one. Agents can read these files to see how he slices the brain.
 
+- `site/concepts.html`: the concept pages (`concepts/*.md`) as a reader: the list on the
+  left, the page on the right with every `[[slug]]` as a link to the note in the graph and
+  the member notes as cards (new since the last synthesis marked NEW). Deep link
+  `concepts.html#<slug>`. Data: `site/data/concepts.json` from `build_graph.mjs`.
+
 New views go in the `VIEWS` list in `site/views.js` and the nav in `site/index.html`.
 `build_graph.mjs` copies `canvases/` and `views/` to `site/data/canvases.json` and `views.json`.
 

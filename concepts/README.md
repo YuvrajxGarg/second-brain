@@ -40,6 +40,8 @@ synthesized: 2026-12-08                  last time the curated part was rewritte
   new <slug> --title "..." --match a,b [--notes x,y] --about "..."`, then write its Overview.
   Pick themes he would look up ("3D character pipeline"), not formats or vibes (`to-try`,
   `inspiration`) and not his orgs (those are categories, see CLAUDE.md).
+- On the site: **CONCEPTS** in the top nav (`vault.pxlvzn.in/concepts.html`), each page
+  readable with its notes as cards.
 - From another chat: MCP `get_concepts` reads pages; `write_file concepts/<slug>.md` (write key)
   writes one. The server keeps the GENERATED block, checks every `[[slug]]` exists and stamps
   `synthesized:`. Commits are `concept: ...` and show as `concept` events in `LOG.md`.

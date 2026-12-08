@@ -295,6 +295,8 @@ const graph = {
   links,
 };
 fs.writeFileSync(path.join(OUT, "graph.json"), JSON.stringify(graph));
+// The site's CONCEPTS view (site/concepts.html) reads the full pages from here.
+fs.writeFileSync(path.join(OUT, "concepts.json"), JSON.stringify(concepts.map((c) => ({ ...c, text: c.text.replace(/^---\n[\s\S]*?\n---\n?/, "") }))));
 
 // Canvas moodboards (canvases/*.canvas, JSON Canvas format) and saved views (views/*.json)
 // for site/canvas.html and site/gallery.html. Bad JSON is skipped, never fatal.

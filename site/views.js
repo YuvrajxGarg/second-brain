@@ -15,7 +15,7 @@
 
   const VIEWS = [
     ["graph", "GRAPH", "./"], ["board", "BOARD", "board.html"], ["timeline", "TIMELINE", "timeline.html"],
-    ["canvas", "CANVAS", "canvas.html"], ["gallery", "GALLERY", "gallery.html"], ["search", "SEARCH", "search.html"],
+    ["canvas", "CANVAS", "canvas.html"], ["gallery", "GALLERY", "gallery.html"], ["concepts", "CONCEPTS", "concepts.html"], ["search", "SEARCH", "search.html"],
   ];
   // Offline copy (sw.js): add the site to the iPhone home screen and it opens without internet.
   if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
