@@ -1278,6 +1278,11 @@
         ${n.status ? `<dt>STATUS</dt><dd>${esc(n.status)}</dd>` : ""}
         ${n.source ? `<dt>SOURCE</dt><dd><a href="${esc(n.source)}" target="_blank" rel="noopener">${esc(host)} ↗</a></dd>` : ""}
         <dt>FILE</dt><dd><a href="${esc(graph.repo)}/blob/main/${esc(n.path)}" target="_blank" rel="noopener">${esc(n.path)}</a></dd>
+        ${n.project ? `<dt>FOLDER</dt><dd class="wrap"><a href="${esc(graph.repo)}/tree/main/${esc(n.project.dir)}" target="_blank" rel="noopener">${esc(n.project.dir)}/</a>${
+          n.project.share !== "full" ? ` · <span class="dim">PRIVATE: docs stay in your vault</span>`
+            : ["AGENTS.md", "log.md", "todo.md", "playtests.md", "checks.md", "context.md"].filter((d) => n.project.docs.includes(d))
+                .map((d) => ` · <a href="${esc(graph.repo)}/blob/main/${esc(n.project.dir)}/${d}" target="_blank" rel="noopener">${d.replace(/\.md$/, "").toUpperCase()}</a>`).join("")
+        }</dd>` : ""}
       </dl>`;
       html += `<div class="chips">${n.tags.map((t) => `<button class="chip" data-go="g:${esc(t)}"><span class="c">#</span>${esc(t)}</button>`).join("")}</div>`;
       // build a canvas from this note: its links, or (techniques, processes) its steps

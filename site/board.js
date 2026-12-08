@@ -56,6 +56,7 @@
       <div class="card-k">${esc(sub)}</div>
       ${n.why ? `<div class="card-w">${esc(n.why)}</div>` : ""}
       ${mode === "projects" && n.next?.length ? `<div class="card-n"><span>NEXT</span>${n.next.slice(0, 2).map((x) => `<div>${esc(x)}</div>`).join("")}${n.next.length > 2 ? `<div class="more">+${n.next.length - 2} more</div>` : ""}</div>` : ""}
+      ${mode === "projects" && n.project ? `<div class="card-p">${n.project.share !== "full" ? "FOLDER · PRIVATE (VAULT)" : `FOLDER · ${n.project.docs.filter((d) => d !== "project.md").map((d) => d.replace(/\.md$/, "").toUpperCase()).join(" · ") || "EMPTY"}`}</div>` : ""}
       ${mode === "projects" && n.playtests ? `<div class="card-p">PLAYTESTS ${n.playtests.count} · LAST ${esc(n.playtests.last)}${n.playtests.build ? ` · ${esc(n.playtests.build)}` : ""}</div>` : ""}
       <button class="card-mv" type="button" title="Move to…" aria-label="Move ${esc(n.label)}">⋯</button>
     </a>`;

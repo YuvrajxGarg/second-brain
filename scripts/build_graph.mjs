@@ -101,7 +101,10 @@ for (const pm of projectFiles.filter((f) => path.basename(f) === "project.md" &&
       body: fs.readFileSync(f, "utf8").replace(/\r\n/g, "\n").trim(),
     }));
   const target = bySlug.get(field("note").replace(/^\d{4}-\d\d-\d\d-/, ""));
+  // The project folder as the site shows it: where it is, its share level, its docs.
+  const folder = { dir: path.relative(ROOT, dir).split(path.sep).join("/"), share: field("share") || "full", docs: docs.map((d) => d.name).sort() };
   if (target) {
+    target.project = folder;
     target.docs = [...(target.docs || []), ...docs];
     target.vaultDir = path.basename(dir);
     continue;
@@ -112,6 +115,7 @@ for (const pm of projectFiles.filter((f) => path.basename(f) === "project.md" &&
   p.kind = p.kind || "project";
   p.added = field("added") || p.added;
   p.docs = docs;
+  p.project = folder;
   p.vault = true;
   notes.push(p);
   bySlug.set(p.slug, p);
@@ -230,6 +234,7 @@ for (const n of notes) {
     suggest: (doctor.suggest[n.slug] || []).filter((x) => bySlug.has(x.to)).map((x) => [x.to, x.score, x.reason]),
     mentions: (doctor.mentions[n.slug] || []).filter((s) => bySlug.has(s)),
     vault: !!n.vault,
+    project: n.project || null,
   });
   for (const s of related) {
     if (!backlinks.has(s)) backlinks.set(s, []);
