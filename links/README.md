@@ -43,6 +43,15 @@ Sunday notification, not three. Edit them here to change its behaviour.
      not a thing he'd browse as a folder): `node scripts/categories.mjs dismiss <name>
      --why "judge: <why>"`. `"mode": "auto"`: promote each one and say so in the message.
 5. `python3 scripts/build_index.py` (refreshes LINKS.md and the rest).
+5b. Taste and Me refresh (Yuvraj's ask 2026-12-08): `python3 scripts/curate_due.py`. For
+   each file it marks `(due)` (15+ notes since its `_Last curated:` line), read the notes
+   added since that date and rewrite the curated part above `GENERATED:START`: in
+   TASTE.md add new looks, games, stack and sources, each claim backed by a note title;
+   in ME.md refresh the personality read and the insights and nudges (honest, specific,
+   no filler, an old nudge stays until it's done). Update the `_Last curated:` line
+   with today's date and the note count, run `python3 scripts/taste_canvas.py profile`
+   if the Visual taste changed, then `python3 scripts/build_index.py` again. It goes in
+   the step 8 commit; say `Taste + Me refreshed (N new notes)` in the message.
 6. Health report (see `health/README.md`): if the Vercel connector is available, count
    this week's production deploys of project `second-brain` (team `revolio`) with
    `list_deployments` and pass it as `--deploys N`; otherwise skip that flag and the

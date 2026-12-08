@@ -338,6 +338,10 @@ every note carries these, and `AGENTS.md` explains them to outside agents:
   part when the picture shifts (roughly every 15-20 new notes, or when he asks),
   update its "Last curated" line, and keep it honest and specific, never
   flattering filler. Rendered with charts at https://brainy.pxlvzn.in/me.html.
+- Nothing that files notes from other chats (MCP capture, inbox sort, the site) can
+  curate these two, so the Sunday check does it: `python3 scripts/curate_due.py` says
+  when either is 15+ notes behind its `_Last curated:` line, and step 5b of
+  `links/README.md` refreshes it (Yuvraj's ask 2026-12-08, after both went 3+ weeks stale).
 - When he asks "what ideas did I have" or "what's on my list", answer from
   `IDEAS.md` (open = new, exploring, doing).
 

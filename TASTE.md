@@ -6,75 +6,72 @@ he already saved, and build on his own ideas. The part above the generated block
 curated by Claude and updated whenever a new entry shifts the picture; the evidence
 below is rebuilt from the notes on every filing.
 
-_Last curated: 2026-11-15 (added pixel art in 3D: gaussian splat dioramas and sprite stacking; glyph-grid data viz)._
+_Last curated: 2026-12-08, from 185 notes (added agent UIs with pixel status, game feel and impact frames, AI-to-3D character pipelines, agent reliability)._
 
 ## Who he is
 
 - Video editor and builder at **Revolio Media**, a creative studio in Mumbai (see
   Revolio Media studio). Makes launch films, motion and effects, and also builds the
   studio's internal tools (ledger, SSD desk, Saturday-off tracker, website).
-- Builds **Revolio Labs**, the experiments arm of Revolio: an AI creative studio app
-  (live with a waitlist), a cozy 3D desk-diorama website, and many small games and
-  toys. Wants an in-browser VFX feature like Ladybug.
-- Ships his own desktop tools under **PXLVZN** (pxlvzn.in): a utility app hub
-  (downloader, stem splitter, LUT matcher, file transfer, AI-tag remover), CanvasFlow,
-  Vinyl for Windows (paid), and pxlengine, a Rust/Vulkan ray-traced 3D engine.
+- Builds **Revolio Labs**, Revolio's experiments arm: an AI creative studio app, a
+  cozy 3D diorama site, many small games. Wants an in-browser VFX feature like Ladybug.
+- Ships desktop tools under **PXLVZN**: an editor's utility hub, CanvasFlow, Vinyl for
+  Windows (paid), pxlengine (Rust/Vulkan ray tracer).
 - Has shipped a lot: about 40 projects in [catalog/projects.md](catalog/projects.md).
   Most are browser games (PEAKD, SLANGDAQ, Punchline, Sixer, Bonk Court, Rohit Learns
   Ball, Munde Mode) and tools for editors. Build on these before starting fresh.
-- Builds with AI agents a lot: Claude Code, MCP servers (he wrote Social Reader),
-  agent-driven Blender and game tools. Prefers tools that ship an MCP server or a CLI
-  agents can drive.
+- **Agent-native**: Claude Code and MCP (wrote Social Reader and this brain's server),
+  building **VZN**, an agent workspace with crew personas (VZN to-dos). Prefers tools
+  with an MCP, CLI or skill. Wants agents reliable through code checks and short rules,
+  not long rule files (Agent determinism techniques, AGENTS.md eval trim).
 
 ## Visual taste
 
 - **Chunky, flat pixel art** with a tight two or three colour palette (orange, blue,
-  periwinkle), pixel cursors and UI bits. See the Captcha launch film and the pixel
-  mascots in the Ace Of Frames reel.
-- **Pixel art in 3D**: small floating dioramas on black, each in one hue with a single
-  accent, that stay crisp pixel art while the camera orbits (Pixel-art gaussian
-  splats), and pixel sprites turned to any angle by stacking slices (Sprite stacking
-  technique).
+  periwinkle), pixel cursors and UI bits (Captcha launch film); procedural pixel scenes
+  (Procedural pixel snow scene, Pixelcore pixel skill).
+- **Pixel art in 3D**: small floating one-hue dioramas on black that stay crisp while
+  the camera orbits (Pixel-art gaussian splats), and sprites turned to any angle by
+  stacking slices (Sprite stacking technique).
+- **Agent and dev-tool UI with pixel status**: dark rounded cards, dot-matrix progress
+  bars, pixel-grid status glyphs and pixel mascots, monospace logs, tiny live charts
+  (Agent issue stack, Agentic toasts UI, Deployment deck cards, Agent test visualiser,
+  Claptrap agent app). Rainbow dither waves for state changes (Dither waves UI) and a
+  glowing liquid-glass orb in a dark pill nav for Labs (Glowing orb nav).
+- **Polished dark utility UI and dashboards**: compact dark cards, dot-matrix data viz,
+  plain-language copy (Storage scanner UI, Sleep alarm UI); serif headings over mono
+  stats (Strawhat homelab dashboard, Tessera dashboard UI).
 - **Textured, painterly illustration**: loose oil-pastel brushwork in warm sky blue,
-  orange, ochre, olive and peach, set against calm off-white layouts with a bold
-  grotesk wordmark and elegant serif copy (Second brand identity). Also code-made
-  paintings with real brush strokes.
+  orange, ochre, olive and peach, on calm off-white layouts with a bold grotesk
+  wordmark and serif copy (Second brand identity); torn-paper cards (Blooming flowers
+  site); painterly shading in 3D (Blender painterly leaf shader).
 - **Bold product-launch motion**: big type, UI mockups animating, glowing cards,
-  playful mascots, fast cuts. Launch films are a recurring save.
+  playful mascots, fast cuts. Also deadpan joke ads (GitHub CD-ROM ad).
 - **Clean stylised 3D**: low-poly or simple stylised models, readable top-down
   cameras, dark neutral floors with chunky coloured props, minimal HUDs
-  (Lastmaglab shooter, Polyfork kits). Storybook proportions for characters (big
-  head, small body, trailing scarf).
-- **Stylised cartoon 3D, desi setting**: caricature Indian characters (big moustache,
-  Gandhi cap, Nehru jacket) and everyday Indian street shopfronts in bottle green and
-  marigold yellow with warm light (Sharma Sweets 3D style, the look for his Tukaram
-  Munde game).
-- **Painterly stylised 3D animation**: animated-feature look with chunky armoured
-  characters, misty desaturated scenes, red ink outlines and bold red/blue accents
-  (Impossible Weapon animation, made with Krea AI).
-- **Polished dark utility UI**: a single compact dark card, glowing dot-matrix data
-  viz, colour-coded categories, plain-language copy and playful particle feedback
-  (Storage scanner UI). Also monospace caps, one blue accent and a scrubbable
-  timeline over dot-matrix bands (Sleep alarm UI).
-- **Hand-drawn line art in motion**: wobbly black-ink stick characters on cream
-  paper, animated from mocap (Line art mocap workflow). For prototypes he likes
-  blocky segmented mannequins in one flat pastel colour each (Toyxyz retarget add-on).
-- **Generative data viz as branding**: dense grids of tiny dots, squares and crosses
-  that animate into networks, swirls and treemaps, either bright multicolour on
-  charcoal or one blue on white, with a serif title underneath (Neural network data viz).
+  (Lastmaglab shooter, Polyfork kits); low-poly low-res on purpose (Quorum Godot
+  devlog); pop-up papercraft dioramas (Papercraft agent skill).
+- **Stylised cartoon 3D, desi setting**: caricature Indian characters, street shopfronts
+  in bottle green and marigold (Sharma Sweets 3D style, for his Tukaram Munde game).
+- **Anime game feel**: impact frames with inverted flashes, speed lines and ink bursts
+  (Impact Frames asset, Procedural impact frame); toon outlines, hard cel shadows and
+  bright patterns (Shopify skate game).
+- **Painterly 3D animation** (Impossible Weapon animation), **wobbly ink line art from
+  mocap** (Line art mocap workflow), **glyph-grid data viz** (Neural network data viz).
 - **Image effects as a look**: halftone, ASCII, dither, glitch, glow (Ladybug).
-- **His own shipped looks** (from what he built): dark near-black UI with a single
-  lime or yellow accent and hairline strokes (PXLVZN, PXL app hub, Revolio Labs,
-  Punchline); cream-paper editorial with condensed ink serif (PEAKD); poster and
-  stock-ticker typography (SLANGDAQ); film grain on dark teal and paper (Meter Down,
-  NPCs on Strike); cozy golden-hour 3D dioramas (Revolio Labs site, Munde Mode).
-- Not saved so far: photoreal, corporate stock, generic SaaS gradients.
+- **His own shipped looks**: near-black UI with one lime or yellow accent and hairline
+  strokes (PXLVZN, Revolio Labs, Punchline); cream-paper editorial (PEAKD); stock-ticker
+  type (SLANGDAQ); film grain (Meter Down); cozy golden-hour dioramas (Munde Mode).
+- Photoreal shows up only as tools (MetaHumans, relighting, compositing), never as a
+  look he collects. Not saved: corporate stock, generic SaaS gradients.
 
 ## Games he likes
 
 - Casual, free **browser games** with one clear hook, often **cricket**: daily
   Wordle-style guessing (Cricle), simulated chases (500-0), country face-offs.
 - Daily challenge loops, shareable results, light humour.
+- **Game feel and craft**: hits that land (impact frames, blood flipbooks), planted
+  feet (Godot foot IK), small fast builds that run on phones (Shopify skate game).
 - What he makes himself: **Indian, desi and Mumbai humour** (Munde Mode, Meter Down,
   SLANGDAQ, Sunny Sultan parody), cricket (Sixer, Rohit Learns Ball), party and
   social games (Punchline, Wedding co-op), and small music or stage toys (TV Stack,
@@ -82,28 +79,40 @@ _Last curated: 2026-11-15 (added pixel art in 3D: gaussian splat dioramas and sp
 
 ## Stack and sources he reaches for
 
-- **UI:** React with an open-source design system (Astryx). Wants agents to build
-  better UI, so give them a real component library rather than ad-hoc CSS. For
-  personality on his sites: draggable React stickers (Stick It Up stickers).
+- **UI:** React with an open-source design system (Astryx); draggable stickers for
+  personality (Stick It Up stickers). For AI-made UI, apply the anti-slop rules (AI
+  slop design rules, Unslop UI skill).
 - **Web apps he ships:** Next.js + TypeScript on Vercel, Tailwind, Supabase or
-  Postgres/Prisma; plain HTML and vanilla JS for quick sites and concepts.
-- **Games:** three.js (most of his shipped games), Vite, Unity WebGL, Godot
-  (shaders, 2D water, top-down 3D), Blender driven over MCP, Mixamo rigs.
+  Postgres/Prisma; plain HTML and vanilla JS for quick sites and concepts. Web motion:
+  Anime.js v5 editor. Check apps against Vibe-coded app security.
+- **Games:** three.js (most of his shipped games), Vite, Unity WebGL, Godot, Blender
+  driven by agents (MCP or CLI with bpy, see Blender MCP vs CLI), Mixamo rigs, GLSL
+  Studies shaders, agent skills that make game art (Pixelcore, Papercraft, Sprite
+  stacking, AnyVFX).
+- **3D characters with agents:** image to rigged game character (Tripo game-ready
+  character, Claude Blender samurai), then Cascadeur, cloth (AC9 Cloth Sim agent) and
+  lip sync (MHFRT lip sync addon).
+- **AI video for edits:** ComfyUI (RelayVSR, SYSTMS-Pose), FiatLux relighting, LTX
+  compositing API, OmniVoice voice cloning, Claude video edit.
 - **Desktop apps:** Python (PyInstaller), SwiftUI and Electron, C#/WPF, Rust with
   Vulkan for pxlengine.
-- **Assets:** Polyfork low-poly kits (MCP), Pixel sprite search, Patch, ARC's CC 3D
-  files. Prefers free or Creative Commons assets with clear licences.
+- **Assets:** Polyfork kits (MCP), Pixel sprite search, Patch, Proteus human dataset.
+  Free or Creative Commons with clear licences.
+- **Agent setup:** one set of rules, skills and MCPs across Claude, Codex and Cursor
+  (Agent config sync).
 - **Mobile apps:** native Swift, no accounts, no cloud, when building solo.
 - **Growth:** organic short-form video (TikTok slideshows), hook testing, paywall
   experiments.
 
 ## How to use this when helping him
 
-- Designing anything visual: default to the looks above (pixel art, painterly
-  pastel, bold launch-film motion, clean stylised 3D) and say which reference you
-  drew from. Ask before going photoreal or corporate.
+- Designing anything visual: default to the looks above and say which reference you
+  drew from. For agent or dev-tool UI, start from the pixel-status cards. Ask before
+  going photoreal or corporate.
 - Building UI or games: start from the saved libraries in
-  [catalog/libraries.md](catalog/libraries.md) before suggesting new ones.
+  [catalog/libraries.md](catalog/libraries.md) and the skills he saved before
+  suggesting new ones.
+- Making agents reliable: push rules into code checks, keep rules files short.
 - Use his own words in each note's `why` and `## Raw` as the strongest signal.
 
 <!-- GENERATED:START (scripts/build_index.py rewrites this block) -->

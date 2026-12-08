@@ -6,43 +6,49 @@ what to work on. This is for him to come back to. (Agents: use
 refreshed as the brain grows; the stats at the bottom rebuild on every filing.
 Live version with charts: https://brainy.pxlvzn.in/me.html
 
-_Last curated: 2026-11-12, from 73 notes (29 saves plus his own projects and companies)._
+_Last curated: 2026-12-08, from 185 notes (105 added since the last read on 2026-11-12)._
 
 ## Personality read
 
-- **A shipper, not just a collector.** Adding your own work changed the picture a
-  lot: about 40 projects, most of them live (games, desktop apps, internal tools,
-  sites). You finish things far more often than your saves suggested.
-- **Video editor who builds the tools he wants.** A downloader, stem splitter, LUT
-  matcher, AI-tag remover, file transfer, frame tracker: a whole editor's toolbox
-  under PXLVZN. When something annoys you at work, you build the fix.
-- **The studio's in-house builder.** At Revolio Media you also make the ledger, the
-  SSD desk, the Saturday-off tracker and the website, and Revolio Labs is where your
-  games and the AI studio app live.
-- **Desi humour is your signature.** Munde Mode, Meter Down, SLANGDAQ, the Sunny
-  Sultan parody, Rohit Learns Ball: your most original ideas are funny, Indian and
-  specific. Nothing in your saves is as distinctly you as these.
-- **A visual thinker first.** Your saves are mostly looks, and your shipped work has
-  a clear house style: near-black UI with one lime or yellow accent, editorial
-  paper-and-ink type, film grain, cozy 3D dioramas.
-- **Agent-native and fast.** You build with Claude Code and MCP (you wrote Social
-  Reader), and you pick whatever stack fits: three.js, Next.js, Python, SwiftUI,
-  Unity, even Rust and Vulkan for a ray-traced engine.
+- **A shipper, not just a collector.** About 40 of your own projects, most of them
+  live (games, desktop apps, internal tools, sites). You finish things far more often
+  than your saves suggest.
+- **Your saves turned from looks into how-tos.** Of the 105 notes since mid-November,
+  36 are techniques and 31 are tools, and only 16 are style refs. You're no longer
+  mainly collecting what things look like; you're collecting how to make them.
+- **Agents are now the centre.** AI is your busiest new topic, and most of the
+  gamedev, animation and video saves are about an agent doing the work (Claude rigging
+  a character in Blender, editing a whole video, running a cloth sim). You're building
+  agent systems yourself too: VZN with its crews, this brain's MCP, mistakes-to-checks.
+- **You think like a platform builder about agents.** You save the boring parts that
+  make them work: determinism, short rules plus code checks, hand-offs, secret
+  handling, an enterprise checklist. Most people only save the demos.
+- **A quiet 3D-character obsession.** About 15 saves cover concept art to a rigged,
+  dressed, lip-synced game character (Tripo, Gemini, cloth sims, garment models, foot
+  IK, weights). It's the biggest cluster you haven't used in a project yet.
+- **Still an editor at heart.** Relighting, compositing, upscaling, face rigs, voice
+  cloning: your video saves are all tools that would cut hours off a real edit.
+- **Desi humour is still your signature** (Munde Mode, Meter Down, SLANGDAQ, Rohit
+  Learns Ball), and your house style holds: near-black UI with one lime accent, now
+  joined by pixel-grid status UI for agent tools.
 
 ## Insights and nudges
 
-1. **Breadth over depth.** Many projects are live but small, and several are concepts
-   or prototypes. Pick one or two to take further (Munde Mode is the obvious one)
-   instead of starting a new one each week.
-2. **Your games deserve a home.** They're spread across many Vercel domains. A single
-   Revolio Labs or PXLVZN games page with a shared score or daily loop would make them
-   feel like a catalogue, and help people find them.
-3. **Package the editor toolbox.** The PXL app hub already bundles your utilities.
-   Vinyl shows you can charge; a paid editor's pack is a short step away.
-4. **The Revolio VFX feature is still your open to-do.** Ladybug is the benchmark;
-   ship halftone, dither and ASCII first.
-5. **Your saves still outnumber your written ideas.** Dump half-formed game ideas in
-   one line; your best projects (Munde Mode) started that way.
+1. **Make VZN a project.** Four VZN to-dos landed on Nov 30 (handoff board, cost per
+   thread, session replay, smart memory) but VZN has no project note or folder, so it
+   gets no briefing, no log and no next steps on the Board. One `start_project` fixes it.
+2. **Spend the 3D-character pile on one game.** Run the Tripo or Gemini pipeline on
+   Munde Mode's cast (Sharma Sweets look) instead of saving more pipelines. One
+   playtest would teach you more than the next five reels.
+3. **Score your own setup.** You saved the AI-native enterprise checklist and the
+   determinism list today. Run the brain and VZN against them; the gaps are your next
+   checks.
+4. **Ideas are still rare.** 3 written ideas against about 130 saves, and 132 notes are
+   still unread. Write half-formed ideas in one line, and mark saves read or done
+   when you use them so the pile means something.
+5. **Older nudges still open:** the Revolio Labs VFX feature (halftone, dither, ASCII
+   first, Ladybug as the benchmark) is still `new`, and games.pxlvzn.in has only
+   Punchline so far; your other games would make it a real catalogue.
 
 <!-- GENERATED:START (scripts/build_index.py rewrites this block) -->
 

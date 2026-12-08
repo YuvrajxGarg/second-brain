@@ -80,7 +80,14 @@ def notes():
                        stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
     m = re.search(r"(\d+)\s+error", r.stdout or "")
     errors = int(m.group(1)) if m else (0 if r.returncode == 0 else None)
-    return {"total": total, "added": added, "inbox_unsorted": unsorted, "rule_errors": errors}
+    try:
+        sys.path.insert(0, str(ROOT / "scripts"))
+        import curate_due
+        curation = curate_due.status()
+    except Exception:
+        curation = []
+    return {"total": total, "added": added, "inbox_unsorted": unsorted, "rule_errors": errors,
+            "curation": curation}
 
 
 NOTE_RX = re.compile(r"^topics/.*\.md$")
@@ -195,6 +202,9 @@ def flags(r, link_before):
         out.append(f"{L['broken']} broken links")
     if (r["notes"].get("rule_errors") or 0) > 0:
         out.append(f"{r['notes']['rule_errors']} notes break the filing rules (check_notes.py)")
+    for c in r["notes"].get("curation") or []:
+        if c["due"]:
+            out.append(f"{c['file']} curated part is {c['new']} notes behind (last {c['last']})")
     if r["notes"]["inbox_unsorted"]:
         out.append(f"{r['notes']['inbox_unsorted']} inbox captures unsorted")
     d = r["deploys"]
