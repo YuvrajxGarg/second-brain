@@ -1314,6 +1314,13 @@ Quick reads: `grep "^## \[" LOG.md | tail -20` (latest), `grep "] ingest |" LOG.
 - A topics/ai/agent-determinism-techniques.png
 - M topics/ai/agents-md-eval-trim.md
 
+## [2026-12-08 11:27] ingest | add: Spell VFX pack · 3b1ee51
+- M ME.md
+- M TASTE.md
+- M topics/gamedev/anyvfx-shader-skill.md
+- A topics/gamedev/spell-vfx-pack-threejs.jpg
+- A topics/gamedev/spell-vfx-pack-threejs.md
+
 ## [2026-12-08 12:38] system | feat: Brain FS (read-only file verbs + resources) and ask-before-log session rules · 6020cc6
 - M CLAUDE.md
 
