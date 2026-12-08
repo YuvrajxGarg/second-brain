@@ -1364,3 +1364,38 @@ Quick reads: `grep "^## \[" LOG.md | tail -20` (latest), `grep "] ingest |" LOG.
 
 ## [2026-12-08 15:20] system | site: group the graph menus into a sidebar and a segmented toolbar · f2a2c42
 - M CLAUDE.md
+
+## [2026-12-08 15:21] edit | edit: finish the vault.pxlvzn.in rename in sync, extension, task docs and notes · fa86570
+- M CLAUDE.md
+- M projects/second-brain-repo/project.md
+- M topics/productivity/second-brain-repo.md
+- M topics/tech/pxlvzn-label.md
+
+## [2026-12-08 15:23] system | site: display toggles move to the sidebar, sidebar folds to one line ([) · b2fd6c0
+- M CLAUDE.md
+
+## [2026-12-08 15:24] system | site: cluster and size move to the sidebar (LAYOUT section) · f1b3629
+- M CLAUDE.md
+
+## [2026-12-08 15:30] system | site: brain.pxlvzn.in Make your own brain setup site · 08bdafb
+- M CLAUDE.md
+
+## [2026-12-08 15:31] system | api: copies of the engine on Vercel read and write their own repo (VERCEL_GIT_REPO_ID) · 6a91fc4
+
+## [2026-12-08 15:31] system | scripts: make_starter.sh builds the clean brain-starter engine (no notes) · 4eee2ec
+
+## [2026-12-08 15:33] system | site: Deploy buttons clone YuvrajxGarg/brain (the clean starter) · 1a264b0
+
+## [2026-12-08 15:34] system | site: edge-docked sidebar that slides over the graph instead of offsetting it · fd440c8
+- M CLAUDE.md
+
+## [2026-12-08 15:37] system | site: swap the cartoon mascot for a dot-matrix brain that lights up as links land · b33fb65
+
+## [2026-12-08 15:39] system | site: hero is a live mini graph in the vault look, no mascot · 75a67c5
+
+## [2026-12-08 15:47] system | site: CONCEPTS view, read concept pages with their notes · 597c6f3
+- M CLAUDE.md
+- M concepts/README.md
+
+## [2026-12-08 15:53] system | site: FILES view and BRAIN sidebar group, every brain feature viewable · 572e2ec
+- M CLAUDE.md

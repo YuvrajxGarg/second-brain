@@ -119,14 +119,14 @@ _Last curated: 2026-12-08, from 185 notes (added agent UIs with pixel status, ga
 
 ## Evidence (generated)
 
-_From 185 entries, 95 with style notes. Rebuilt on every filing._
+_From 186 entries, 95 with style notes. Rebuilt on every filing._
 
 ### What he saves, by kind
 
 - `library`: 7
 - `asset-source`: 4
 - `style-ref`: 22
-- `website-ref`: 6
+- `website-ref`: 7
 - `game-ref`: 4
 - `tool`: 33
 - `technique`: 43
@@ -139,7 +139,7 @@ _From 185 entries, 95 with style notes. Rebuilt on every filing._
 
 ### Top tags
 
-#own-project (42), #agents (35), #inspiration (32), #to-try (32), #open-source (31), #claude (22), #ui (21), #reference (20), #visual-design (19), #desktop-app (17), #mcp (17), #3d-character (15), #blender (15), #browser-game (14), #vfx (13), #workflow (13), #pxlvzn (12), #video-generation (11), #claude-code (10), #revolio-labs (10)
+#own-project (42), #agents (35), #inspiration (33), #to-try (32), #open-source (31), #claude (22), #reference (21), #ui (21), #visual-design (19), #desktop-app (17), #mcp (17), #3d-character (15), #blender (15), #browser-game (14), #vfx (13), #workflow (13), #pxlvzn (12), #video-generation (11), #claude-code (10), #revolio-labs (10)
 
 ### Style notes and where they come from
 
@@ -474,6 +474,7 @@ _From 185 entries, 95 with style notes. Rebuilt on every filing._
 
 - [SYSTMS-Pose face rig](topics/video-editing/systms-pose-comfyui-face-rig.md) (`tool`): drive any face in AI video from music, keyposes or procedural FX inside ComfyUI
 - [OmniVoice voice cloning](topics/ai/omnivoice-voice-cloning.md) (`tool`): record my voice once, then type the rest of a script for voiceovers
+- [Artefakkita archive site](topics/design/artefakkita-archive-site.md) (`website-ref`): extract taste
 - [Smart Outfit Weights](topics/gamedev/smart-outfit-weights-addon.md) (`tool`): weight transfer for baggy outfits without the weights bleeding onto the other leg or arm
 - [NeDO physics solver](topics/gamedev/nedo-neural-cloth-solver.md) (`tool`): a tiny neural solver for cloth, soft bodies and fracture that runs in real time on a laptop or phone
 - [Extract-taste skill](topics/design/extract-taste-skill.md) (`tool`): study how things I like are designed and pull that taste onto canvas boards in my brain
