@@ -24,6 +24,8 @@ TAGS.md            generated: every tag with its entries
 LINKS.md           generated: link health report and link proposals (scripts/link_doctor.py)
 api/mcp.js         MCP server served at https://brainy.pxlvzn.in/mcp (read-only; +write tools with ?key=)
 api/_fs.js         Brain FS for the MCP: ls/read_file/grep + files as resources (brain://, skill://)
+api/_fswrite.js    Brain FS writes (?key=): write_file/append_file/move_file/delete_file, guarded
+.archive/          files archived by delete_file (hidden from the file tools; restore with git mv)
 tools/session-rules/ snippets so every session briefs at start and ASKS before logging
 api/_write.js      the MCP write tools: capture, update_note, log_project, log_playtest, start_project (CAPTURE_KEY)
 api/edit.js        edit API for the graph site (passcode-locked, commits to main)
@@ -468,7 +470,19 @@ deploy, so they lag by the same batch.
   live `main` through the GitHub API (`GITHUB_TOKEN`), so batched deploys don't hide new
   notes; `grep` uses `site/data/files.json` (written by `build_graph.mjs`) plus files
   changed since. Code folders (api/, scripts/, site/, tool code) are hidden; `visible()`
-  decides. Writes are phase 2 (not built): keep them markdown-only and respect `share:`.
+  decides.
+- **Brain FS writes** (phase 2, Yuvraj's go 2026-12-08; `api/_fswrite.js`, listed with
+  `?key=` only): `write_file`, `append_file`, `move_file`, `delete_file`, one commit each
+  (`add:/edit:/move:/archive: <path> (via brain FS)`). Guards in code: `.md` only; writable
+  zones are `topics/<existing topic>/<slug>.md`, `inbox/`, and `projects/<slug>/**.md` of
+  an existing `share: full` project (everything else, incl. rules, skills, generated files,
+  is protected); notes must pass the `problems()` filing check (an edit may not add new
+  problems) and keep `## Raw`; slugs never change on a move (inbox -> topic renames and
+  carries images); deletes archive to `.archive/<date>/` (notes + images) or
+  `projects/.archive/<date>/` (docs; project.md can't go); key/token-looking text is refused;
+  `?project=<slug>` in the URL limits writes to that project. Batching: project docs count
+  toward the batch like notes, except project.md/log.md/playtests.md/todo.md (briefings read
+  them), which deploy at once (`scripts/vercel_ignore.sh`).
 - **Session rules** (Yuvraj's rule 2026-12-08): the server's instructions (`SESSION_RULES`
   in `api/mcp.js`) tell every client to brief first and, right after a finished task,
   verdict or decision (a chat never knows its end), to ASK him once per chat "Log this to

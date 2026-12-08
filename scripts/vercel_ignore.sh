@@ -23,11 +23,16 @@ git cat-file -e "$PREV^{commit}" 2>/dev/null || build "previous sha not in clone
 OTHER=$(git diff --name-only "$PREV" HEAD -- . \
   ':(exclude)topics' ':(exclude)inbox' ':(exclude)suggestions' \
   ':(exclude)catalog' ':(exclude,glob)*.md' ':(exclude)llms.txt' ':(exclude)llms-full.txt' \
-  ':(exclude,glob)projects/.sync/*.health.json')
+  ':(exclude,glob)projects/.sync/*.health.json' \
+  ':(exclude,glob)projects/**/*.md' ':(exclude).archive')
+# Brain FS writes (api/_fswrite.js) to project docs wait for the batch, except the files
+# briefings read (project.md, log.md, playtests.md, todo.md), which deploy right away.
+LIVE=$(git diff --name-only "$PREV" HEAD -- ':(glob)projects/*/project.md' ':(glob)projects/*/log.md' ':(glob)projects/*/playtests.md' ':(glob)projects/*/todo.md')
+[ -n "$LIVE" ] && build "project docs briefings read: $(echo $LIVE | head -c 200)"
 [ -n "$OTHER" ] && build "non-note changes: $(echo $OTHER | head -c 200)"
 
 # 4. Notes added or changed since the last deploy.
-N=$(git diff --name-only --diff-filter=AMDR "$PREV" HEAD -- ':(glob)topics/**/*.md' | wc -l | tr -d ' ')
+N=$(git diff --name-only --diff-filter=AMDR "$PREV" HEAD -- ':(glob)topics/**/*.md' ':(glob)projects/**/*.md' ':(exclude,glob)projects/.archive/**' | wc -l | tr -d ' ')
 [ "$N" -ge "$BATCH" ] && build "$N notes pending (batch is $BATCH)"
 
 # 5. Daily flush: the ~9 AM suggestions commit ships whatever is pending.

@@ -67,6 +67,11 @@ folders, live from `main` (notes filed minutes ago included): `topics/<topic>/`,
 `projects/<slug>/` (project docs), `tools/*/SKILL.md` (skills), the rule files. Every file
 is also an MCP resource `brain://<path>`, and each skill is `skill://<name>/SKILL.md`, so
 [openai/mcpfs](https://github.com/openai/mcpfs) can mount the server as a folder on Linux.
+With the write key: `write_file`, `append_file`, `move_file`, `delete_file` (markdown only;
+notes must pass the filing rules and keep `## Raw`; project docs only in existing
+`share: full` projects; deletes are archived, never lost; rules, skills and generated files
+are protected). Add `&project=<slug>` to the connector URL to limit an agent's writes to
+one project folder.
 
 **Session rules** (Yuvraj's rule): brief before advising on or working on his projects
 (`get_briefing`), and right after you finish a task, give a verdict or settle a decision,

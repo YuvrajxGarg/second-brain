@@ -38,6 +38,13 @@ for one repo only, to that repo's `CLAUDE.md`:
   doesn't have yet). Never log without asking; after a no, don't ask again.
 ```
 
+## One project per connector (optional)
+
+For a project's own chat or repo, add `&project=<slug>` to the brain connector URL
+(`https://brainy.pxlvzn.in/mcp?key=...&project=<slug>`). That agent can still read the
+whole brain, but its file writes (`write_file`, `append_file`, `move_file`, `delete_file`)
+only land in `projects/<slug>/`.
+
 ## Other agents (Codex, Cursor, Gemini CLI, any MCP client)
 
 Add the brain MCP (`https://brainy.pxlvzn.in/mcp`, `?key=` to write) and put the

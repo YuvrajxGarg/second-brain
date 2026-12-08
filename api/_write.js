@@ -104,7 +104,7 @@ async function commit(message, writes) {
       const ref = await gh("GET", `/git/ref/heads/${BRANCH}`);
       const head = ref.object.sha;
       const c = await gh("GET", `/git/commits/${head}`);
-      const items = writes.map((w) => (w.sha ? { path: w.path, mode: "100644", type: "blob", sha: w.sha } : { path: w.path, mode: "100644", type: "blob", content: w.content }));
+      const items = writes.map((w) => (w.delete ? { path: w.path, mode: "100644", type: "blob", sha: null } : w.sha ? { path: w.path, mode: "100644", type: "blob", sha: w.sha } : { path: w.path, mode: "100644", type: "blob", content: w.content }));
       const t = await gh("POST", "/git/trees", { base_tree: c.tree.sha, tree: items });
       const next = await gh("POST", "/git/commits", { message, tree: t.sha, parents: [head] });
       await gh("PATCH", `/git/refs/heads/${BRANCH}`, { sha: next.sha, force: false });
@@ -683,4 +683,5 @@ async function callWriteTool(name, a, brain, kinds, stages) {
 module.exports = {
   WRITE_TOOLS, access, callWriteTool, normUrl, problems, slugify,
   gh, tree, getFile, commit, pendingNotes, findNote, appendToSection, today, oneLine, slugOf, isNotePath, field,
+  setField, list, KEBAB,
 };
