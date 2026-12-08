@@ -1435,3 +1435,12 @@ Quick reads: `grep "^## \[" LOG.md | tail -20` (latest), `grep "] ingest |" LOG.
 - M topics/gamedev/deformable-gaussian-splats-sim.md
 - A topics/gamedev/gameable-splat-character.jpg
 - … 2 more files
+
+## [2026-12-08 16:24] ingest | add: Human Generator addon · 28aad27
+- M ME.md
+- M TASTE.md
+- M concepts/3d-character-pipeline.md
+- M topics/animation/claude-blender-samurai-build.md
+- A topics/gamedev/human-generator-blender-addon.jpg
+- A topics/gamedev/human-generator-blender-addon.md
+- … 2 more files

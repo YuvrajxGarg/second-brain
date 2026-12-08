@@ -30,3 +30,4 @@ Note: Vfx with ai
 - [[godot-waterfall-texture-array-shader]]: stylised game effect done in a shader
 - [[ladybug-vfx-app]]: another VFX tool to compare against
 - [[glsl-studies-shader-library]]: same author, GLSL shader work
+- [[spell-vfx-pack-threejs]]: both vfx, claude

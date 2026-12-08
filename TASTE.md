@@ -122,12 +122,12 @@ _Last curated: 2026-12-08, from 186 notes (added quiet museum-catalogue sites, a
 
 ## Evidence (generated)
 
-_From 188 entries, 97 with style notes. Rebuilt on every filing._
+_From 189 entries, 98 with style notes. Rebuilt on every filing._
 
 ### What he saves, by kind
 
 - `library`: 7
-- `asset-source`: 4
+- `asset-source`: 5
 - `style-ref`: 22
 - `website-ref`: 7
 - `game-ref`: 4
@@ -142,7 +142,7 @@ _From 188 entries, 97 with style notes. Rebuilt on every filing._
 
 ### Top tags
 
-#own-project (42), #agents (35), #inspiration (33), #to-try (32), #open-source (31), #claude (22), #ui (21), #reference (20), #visual-design (19), #3d-character (17), #desktop-app (17), #mcp (17), #blender (16), #browser-game (15), #vfx (13), #workflow (13), #pxlvzn (12), #video-generation (11), #claude-code (10), #revolio-labs (10)
+#own-project (42), #agents (35), #inspiration (33), #open-source (32), #to-try (32), #claude (23), #ui (21), #reference (20), #visual-design (19), #3d-character (17), #desktop-app (17), #mcp (17), #blender (16), #browser-game (15), #vfx (14), #workflow (13), #pxlvzn (12), #threejs (11), #video-generation (11), #claude-code (10)
 
 ### Style notes and where they come from
 
@@ -441,6 +441,7 @@ _From 188 entries, 97 with style notes. Rebuilt on every filing._
 - **striped test room**: [Unity bodycam hands](topics/animation/unity-bodycam-ik-hands.md)
 - **stylised 2d water**: [Godot waterfall shader](topics/gamedev/godot-waterfall-texture-array-shader.md)
 - **stylised cartoon 3d**: [Sharma Sweets 3D style](topics/gamedev/sharma-sweets-3d-shopfront.md)
+- **stylised spell effects**: [Spell VFX pack](topics/gamedev/spell-vfx-pack-threejs.md)
 - **stylised storybook 3d**: [Blender storybook hero](topics/animation/blender-mcp-storybook-hero-workflow.md)
 - **surreal pastel wide fields**: [Lens focal length guide](topics/ai/lens-focal-length-guide.md)
 - **tap-count diagram**: [TapMac trackpad app](topics/design/tapmac-trackpad-app.md)
@@ -470,6 +471,7 @@ _From 188 entries, 97 with style notes. Rebuilt on every filing._
 - **warm soft lighting**: [Sharma Sweets 3D style](topics/gamedev/sharma-sweets-3d-shopfront.md)
 - **warm storybook palette**: [Papercraft agent skill](topics/gamedev/papercraft-agent-skill.md)
 - **warm sunlit haze**: [GLSL Studies library](topics/gamedev/glsl-studies-shader-library.md)
+- **warm torchlit stone arena**: [Spell VFX pack](topics/gamedev/spell-vfx-pack-threejs.md)
 - **warm toy diorama 3d**: [Munde Mode game](topics/revolio/munde-mode-game.md)
 - **white and charcoal only**: [Artefakkita archive site](topics/design/artefakkita-archive-site.md)
 - **white mannequin character**: [LiquiGen blood flipbooks](topics/gamedev/liquigen-blood-flipbooks.md)
@@ -482,6 +484,7 @@ _From 188 entries, 97 with style notes. Rebuilt on every filing._
 
 ### Every reference with his reason
 
+- [Spell VFX pack](topics/gamedev/spell-vfx-pack-threejs.md) (`asset-source`): eight open-source spell effects running live in the browser on three.js WebGPU, built with Claude
 - [SYSTMS-Pose face rig](topics/video-editing/systms-pose-comfyui-face-rig.md) (`tool`): drive any face in AI video from music, keyposes or procedural FX inside ComfyUI
 - [OmniVoice voice cloning](topics/ai/omnivoice-voice-cloning.md) (`tool`): record my voice once, then type the rest of a script for voiceovers
 - [Human Generator addon](topics/gamedev/human-generator-blender-addon.md) (`tool`): realistic custom humans in Blender in seconds instead of days
