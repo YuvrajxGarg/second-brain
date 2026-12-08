@@ -305,7 +305,7 @@ const LOG = {
   name: "log_project",
   title: "Log project work",
   description:
-    "For 'log this' at the end of work on one of his projects (a build, an edit job, a client project). Only after he asked or said yes to 'Log this session to your brain?'; never log unasked. Adds a dated entry, newest first, to projects/<slug>/log.md; the daily vault sync copies it into Documents/Vault/<Project>/log.md. Follow the log-to-brain skill for what goes in the entry. Finds the project by slug or name; if none matches it returns candidates instead of guessing. Refuses projects marked share: summary/none (private: their log stays in the vault only).",
+    "For 'log this' at the end of work on one of his projects (a build, an edit job, a client project). Only after he asked or said yes to 'Log this to your brain?'; never log unasked. Adds a dated entry, newest first, to projects/<slug>/log.md; the daily vault sync copies it into Documents/Vault/<Project>/log.md. Follow the log-to-brain skill for what goes in the entry. Finds the project by slug or name; if none matches it returns candidates instead of guessing. Refuses projects marked share: summary/none (private: their log stays in the vault only).",
   inputSchema: {
     type: "object",
     properties: {

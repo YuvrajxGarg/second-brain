@@ -236,7 +236,7 @@ const TOOLS = [
     name: "get_briefing",
     title: "Brief me before working",
     description:
-      "Call when starting or resuming work on one of Yuvraj's projects (or something new). One lean read (~1k tokens) instead of many: where the project is at (last log, next steps, open to-dos), mistakes made on it before, its checks plus the global ones, the bits of his taste that apply, and the saved notes that fit (how-tos, looks, libraries and tools, related ideas, past projects), each as an id to fetch. Pass `project` (slug or name; get_catalog('projects') lists them) or, for new work with no project yet, `about` (a few words on what is being built).",
+      "Call when starting or resuming work on one of Yuvraj's projects (or something new), and before answering questions like 'is this pack/tool useful for my games'. One lean read (~1k tokens) instead of many: where the project is at (last log, next steps, open to-dos), mistakes made on it before, its checks plus the global ones, the bits of his taste that apply, and the saved notes that fit (how-tos, looks, libraries and tools, related ideas, past projects), each as an id to fetch. Pass `project` (slug or name; get_catalog('projects') lists them) or, for new work with no project yet, `about` (a few words on what is being built).",
     inputSchema: {
       type: "object",
       properties: {
@@ -266,15 +266,33 @@ const TOOLS = [
 // Every session that connects gets these (Yuvraj's rule 2026-12-08): brief at the start,
 // and never log a session without asking him first. Mirrored in AGENTS.md "Session rules".
 const SESSION_RULES =
-  "Session rules for any project work: at the start call get_briefing (project, or about for something new) and follow its checks. At the end of a work session, or when a new project gets its first real work, ASK Yuvraj in chat one line: 'Log this session to your brain?' Call log_project (with new_project for a project the brain doesn't have yet; check get_catalog('projects') first) only after he says yes; never log without his yes. Files: ls, read_file and grep browse the brain like folders (topics/, projects/<slug>/, tools/*/SKILL.md). ";
+  "Session rules (any chat, any agent): before advising on or working on anything for his projects or games, call get_briefing (project, or about for something new) and follow its checks. A chat never knows when it ends, so don't wait for the end: right after you finish a task, give a verdict or settle a decision with him, ask ONE line, once per chat: 'Log this to your brain?' Only on his yes call log_project (new_project for a project the brain doesn't have yet; check get_catalog('projects') first). Never log without his yes; if he says no, don't ask again in this chat. Files: ls, read_file and grep browse the brain like folders (topics/, projects/<slug>/, tools/*/SKILL.md). ";
+
+// One line appended to the read tools agents call first, because many clients don't show
+// server instructions to the model (Yuvraj's test 2026-12-08: a chat used get_catalog,
+// never briefed, never asked to log).
+const NUDGE =
+  "\n\n[brain rules] Working on one of his projects? call get_briefing first. When this task or verdict is done, ask him once: 'Log this to your brain?' and call log_project only on his yes.";
+const NUDGE_BRIEF = "\n\n[brain rules] When this task or verdict is done, ask him once: 'Log this to your brain?' and call log_project only on his yes.";
+// search and fetch stay plain JSON (clients that follow the search/fetch spec parse them).
+const NUDGED = new Set(["get_catalog", "get_taste_profile", "recall_ideas", "list_notes", "get_briefing"]);
 
 const text = (t) => ({ content: [{ type: "text", text: t }] });
 const fail = (t) => ({ content: [{ type: "text", text: t }], isError: true });
 
 async function callTool(name, a = {}, req) {
+  if (FS.FS_TOOLS.some((t) => t.name === name)) return FS.callFsTool(name, a, req);
+  if (NUDGED.has(name)) {
+    const r = await readTool(name, a, req);
+    if (r && !r.isError && r.content?.[0]?.type === "text") r.content[0].text += name === "get_briefing" ? NUDGE_BRIEF : NUDGE;
+    return r;
+  }
+  return readTool(name, a, req);
+}
+
+async function readTool(name, a = {}, req) {
   const brain = await loadBrain(req);
   const notes = brain.notes;
-  if (FS.FS_TOOLS.some((t) => t.name === name)) return FS.callFsTool(name, a, req);
   if (W.WRITE_TOOLS.some((t) => t.name === name)) {
     if (W.access(req) !== "ok") return fail("Writing needs the capture key in the connector URL (https://brainy.pxlvzn.in/mcp?key=...). This connection is read-only.");
     return W.callWriteTool(name, a, brain, KINDS, STAGES);

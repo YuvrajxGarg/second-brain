@@ -470,8 +470,11 @@ deploy, so they lag by the same batch.
   changed since. Code folders (api/, scripts/, site/, tool code) are hidden; `visible()`
   decides. Writes are phase 2 (not built): keep them markdown-only and respect `share:`.
 - **Session rules** (Yuvraj's rule 2026-12-08): the server's instructions (`SESSION_RULES`
-  in `api/mcp.js`) tell every client to brief at the start and to ASK him "Log this
-  session to your brain?" before `log_project`; never log without his yes. The same rules
+  in `api/mcp.js`) tell every client to brief first and, right after a finished task,
+  verdict or decision (a chat never knows its end), to ASK him once per chat "Log this to
+  your brain?" before `log_project`; never log without his yes. Read tools
+  (get_catalog, get_taste_profile, recall_ideas, list_notes, get_briefing) end with a
+  one-line `[brain rules]` reminder (`NUDGE`), since many clients hide server instructions. The same rules
   as paste-in snippets for claude.ai projects, CLAUDE.md and other agents:
   `tools/session-rules/README.md`. Keep the three in step.
 - MCP outputs stay lean (Yuvraj's ask 2026-11-26, a chat spent ~12% of its tokens on

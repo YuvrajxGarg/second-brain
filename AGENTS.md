@@ -68,9 +68,10 @@ folders, live from `main` (notes filed minutes ago included): `topics/<topic>/`,
 is also an MCP resource `brain://<path>`, and each skill is `skill://<name>/SKILL.md`, so
 [openai/mcpfs](https://github.com/openai/mcpfs) can mount the server as a folder on Linux.
 
-**Session rules** (Yuvraj's rule): brief at the start (`get_briefing`), and at the end of
-a work session **ask him** "Log this session to your brain?" before calling `log_project`.
-Never log without his yes. Snippets for project instructions, CLAUDE.md and other agents:
+**Session rules** (Yuvraj's rule): brief before advising on or working on his projects
+(`get_briefing`), and right after you finish a task, give a verdict or settle a decision,
+**ask him** once per chat "Log this to your brain?" before calling `log_project`. Never
+log without his yes. Snippets for project instructions, CLAUDE.md and other agents:
 [tools/session-rules/README.md](tools/session-rules/README.md).
 
 **Writing** (only when Yuvraj's connector URL carries `?key=`; otherwise these aren't

@@ -63,6 +63,6 @@ When he says to start building one of his idea notes:
 One line: which project, brief read (and which notes you're using), or the new project
 folder made.
 
-At the end of the work session, **ask him** in one line: "Log this session to your
-brain?" Only on his yes, log it with `log-to-brain` (`new_project` if the brain doesn't
+Right after you finish a task, give a verdict or settle a decision, **ask him** once per
+chat, one line: "Log this to your brain?" Only on his yes, log it with `log-to-brain` (`new_project` if the brain doesn't
 have the project yet). Never log without asking (his rule, 2026-12-08).
