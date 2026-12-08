@@ -20,3 +20,4 @@ https://x.com/marcos_placona/status/2128823884699062446?a=iAphCc_3bzemWFwiXJo&s=
 - [[agent-mistakes-to-checks]]: same "if code can check it, code does it" idea, already built into the brain as CHECKS.md
 - [[agent-skill-drift-habits]]: keeping long-lived agent rules lean
 - [[agent-config-sync-setup]]: one shared set of agent rules files
+- [[agent-determinism-techniques]]: both claude-code, agents
