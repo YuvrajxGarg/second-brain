@@ -582,11 +582,12 @@ brand, view tabs; Yuvraj's ask 2026-11-26: one consistent UI). Don't redefine th
 and link it from any new page.
 Menus (Yuvraj's ask 2026-12-08: "too scattered, no proper navigation"): the **left sidebar**
 (`#dock` in `site/index.html`) is one framed column under the search box with two captioned
-groups: LENS (TOPICS T / SHOW / FILTER F, an accordion: opening one folds the others,
-`data-acc="lens"`) and TOOLS (LINK DOCTOR D, INBOX, CUSTOMISE C, EDIT E), then a footer
-(ME ↗, SHORTCUTS ?, HIDE H). The **bottom bar** is captioned segments of joined buttons, each
-with its key: LAYOUT (CLUSTER G, SIZE Z) · DISPLAY (LABELS L, SIGNALS S, QUALITY Q, SOUND M) ·
-EXPLORE (RANDOM N, TOUR P) · CAMERA (RESET R). `fit()` frames the graph right of the sidebar on
+groups under a MENU header that folds the whole sidebar to one line (key `[`): LENS (TOPICS T /
+SHOW / FILTER F, an accordion: opening one folds the others, `data-acc="lens"`), DISPLAY
+(LABELS L, SIGNALS S, QUALITY Q, SOUND M), TOOLS (LINK DOCTOR D, INBOX, CUSTOMISE C, EDIT E),
+then a footer (ME ↗, SHORTCUTS ?, HIDE H). The **bottom bar** (folds to its ◂ button) is
+captioned segments of joined buttons, each with its key: LAYOUT (CLUSTER G, SIZE Z) · EXPLORE
+(RANDOM N, TOUR P) · CAMERA (RESET R). `fit()` frames the graph right of the sidebar on
 desktop. A new control goes in the group it belongs to, with a `<kbd>`, not as a loose button.
 Graph view tools (Yuvraj's ask 2026-12-06), all in `site/app.js`, no build changes:
 **CLUSTER** (key G, remembered per browser) pulls notes onto one island per topic with

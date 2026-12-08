@@ -73,7 +73,7 @@
   // remembered UI choices (collapsed panels, toggles); per browser
   const UI_KEY = "sb-ui";
   const ui = (() => {
-    const def = { collapsed: { topics: isMobile(), filters: true, refine: true, controls: isMobile() }, signals: !reduceMotion, labels: true, hud: true };
+    const def = { collapsed: { topics: isMobile(), filters: true, refine: true, controls: isMobile(), side: isMobile() }, signals: !reduceMotion, labels: true, hud: true };
     try { const v = JSON.parse(localStorage.getItem(UI_KEY) || "null"); return v ? { ...def, ...v, collapsed: { ...def.collapsed, ...(v.collapsed || {}) } } : def; } catch { return def; }
   })();
   const saveUi = () => { try { localStorage.setItem(UI_KEY, JSON.stringify(ui)); } catch {} };
@@ -953,6 +953,7 @@
       else if (e.key === "n" || e.key === "N") randomNote();
       else if (e.key === "h" || e.key === "H") toggleHud();
       else if (e.key === "t" || e.key === "T") toggleDock("topics");
+      else if (e.key === "[") toggleDock("side");
       else if (e.key === "?") showHelp();
     });
 
@@ -1154,7 +1155,7 @@
   function showHelp() {
     const rows = [
       ["/", "Search notes, tags and topics"], ["Esc", "Close the note or clear search"], ["N", "Open a random note"],
-      ["R", "Reset the view"], ["T", "Collapse or expand topics"], ["H", "Hide or show all panels"],
+      ["R", "Reset the view"], ["T", "Collapse or expand topics"], ["[", "Fold or open the left menu"], ["H", "Hide or show all panels"],
       ["S", "Signals on or off"], ["L", "Labels on or off"], ["E", "Edit mode"],
       ["G", "Cluster by topic on or off (islands)"], ["Z", "Size by importance on or off"], ["F", "Filters: kind, tag, date, time slider"],
       ["Zoom", "Out: hubs only · mid: short titles · in: thumbnails"], ["Hover", "Preview card: picture, summary, tags"],
@@ -1194,7 +1195,7 @@
     const b = bounds(list);
     const vp = viewport();
     // on desktop, frame the graph in the space right of the left sidebar
-    const side = !isMobile() && ui.hud ? Math.min(vp.w * 0.4, $("dock").getBoundingClientRect().right || 0) : 0;
+    const side = !isMobile() && ui.hud && !ui.collapsed.side ? Math.min(vp.w * 0.4, $("dock").getBoundingClientRect().right || 0) : 0;
     const padX = isMobile() ? 150 : side ? 160 : 260, padY = isMobile() ? 220 : 200;
     const k = clamp(Math.min((vp.w - side - padX) / Math.max(1, b.x1 - b.x0), (vp.h - padY) / Math.max(1, b.y1 - b.y0)), 0.15, 1.8);
     const cx = (b.x0 + b.x1) / 2, cy = (b.y0 + b.y1) / 2;

@@ -43,7 +43,8 @@
     <div class="stat"><span class="stat-k">LINKS</span><span class="stat-v" id="s-links">000</span></div>
   </aside>
 
-  <nav class="hud hud-bl side mono" id="dock" aria-label="Graph menu">
+  <nav class="hud hud-bl side dock mono" id="dock" data-dock="side" aria-label="Graph menu">
+    <button class="dock-h side-top" type="button" aria-expanded="true" title="Fold or open the menu ([)"><span class="caret"></span>MENU<kbd>[</kbd></button>
     <div class="side-cap">LENS<span>what's on the graph</span></div>
     <section class="dock" data-dock="topics" data-acc="lens">
       <button class="dock-h" type="button" aria-expanded="true" title="Topics: hide, solo, recolour (T)"><span class="caret"></span>TOPICS<span class="dock-n" id="topics-n"></span><kbd>T</kbd></button>
@@ -60,6 +61,13 @@
       <button class="dock-h" type="button" aria-expanded="true" title="Filter by kind, tag and date (F)"><span class="caret"></span>FILTER<span class="dock-n" id="refine-n"></span><kbd>F</kbd></button>
       <div class="dock-body"><div id="refine" class="refine"></div></div>
     </section>
+    <div class="side-cap">DISPLAY<span>how the graph looks</span></div>
+    <div class="side-tools">
+      <button id="b-labels" class="side-btn on" type="button" title="Labels (L)"><span class="mark"></span><span class="lbl">LABELS</span><kbd>L</kbd></button>
+      <button id="b-signals" class="side-btn on" type="button" title="Signals: pulses along links (S)"><span class="mark"></span><span class="lbl">SIGNALS</span><kbd>S</kbd></button>
+      <button id="b-quality" class="side-btn" type="button" title="Colour links by quality (Q)"><span class="mark"></span><span class="lbl">QUALITY</span><kbd>Q</kbd></button>
+      <button id="b-sound" class="side-btn" type="button" title="Sound effects (M)"><span class="mark"></span><span class="lbl">SOUND</span><kbd>M</kbd></button>
+    </div>
     <div class="side-cap">TOOLS<span>open a panel or change notes</span></div>
     <div class="side-tools">
       <button id="b-doctor" class="side-btn" type="button" title="Link Doctor: review suggested and weak links (D)"><span class="mark"></span><span class="lbl">LINK DOCTOR</span><span class="dock-n" id="doctor-n"></span><kbd>D</kbd></button>
@@ -81,12 +89,6 @@
         <div class="cg"><span class="cg-k">LAYOUT</span><div class="cg-b">
           <button id="b-cluster" title="Cluster by topic: notes gather on topic islands (G)">CLUSTER<kbd>G</kbd></button>
           <button id="b-size" class="on" title="Size by importance: links and activity make nodes bigger (Z)">SIZE<kbd>Z</kbd></button>
-        </div></div>
-        <div class="cg"><span class="cg-k">DISPLAY</span><div class="cg-b">
-          <button id="b-labels" class="on" title="Labels (L)">LABELS<kbd>L</kbd></button>
-          <button id="b-signals" class="on" title="Signals (S)">SIGNALS<kbd>S</kbd></button>
-          <button id="b-quality" title="Colour links by quality (Q)">QUALITY<kbd>Q</kbd></button>
-          <button id="b-sound" title="Sound effects (M)">SOUND<kbd>M</kbd></button>
         </div></div>
         <div class="cg"><span class="cg-k">EXPLORE</span><div class="cg-b">
           <button id="b-random" title="Open a random note (N)">RANDOM<kbd>N</kbd></button>
