@@ -48,6 +48,7 @@ PXLVZN (pxlvzn.in) is Yuvraj's own label for free, open-source desktop apps and 
 - **Style:** dark menu bar popover, blue primary button, plain status sentence
 - **Kit:** shoot
 - **Next:** Write down what "safe to format" means: every clip on the card is on the drive with the same size and checksum; Prototype the compare step against a real card offload and a T7-style working drive; Sketch the menu bar popover from the backed reference (card, working drive, one plain status sentence)
+- **Vault docs:** [AGENTS.md](../projects/dit-offload-checker-idea/AGENTS.md), [log.md](../projects/dit-offload-checker-idea/log.md)
 - **Tags:** #pxlvzn #product-idea #desktop-app
 
 ![screenshot](./dit-offload-checker-idea.jpg)
@@ -59,6 +60,7 @@ PXLVZN (pxlvzn.in) is Yuvraj's own label for free, open-source desktop apps and 
 - **Made for:** so AI agents can make 3D and VFX shots by writing JSON, with no editor
 - **Stack:** rust, slang, vulkan-ray-tracing, python, typescript
 - **Repo:** https://github.com/YuvrajxGarg/pxlengine
+- **Vault docs:** [AGENTS.md](../projects/pxlengine-3d-engine/AGENTS.md), [log.md](../projects/pxlengine-3d-engine/log.md)
 - **Tags:** #pxlvzn #own-project #agents #vfx #game-engine
 
 pxlengine (`pxl`): a headless 3D and VFX engine built for AI agents. An agent writes a shot as JSON, runs `pxl render`, looks at the PNG and revises; no editor. GPU path tracing, glTF models and HDRI skies, custom Slang shaders, millions of GPU agents and FLIP fluid, and CG-into-footage compositing with tracked cameras. Outputs PNG/EXR, MP4 or ProRes.
@@ -71,6 +73,7 @@ pxlengine (`pxl`): a headless 3D and VFX engine built for AI agents. An agent wr
 - **Stack:** unity, webgl
 - **Repo:** none (Vercel only)
 - **Style:** sky blue to sand gradient, georgia serif, wine red accent
+- **Vault docs:** [AGENTS.md](../projects/wedding-co-op-game/AGENTS.md), [log.md](../projects/wedding-co-op-game/log.md)
 - **Tags:** #own-project #unity #co-op #gift
 
 A custom co-op game made for a couple's wedding, built in Unity and exported to WebGL; played in landscape on phones or laptops.
@@ -93,6 +96,7 @@ Vinyl for Windows: a live desktop wallpaper that turns whatever is playing (Spot
 - **Made for:** a social deduction party game idea: blend in or get voted out
 - **Stack:** html, css, vanilla-js
 - **Repo:** none (Vercel only)
+- **Vault docs:** [AGENTS.md](../projects/the-outsider-concept/AGENTS.md), [log.md](../projects/the-outsider-concept/log.md)
 - **Tags:** #own-project #game-idea #concept #party-game
 
 "The Room": an illustrated walkthrough of The Outsider, a social deduction game concept. Join a topic, blend in, challenge an answer and see the vote. Includes character concept art, scoring and a build plan. Not playable.
@@ -104,6 +108,7 @@ Vinyl for Windows: a live desktop wallpaper that turns whatever is playing (Spot
 - **Made for:** so one AI-assisted VFX pass doesn't get mostly human work labelled 'made with AI
 - **Stack:** python
 - **Repo:** https://github.com/YuvrajxGarg/tag
+- **Vault docs:** [AGENTS.md](../projects/tag-ai-tag-remover/AGENTS.md), [log.md](../projects/tag-ai-tag-remover/log.md)
 - **Tags:** #pxlvzn #own-project #desktop-app #vfx
 
 Tag: strips C2PA Content Credentials, "made with AI" labels and generator metadata from photos and videos, losslessly and offline, so one AI-assisted VFX pass doesn't label mostly-human work. macOS and Windows.
@@ -116,6 +121,7 @@ Tag: strips C2PA Content Credentials, "made with AI" labels and generator metada
 - **Stack:** vanilla-js, web-audio, canvas
 - **Repo:** none (Vercel only)
 - **Style:** black stage, red accent, glass panel ui
+- **Vault docs:** [AGENTS.md](../projects/tv-stack-music-toy/AGENTS.md), [log.md](../projects/tv-stack-music-toy/log.md)
 - **Tags:** #own-project #browser-game #music #rhythm-game
 
 TV Stack: play a wall of TVs like an instrument. Every key is a note and a screen; follow the prompted keys or play freely. Load your own song (analysed on device) to play along, step through or practise phrases, and record takes.
@@ -128,6 +134,7 @@ TV Stack: play a wall of TVs like an instrument. Every key is a note and a scree
 - **Stack:** python, demucs
 - **Repo:** https://github.com/YuvrajxGarg/stm
 - **Kit:** sound, edit
+- **Vault docs:** [AGENTS.md](../projects/stm-stem-splitter/AGENTS.md), [log.md](../projects/stm-stem-splitter/log.md)
 - **Tags:** #pxlvzn #own-project #desktop-app #audio
 
 Stm: split any song into vocals, drums, bass and other stems with the Demucs model on your own GPU. macOS and Windows.
@@ -139,6 +146,7 @@ Stm: split any song into vocals, drums, bass and other stems with the Demucs mod
 - **Made for:** to read X and Instagram links (text, threads, video frames) so any AI can file or use them
 - **Stack:** python, vercel
 - **Repo:** none (Vercel only)
+- **Vault docs:** [AGENTS.md](../projects/social-reader-mcp/AGENTS.md), [log.md](../projects/social-reader-mcp/log.md)
 - **Tags:** #own-project #mcp #agents #social-media
 
 Social Reader: his own hosted MCP connector that reads X/Twitter posts and threads and Instagram posts and reels, returning the text, the author's thread and sampled video frames. This second brain uses it to file social links.
@@ -150,6 +158,7 @@ Social Reader: his own hosted MCP connector that reads X/Twitter posts and threa
 - **Made for:** a quick cricket batting game: time the swing and hit sixes
 - **Stack:** threejs
 - **Repo:** none (Vercel only)
+- **Vault docs:** [AGENTS.md](../projects/sixer-cricket-game/AGENTS.md), [log.md](../projects/sixer-cricket-game/log.md)
 - **Tags:** #own-project #browser-game #cricket #threejs
 
 Sixer: a quick three.js cricket batting game. Time your swing as the ball reaches the bat, loft it for six, tap to play again.
@@ -161,6 +170,7 @@ Sixer: a quick three.js cricket batting game. Time your swing as the ball reache
 - **Made for:** to keep every link, idea and reference in one place, findable later and readable by any AI
 - **Stack:** markdown, python, nodejs, vercel
 - **Repo:** https://github.com/YuvrajxGarg/second-brain
+- **Vault docs:** [AGENTS.md](../projects/second-brain-repo/AGENTS.md), [log.md](../projects/second-brain-repo/log.md)
 - **Tags:** #own-project #agents #mcp #knowledge-base
 
 This second brain: every link, idea and reference he dumps in chat filed as one markdown note, with a graph site, a taste profile and a read-only MCP server so his other AI tools can use it. A quick-capture browser extension feeds an inbox.
@@ -184,6 +194,7 @@ Revolio Saturday Off Tracker: a small internal web app for planning which team m
 - **Stack:** nextjs
 - **Repo:** not in his GitHub list
 - **Style:** stock ticker ui, poster typography, yellow accent
+- **Vault docs:** [AGENTS.md](../projects/slangdaq-game/AGENTS.md), [log.md](../projects/slangdaq-game/log.md)
 - **Tags:** #revolio-labs #own-project #browser-game #daily-challenge
 
 SLANGDAQ, "the culture exchange": a stock market for internet slang. Players get 1,000 play tokens, go long on slang they think is rising ($RIZZ, $DELU, $SKBD...) or short what's "cooked", claim a daily token drop and climb a leaderboard. Play money only.
@@ -196,6 +207,7 @@ SLANGDAQ, "the culture exchange": a stock market for internet slang. Players get
 - **Stack:** vanilla-js, web-audio, webgl
 - **Repo:** none (Vercel only)
 - **Style:** dystopian concert stage, red and black, film grain, anton display type
+- **Vault docs:** [AGENTS.md](../projects/runaway-light-rig/AGENTS.md), [log.md](../projects/runaway-light-rig/log.md)
 - **Tags:** #own-project #browser-game #music #rhythm-game
 
 Runaway Light Rig: a rhythm game where every note you hit fires a light rig in a dystopian concert set (kick wash, strobes, piano spot, halo, moving heads, lasers). Load your own track; notes come from its frequency bands. Easy to hard, play or watch mode, audio offset.
@@ -207,6 +219,7 @@ Runaway Light Rig: a rhythm game where every note you hit fires a light rig in a
 - **Made for:** to get better at chess by training on your own mistakes
 - **Stack:** nextjs
 - **Repo:** none (Vercel only)
+- **Vault docs:** [AGENTS.md](../projects/rookwise-chess-app/AGENTS.md), [log.md](../projects/rookwise-chess-app/log.md)
 - **Tags:** #pxlvzn #own-project #chess #web-app
 
 Rookwise ("chess, understood"): a local-first chess improvement workspace. Import your games, get analysis and insights, and follow a training plan built from your own mistakes.
@@ -219,6 +232,7 @@ Rookwise ("chess, understood"): a local-first chess improvement workspace. Impor
 - **Stack:** threejs
 - **Repo:** not in git (local folder)
 - **Style:** pixel art
+- **Vault docs:** [AGENTS.md](../projects/rohit-learns-ball/AGENTS.md), [log.md](../projects/rohit-learns-ball/log.md)
 - **Tags:** #revolio-labs #own-project #browser-game #pixel-art
 
 A fan-made pixel game: the Kasauli Tigers teach Rohit basketball the hard way. You dodge as Rohit or throw as the Tigers, with one ball and Jadoo's power. Built with three.js, deployed at rlb.revolio.media.
@@ -230,6 +244,7 @@ A fan-made pixel game: the Kasauli Tigers teach Rohit basketball the hard way. Y
 - **Made for:** the Revolio Media portfolio site, to show the studio's work
 - **Stack:** python, static-html, vanilla-js
 - **Repo:** https://github.com/YuvrajxGarg/revolio-media-website
+- **Vault docs:** [AGENTS.md](../projects/revolio-website/AGENTS.md), [log.md](../projects/revolio-website/log.md)
 - **Tags:** #own-project #portfolio #website
 
 revolio.in, the Revolio Media agency portfolio: 20 project stories, a filterable work wall and index, studio positioning, Revolio Mag, Dumb Biryani and an email-draft enquiry flow. Dependency-free static site generated by a Python script, built from the 43-page Revolio Media Deck 2026 and verified public sources.
@@ -275,6 +290,7 @@ Ledger: Revolio's post-shoot expense app for a production house. Invoices are co
 - **Stack:** threejs, vanilla-js, postprocessing
 - **Repo:** https://github.com/YuvrajxGarg/revolio-labs
 - **Style:** cozy 3d desk diorama, golden hour window light, scroll side-scroller
+- **Vault docs:** [AGENTS.md](../projects/revolio-labs-site/AGENTS.md), [log.md](../projects/revolio-labs-site/log.md)
 - **Tags:** #revolio-labs #own-project #threejs #creative-coding
 
 games.revolio.media: the Revolio Labs home as a scroll-driven three.js side-scroller along a window ledge. A TV and radio, a game shelf where cartridges slot into a console, a cutting mat of experiments (a dev board, a desk robot arm, the studio), an instant-photo booth, sticky notes and switchable lighting (golden hour, daylight, blue hour, night). Plain ES modules, no build step. An earlier version was a 3D room.
@@ -299,6 +315,7 @@ The Revolio Labs creative app (repo still called revolio-studio-2): an AI studio
 - **Stack:** nextjs
 - **Repo:** none (Vercel only, project 'bombed')
 - **Style:** lime accent on dark, comedy club poster, bold display type
+- **Vault docs:** [AGENTS.md](../projects/punchline-party-game/AGENTS.md), [log.md](../projects/punchline-party-game/log.md)
 - **Tags:** #pxlvzn #own-project #browser-game #party-game #daily-challenge
 
 Punchline: an online comedy party game for 2 to 8 friends on their own phones. The game sets up a joke, everyone writes the punchline, and an AI judge decides who killed and who bombed. Room codes, no sign-up, flavours from clean to after dark, a pass-and-play mode, a global Daily Drop prompt and leaderboards.
@@ -311,6 +328,7 @@ Punchline: an online comedy party game for 2 to 8 friends on their own phones. T
 - **Stack:** python, pyinstaller
 - **Repo:** https://github.com/YuvrajxGarg/pxl
 - **Style:** near-black surfaces, single lime accent
+- **Vault docs:** [AGENTS.md](../projects/pxl-app-hub/AGENTS.md), [log.md](../projects/pxl-app-hub/log.md)
 - **Tags:** #pxlvzn #own-project #desktop-app #open-source
 
 PXL: one desktop app (macOS and Windows) to discover, install, open and update every PXLVZN app (Dwn, Tag, Stm, Lut, Hop...), with screenshots and release notes. The app list comes from one apps.json that also feeds pxlvzn.in.
@@ -335,6 +353,7 @@ PEAKD is a daily "when did it peak?" browser game: five things a day (slang, ser
 - **Stack:** html, css
 - **Repo:** none (Vercel only)
 - **Style:** dark teal and paper, film grain, red accent
+- **Vault docs:** [AGENTS.md](../projects/npcs-on-strike-concept/AGENTS.md), [log.md](../projects/npcs-on-strike-concept/log.md)
 - **Tags:** #own-project #game-idea #concept #narrative-game
 
 A concept bible for a contained detective game: you have one night to find Niko, a background NPC who witnessed a deliberate deletion, in one living city district. Every NPC remembers how you treated them and may withhold clues or block routes. Covers story, district, obstacles, systems, production plan and a writers' room.
@@ -360,6 +379,7 @@ Munde Mode: a parody top-down Mumbai FDA raid simulator, the playable form of hi
 - **Stack:** html, css, vanilla-js
 - **Repo:** none (Vercel only)
 - **Style:** mumbai kaali-peeli illustration, dark teal and paper, receipt cards
+- **Vault docs:** [AGENTS.md](../projects/meter-down-concept/AGENTS.md), [log.md](../projects/meter-down-concept/log.md)
 - **Tags:** #own-project #game-idea #indian-setting #daily-challenge
 
 Meter Down: a daily Mumbai taxi game concept. You drive a kaali-peeli for six minutes with one AI passenger who has a hot take; read the person, speak in your own words, and at drop-off see how others handled them, the feed that shaped them and the real reporting behind the take. Weekly Driver Card shows your own patterns. The site has a scripted walkthrough, a grant pitch and a 12-month roadmap.
@@ -372,6 +392,7 @@ Meter Down: a daily Mumbai taxi game concept. You drive a kaali-peeli for six mi
 - **Stack:** python
 - **Repo:** https://github.com/YuvrajxGarg/lut
 - **Kit:** grade
+- **Vault docs:** [AGENTS.md](../projects/lut-colour-matcher/AGENTS.md), [log.md](../projects/lut-colour-matcher/log.md)
 - **Tags:** #pxlvzn #own-project #desktop-app #color-grading
 
 Lut: drop a reference shot and your clip, get a .cube LUT and a graded copy that matches the colour. Made for matching AI shots to real footage, B-cam to A-cam, or a blue drone clip. Local, macOS and Windows.
@@ -384,6 +405,7 @@ Lut: drop a reference shot and your clip, get a .cube LUT and a graded copy that
 - **Stack:** html, vanilla-js
 - **Repo:** https://github.com/YuvrajxGarg/Revolio-X (empty)
 - **Style:** acid green on near-black, film grain, serif italic accents
+- **Vault docs:** [AGENTS.md](../projects/idea-archive-site/AGENTS.md), [log.md](../projects/idea-archive-site/log.md)
 - **Tags:** #own-project #concept #interactive-film
 
 The Idea Archive ("Make some noise"): a visual archive of 25 original concepts across interactive film, games, AI, installations and audience-shaped stories, such as Eleven Cameras, The Singularity Tribunal, NPCs on Strike, Museum of Unbuilt Futures and Train No. 2100. People can filter, save, add ideas and move them through a production pipeline.
@@ -395,6 +417,7 @@ The Idea Archive ("Make some noise"): a visual archive of 25 original concepts a
 - **Made for:** AirDrop between any devices: Mac, PC and phones over Wi-Fi, no cloud
 - **Stack:** python
 - **Repo:** https://github.com/YuvrajxGarg/hop
+- **Vault docs:** [AGENTS.md](../projects/hop-file-transfer/AGENTS.md), [log.md](../projects/hop-file-transfer/log.md)
 - **Tags:** #pxlvzn #own-project #desktop-app #file-transfer
 
 Hop: AirDrop for every device. Send files between Mac, PC and any phone's browser straight over your Wi-Fi, end-to-end encrypted, any size, no cloud.
@@ -406,6 +429,7 @@ Hop: AirDrop for every device. Send files between Mac, PC and any phone's browse
 - **Made for:** to see how much time goes into Premiere Pro and After Effects
 - **Stack:** nextjs
 - **Repo:** none (Vercel only)
+- **Vault docs:** [AGENTS.md](../projects/frame-tracker-dashboard/AGENTS.md), [log.md](../projects/frame-tracker-dashboard/log.md)
 - **Tags:** #own-project #adobe #plugin
 
 Frame Tracker: a dashboard for an Adobe plugin that tracks time spent in Premiere Pro and After Effects, with sign-in.
@@ -439,6 +463,7 @@ An interactive web pitch deck, "Emergent x Revolio": a content strategy built on
 - **Made for:** first coding projects: bots for Discord servers, where learning to code started
 - **Stack:** nodejs, discord.js
 - **Repo:** https://github.com/YuvrajxGarg/sarpanch
+- **Vault docs:** [AGENTS.md](../projects/early-discord-bots/AGENTS.md), [log.md](../projects/early-discord-bots/log.md)
 - **Tags:** #own-project #discord #nodejs
 
 His first coding projects (2021 to 2023): Discord bots in discord.js, including KHALIBOT, the DISLORD series, ModMail bots, an auto-setup bot and Sarpanch, a multipurpose bot with command, slash-command, button and cooldown handlers, made with Team Troubleshooters.
@@ -451,6 +476,7 @@ His first coding projects (2021 to 2023): Discord bots in discord.js, including 
 - **Stack:** swiftui, electron, yt-dlp, ffmpeg
 - **Repo:** https://github.com/YuvrajxGarg/dwn
 - **Kit:** edit
+- **Vault docs:** [AGENTS.md](../projects/dwn-downloader/AGENTS.md), [log.md](../projects/dwn-downloader/log.md)
 - **Tags:** #pxlvzn #own-project #desktop-app
 
 Dwn: download videos, songs, playlists and transcripts from YouTube, TikTok, Instagram, X, SoundCloud and 1,000+ sites. Native SwiftUI on macOS, Electron on Windows, on a local yt-dlp + FFmpeg engine. H.264/HEVC/ProRes up to 8K, trim before download on a filmstrip timeline, cloud drives via rclone, one-click updates.
@@ -462,6 +488,7 @@ Dwn: download videos, songs, playlists and transcripts from YouTube, TikTok, Ins
 - **Made for:** to browse local files and Google Drive side by side and move things between them
 - **Stack:** python
 - **Repo:** https://github.com/YuvrajxGarg/DriveDesk
+- **Vault docs:** [AGENTS.md](../projects/drivedesk-file-manager/AGENTS.md), [log.md](../projects/drivedesk-file-manager/log.md)
 - **Tags:** #own-project #desktop-app #google-drive
 
 DriveDesk: a desktop file manager with side-by-side local and cloud browsing. Google Drive is native (sign-in, My Drive, Shared with me, transfers, previewable folder sync); other clouds via optional rclone. Windows installer and macOS DMG.
@@ -473,6 +500,7 @@ DriveDesk: a desktop file manager with side-by-side local and cloud browsing. Go
 - **Made for:** to clear caches and free up disk space, with a UI that's nice to use
 - **Repo:** none
 - **Next:** List the caches worth clearing on the Mac and the Windows PC, editing caches first (Premiere media cache, After Effects disk cache, DaVinci cache) then dev caches; Build the scan screen from the Storage scanner UI reference: one dark card, a dot-matrix bar by category, one clear action per category; Decide whether it ships inside the PXL app hub
+- **Vault docs:** [AGENTS.md](../projects/disk-cleanup-app/AGENTS.md), [log.md](../projects/disk-cleanup-app/log.md)
 - **Tags:** #product-idea #desktop-app #ui
 
 A disk utility app to scan storage, remove caches and clean up the disk. The UI to aim for is the Storage scanner UI reference: one dark card, a glowing dot-matrix storage bar by category, plain-language explanations and a one-click action per category.
@@ -484,6 +512,7 @@ A disk utility app to scan storage, remove caches and clean up the disk. The UI 
 - **Made for:** a whiteboard for thinking that sits behind your windows like a desk mat, with no account
 - **Stack:** electron, typescript, zustand, perfect-freehand
 - **Repo:** https://github.com/YuvrajxGarg/CanvasFlow
+- **Vault docs:** [AGENTS.md](../projects/canvasflow-whiteboard/AGENTS.md), [log.md](../projects/canvasflow-whiteboard/log.md)
 - **Tags:** #pxlvzn #own-project #desktop-app #productivity
 
 CanvasFlow: an infinite-canvas desktop whiteboard for thinking, not presenting. Boards are plain local files, no account. Its signature is an always-on-bottom window mode, so the board sits behind your windows like a desk mat. Shapes, sticky notes, code blocks, embeds, connectors and freehand strokes. Windows first.
@@ -507,6 +536,7 @@ BulkBros: a private app for Yuvraj and his roommate on a lean bulk. Shared veget
 - **Stack:** threejs
 - **Repo:** none (Vercel only)
 - **Style:** graffiti street court, spray paint type
+- **Vault docs:** [AGENTS.md](../projects/bonk-court-game/AGENTS.md), [log.md](../projects/bonk-court-game/log.md)
 - **Tags:** #own-project #browser-game #basketball #threejs
 
 Bonk Court: a street-court basketball shooter. Drag up and release to shoot into the green zone; a 60-second run against the clock or free shoot, with makes, swishes, accuracy and best streak. Graffiti-style type.

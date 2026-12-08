@@ -50,6 +50,7 @@ _Colour: LUTs, grading and colour matching_
 - **Stack:** python
 - **Repo:** https://github.com/YuvrajxGarg/lut
 - **Kit:** grade
+- **Vault docs:** [AGENTS.md](../projects/lut-colour-matcher/AGENTS.md), [log.md](../projects/lut-colour-matcher/log.md)
 - **Tags:** #pxlvzn #own-project #desktop-app #color-grading
 
 Lut: drop a reference shot and your clip, get a .cube LUT and a graded copy that matches the colour. Made for matching AI shots to real footage, B-cam to A-cam, or a blue drone clip. Local, macOS and Windows.
@@ -76,6 +77,7 @@ OmniVoice is an open-source text-to-speech model from Xiaomi AI Lab's Next-gen K
 - **Stack:** python, demucs
 - **Repo:** https://github.com/YuvrajxGarg/stm
 - **Kit:** sound, edit
+- **Vault docs:** [AGENTS.md](../projects/stm-stem-splitter/AGENTS.md), [log.md](../projects/stm-stem-splitter/log.md)
 - **Tags:** #pxlvzn #own-project #desktop-app #audio
 
 Stm: split any song into vocals, drums, bass and other stems with the Demucs model on your own GPU. macOS and Windows.
@@ -498,6 +500,7 @@ _Shoot: camera, lenses, lighting, DIT and card offloads_
 - **Style:** dark menu bar popover, blue primary button, plain status sentence
 - **Kit:** shoot
 - **Next:** Write down what "safe to format" means: every clip on the card is on the drive with the same size and checksum; Prototype the compare step against a real card offload and a T7-style working drive; Sketch the menu bar popover from the backed reference (card, working drive, one plain status sentence)
+- **Vault docs:** [AGENTS.md](../projects/dit-offload-checker-idea/AGENTS.md), [log.md](../projects/dit-offload-checker-idea/log.md)
 - **Tags:** #pxlvzn #product-idea #desktop-app
 
 ![screenshot](./dit-offload-checker-idea.jpg)
@@ -546,6 +549,7 @@ Udayan Walvekar (@udayan_w) says a polished GrowthX YouTube video, "I Read This 
 - **Stack:** python, demucs
 - **Repo:** https://github.com/YuvrajxGarg/stm
 - **Kit:** sound, edit
+- **Vault docs:** [AGENTS.md](../projects/stm-stem-splitter/AGENTS.md), [log.md](../projects/stm-stem-splitter/log.md)
 - **Tags:** #pxlvzn #own-project #desktop-app #audio
 
 Stm: split any song into vocals, drums, bass and other stems with the Demucs model on your own GPU. macOS and Windows.
@@ -558,6 +562,7 @@ Stm: split any song into vocals, drums, bass and other stems with the Demucs mod
 - **Stack:** swiftui, electron, yt-dlp, ffmpeg
 - **Repo:** https://github.com/YuvrajxGarg/dwn
 - **Kit:** edit
+- **Vault docs:** [AGENTS.md](../projects/dwn-downloader/AGENTS.md), [log.md](../projects/dwn-downloader/log.md)
 - **Tags:** #pxlvzn #own-project #desktop-app
 
 Dwn: download videos, songs, playlists and transcripts from YouTube, TikTok, Instagram, X, SoundCloud and 1,000+ sites. Native SwiftUI on macOS, Electron on Windows, on a local yt-dlp + FFmpeg engine. H.264/HEVC/ProRes up to 8K, trim before download on a filmstrip timeline, cloud drives via rclone, one-click updates.
