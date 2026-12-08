@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
-# Builds the clean "brain-starter" engine (no notes, no personal data) from this repo's main,
+# Builds the clean "brain" starter engine (no notes, no personal data) from this repo's main,
 # for the "Make your own brain" site (brain.pxlvzn.in, setup-site/). Usage:
 #   bash scripts/make_starter.sh <out-dir>        # writes a fresh tree into <out-dir>
-# Then commit <out-dir> and push it to YuvrajxGarg/brain-starter (a public template repo).
+# Then commit <out-dir> and push it to YuvrajxGarg/brain (a public template repo).
 # Keeps: every script, api/, site/, tools/, skills, rules. Drops: notes, projects, logs,
 # canvases, digests, suggestions, health history, personal curated text.
 set -euo pipefail

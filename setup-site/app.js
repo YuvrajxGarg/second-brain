@@ -4,7 +4,7 @@
 "use strict";
 
 // ---------------------------------------------------------------- config
-const STARTER = "https://github.com/YuvrajxGarg/brain-starter"; // clean engine, no notes
+const STARTER = "https://github.com/YuvrajxGarg/brain"; // clean engine, no notes (built by scripts/make_starter.sh)
 const DEMO_BRAIN = "vault.pxlvzn.in"; // Yuvraj's own brain: public and read-only, nice to try
 const PH_BRAIN = "YOUR-BRAIN.vercel.app";
 const PH_READER = "https://YOUR-READER.vercel.app/mcp/YOUR-PASSWORD";
