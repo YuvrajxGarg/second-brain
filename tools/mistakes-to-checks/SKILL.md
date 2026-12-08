@@ -17,7 +17,7 @@ This sits on top of the existing setup. It adds no new system:
 - **Checks** live in two places:
   - one project: `Documents/Vault/<Project>/checks.md` (the vault sync carries it to
     `projects/<slug>/checks.md` in the brain);
-  - every agent, or the brain repo itself: `CHECKS.md` in YuvrajxGarg/second-brain.
+  - every agent, or the brain repo itself: `CHECKS.md` in YuvrajxGarg/vault.
 - **Reading them**: Second Brain MCP `get_checks` (with the project slug), or the files.
 
 ## The fix ladder
@@ -120,7 +120,7 @@ machines read it there).
 ## Where to write without file access
 
 - With a GitHub connector: commit `checks: <project> <date>` to `main` in
-  YuvrajxGarg/second-brain (`CHECKS.md`, or `projects/<slug>/checks.md` for a
+  YuvrajxGarg/vault (`CHECKS.md`, or `projects/<slug>/checks.md` for a
   `share: full` project). The next vault sync copies a project's file down into the
   vault. For a private project, give him the row instead.
 - Otherwise: give him the row in one block and say which file it goes in.

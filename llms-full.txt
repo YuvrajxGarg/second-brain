@@ -2399,7 +2399,7 @@ whether to smooth the hair texture.
 - [[revolio-media-studio]]: the studio this job was for
 - [[agent-mistakes-to-checks]]: same idea of turning agent mistakes into standing checks
 
-vault docs (full text via MCP fetch or https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/<path>): projects/album-cover-composite/AGENTS.md, projects/album-cover-composite/log.md
+vault docs (full text via MCP fetch or https://raw.githubusercontent.com/YuvrajxGarg/vault/main/<path>): projects/album-cover-composite/AGENTS.md, projects/album-cover-composite/log.md
 
 ============================================================
 Tabworthy site directory  (topics/tech/tabworthy-site-directory.md)
@@ -3158,7 +3158,7 @@ Suggested first steps (edit freely):
 - Label: [[pxlvzn-label]]
 - [[transition-plugin-idea]]: another tool idea for editors
 
-vault docs (full text via MCP fetch or https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/<path>): projects/dit-offload-checker-idea/AGENTS.md, projects/dit-offload-checker-idea/log.md
+vault docs (full text via MCP fetch or https://raw.githubusercontent.com/YuvrajxGarg/vault/main/<path>): projects/dit-offload-checker-idea/AGENTS.md, projects/dit-offload-checker-idea/log.md
 
 ============================================================
 Claude live UI comments  (topics/ai/claude-live-ui-comments.md)
@@ -3272,7 +3272,7 @@ For context, should we add like all the projects that I've already made with the
 - [[pxlvzn-label]]: a PXLVZN project
 - [[pxl-app-hub]]: the PXLVZN app hub
 
-vault docs (full text via MCP fetch or https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/<path>): projects/pxlengine-3d-engine/AGENTS.md, projects/pxlengine-3d-engine/log.md
+vault docs (full text via MCP fetch or https://raw.githubusercontent.com/YuvrajxGarg/vault/main/<path>): projects/pxlengine-3d-engine/AGENTS.md, projects/pxlengine-3d-engine/log.md
 
 ============================================================
 Wedding co-op game  (topics/gamedev/wedding-co-op-game.md)
@@ -3293,7 +3293,7 @@ A custom co-op game made for a couple's wedding, built in Unity and exported to 
 ## Raw
 (Imported from his GitHub and Vercel accounts on 2026-11-12, after he asked: "add all the projects that I've already made ... from my GitHub and my Vercel account ... for the context of the second brain and for the agents to pick from.")
 
-vault docs (full text via MCP fetch or https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/<path>): projects/wedding-co-op-game/AGENTS.md, projects/wedding-co-op-game/log.md
+vault docs (full text via MCP fetch or https://raw.githubusercontent.com/YuvrajxGarg/vault/main/<path>): projects/wedding-co-op-game/AGENTS.md, projects/wedding-co-op-game/log.md
 
 ============================================================
 Vinyl for Windows  (topics/tech/vinyl-for-windows.md)
@@ -3378,7 +3378,7 @@ tags: own-project, game-idea, concept, party-game
 ## Notes
 - Linked from [[idea-archive-site]].
 
-vault docs (full text via MCP fetch or https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/<path>): projects/the-outsider-concept/AGENTS.md, projects/the-outsider-concept/log.md
+vault docs (full text via MCP fetch or https://raw.githubusercontent.com/YuvrajxGarg/vault/main/<path>): projects/the-outsider-concept/AGENTS.md, projects/the-outsider-concept/log.md
 
 ============================================================
 TapMac trackpad app  (topics/design/tapmac-trackpad-app.md)
@@ -3427,7 +3427,7 @@ Tag: strips C2PA Content Credentials, "made with AI" labels and generator metada
 ## Notes
 - Label: [[pxlvzn-label]].
 
-vault docs (full text via MCP fetch or https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/<path>): projects/tag-ai-tag-remover/AGENTS.md, projects/tag-ai-tag-remover/log.md
+vault docs (full text via MCP fetch or https://raw.githubusercontent.com/YuvrajxGarg/vault/main/<path>): projects/tag-ai-tag-remover/AGENTS.md, projects/tag-ai-tag-remover/log.md
 
 ============================================================
 TV Stack toy  (topics/gamedev/tv-stack-music-toy.md)
@@ -3448,7 +3448,7 @@ TV Stack: play a wall of TVs like an instrument. Every key is a note and a scree
 ## Raw
 (Imported from his GitHub and Vercel accounts on 2026-11-12, after he asked: "add all the projects that I've already made ... from my GitHub and my Vercel account ... for the context of the second brain and for the agents to pick from.")
 
-vault docs (full text via MCP fetch or https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/<path>): projects/tv-stack-music-toy/AGENTS.md, projects/tv-stack-music-toy/log.md
+vault docs (full text via MCP fetch or https://raw.githubusercontent.com/YuvrajxGarg/vault/main/<path>): projects/tv-stack-music-toy/AGENTS.md, projects/tv-stack-music-toy/log.md
 
 ============================================================
 Storage scanner UI  (topics/design/storage-scanner-ui.md)
@@ -3507,7 +3507,7 @@ Stm: split any song into vocals, drums, bass and other stems with the Demucs mod
 - Label: [[pxlvzn-label]].
 - [[omnivoice-voice-cloning]]: both audio
 
-vault docs (full text via MCP fetch or https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/<path>): projects/stm-stem-splitter/AGENTS.md, projects/stm-stem-splitter/log.md
+vault docs (full text via MCP fetch or https://raw.githubusercontent.com/YuvrajxGarg/vault/main/<path>): projects/stm-stem-splitter/AGENTS.md, projects/stm-stem-splitter/log.md
 
 ============================================================
 Social Reader MCP  (topics/ai/social-reader-mcp.md)
@@ -3530,7 +3530,7 @@ Social Reader: his own hosted MCP connector that reads X/Twitter posts and threa
 ## Notes
 - Used by [[second-brain-repo]].
 
-vault docs (full text via MCP fetch or https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/<path>): projects/social-reader-mcp/AGENTS.md, projects/social-reader-mcp/log.md
+vault docs (full text via MCP fetch or https://raw.githubusercontent.com/YuvrajxGarg/vault/main/<path>): projects/social-reader-mcp/AGENTS.md, projects/social-reader-mcp/log.md
 
 ============================================================
 Sixer cricket game  (topics/gamedev/sixer-cricket-game.md)
@@ -3553,7 +3553,7 @@ Sixer: a quick three.js cricket batting game. Time your swing as the ball reache
 ## Notes
 - Same cricket taste as [[thechase500-cricket-chase-game]] and [[cricle-daily-cricket-guessing-game]].
 
-vault docs (full text via MCP fetch or https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/<path>): projects/sixer-cricket-game/AGENTS.md, projects/sixer-cricket-game/log.md
+vault docs (full text via MCP fetch or https://raw.githubusercontent.com/YuvrajxGarg/vault/main/<path>): projects/sixer-cricket-game/AGENTS.md, projects/sixer-cricket-game/log.md
 
 ============================================================
 Sharma Sweets 3D style  (topics/gamedev/sharma-sweets-3d-shopfront.md)
@@ -3613,7 +3613,7 @@ This second brain: every link, idea and reference he dumps in chat filed as one 
 - [[obsidian-hermes-agent-workflow]]: another agent-ready knowledge vault
 - [[agent-skill-drift-habits]]: same notes-in-git agent setup
 
-vault docs (full text via MCP fetch or https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/<path>): projects/second-brain-repo/AGENTS.md, projects/second-brain-repo/log.md
+vault docs (full text via MCP fetch or https://raw.githubusercontent.com/YuvrajxGarg/vault/main/<path>): projects/second-brain-repo/AGENTS.md, projects/second-brain-repo/log.md
 
 ============================================================
 Saturday off tracker  (topics/revolio/saturday-off-tracker.md)
@@ -3659,7 +3659,7 @@ SLANGDAQ, "the culture exchange": a stock market for internet slang. Players get
 - Listed as a Revolio Labs game. Sister game: [[peakd-game]].
 - [[revolio-labs]]: a Revolio Labs game
 
-vault docs (full text via MCP fetch or https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/<path>): projects/slangdaq-game/AGENTS.md, projects/slangdaq-game/log.md
+vault docs (full text via MCP fetch or https://raw.githubusercontent.com/YuvrajxGarg/vault/main/<path>): projects/slangdaq-game/AGENTS.md, projects/slangdaq-game/log.md
 
 ============================================================
 Runaway Light Rig  (topics/gamedev/runaway-light-rig.md)
@@ -3680,7 +3680,7 @@ Runaway Light Rig: a rhythm game where every note you hit fires a light rig in a
 ## Raw
 (Imported from his GitHub and Vercel accounts on 2026-11-12, after he asked: "add all the projects that I've already made ... from my GitHub and my Vercel account ... for the context of the second brain and for the agents to pick from.")
 
-vault docs (full text via MCP fetch or https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/<path>): projects/runaway-light-rig/AGENTS.md, projects/runaway-light-rig/log.md
+vault docs (full text via MCP fetch or https://raw.githubusercontent.com/YuvrajxGarg/vault/main/<path>): projects/runaway-light-rig/AGENTS.md, projects/runaway-light-rig/log.md
 
 ============================================================
 Rookwise chess app  (topics/learning/rookwise-chess-app.md)
@@ -3704,7 +3704,7 @@ Rookwise ("chess, understood"): a local-first chess improvement workspace. Impor
 - His workspace name on it is YuvrajXIX.
 - [[pxlvzn-label]]: a PXLVZN app
 
-vault docs (full text via MCP fetch or https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/<path>): projects/rookwise-chess-app/AGENTS.md, projects/rookwise-chess-app/log.md
+vault docs (full text via MCP fetch or https://raw.githubusercontent.com/YuvrajxGarg/vault/main/<path>): projects/rookwise-chess-app/AGENTS.md, projects/rookwise-chess-app/log.md
 
 ============================================================
 Rohit Learns Ball  (topics/revolio/rohit-learns-ball.md)
@@ -3729,7 +3729,7 @@ A fan-made pixel game: the Kasauli Tigers teach Rohit basketball the hard way. Y
 - Riffs on the film Koi... Mil Gaya (Rohit, Jadoo, Kasauli).
 - [[revolio-labs]]: a Revolio Labs game
 
-vault docs (full text via MCP fetch or https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/<path>): projects/rohit-learns-ball/AGENTS.md, projects/rohit-learns-ball/log.md
+vault docs (full text via MCP fetch or https://raw.githubusercontent.com/YuvrajxGarg/vault/main/<path>): projects/rohit-learns-ball/AGENTS.md, projects/rohit-learns-ball/log.md
 
 ============================================================
 Revolio website  (topics/revolio/revolio-website.md)
@@ -3752,7 +3752,7 @@ revolio.in, the Revolio Media agency portfolio: 20 project stories, a filterable
 ## Notes
 - Company: [[revolio-media-studio]].
 
-vault docs (full text via MCP fetch or https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/<path>): projects/revolio-website/AGENTS.md, projects/revolio-website/log.md
+vault docs (full text via MCP fetch or https://raw.githubusercontent.com/YuvrajxGarg/vault/main/<path>): projects/revolio-website/AGENTS.md, projects/revolio-website/log.md
 
 ============================================================
 Revolio Studio v1  (topics/revolio/revolio-studio-v1.md)
@@ -3864,7 +3864,7 @@ games.revolio.media: the Revolio Labs home as a scroll-driven three.js side-scro
 - Company: [[revolio-labs]].
 - [[animejs-v5-animation-editor]]: web animation for the Labs site
 
-vault docs (full text via MCP fetch or https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/<path>): projects/revolio-labs-site/AGENTS.md, projects/revolio-labs-site/log.md
+vault docs (full text via MCP fetch or https://raw.githubusercontent.com/YuvrajxGarg/vault/main/<path>): projects/revolio-labs-site/AGENTS.md, projects/revolio-labs-site/log.md
 
 ============================================================
 Revolio Labs app  (topics/revolio/revolio-labs-app.md)
@@ -3940,7 +3940,7 @@ Punchline: an online comedy party game for 2 to 8 friends on their own phones. T
 ## Notes
 - Listed on games.pxlvzn.in. Label: [[pxlvzn-label]].
 
-vault docs (full text via MCP fetch or https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/<path>): projects/punchline-party-game/AGENTS.md, projects/punchline-party-game/log.md
+vault docs (full text via MCP fetch or https://raw.githubusercontent.com/YuvrajxGarg/vault/main/<path>): projects/punchline-party-game/AGENTS.md, projects/punchline-party-game/log.md
 
 ============================================================
 Perfolios portfolio directory  (topics/design/perfolios-portfolio-directory.md)
@@ -4039,7 +4039,7 @@ For context, should we add like all the projects that I've already made with the
 - Label: [[pxlvzn-label]].
 - [[disk-cleanup-app]]: a desktop utility for the hub
 
-vault docs (full text via MCP fetch or https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/<path>): projects/pxl-app-hub/AGENTS.md, projects/pxl-app-hub/log.md
+vault docs (full text via MCP fetch or https://raw.githubusercontent.com/YuvrajxGarg/vault/main/<path>): projects/pxl-app-hub/AGENTS.md, projects/pxl-app-hub/log.md
 
 ============================================================
 PEAKD game  (topics/revolio/peakd-game.md)
@@ -4115,7 +4115,7 @@ A concept bible for a contained detective game: you have one night to find Niko,
 - Part of [[idea-archive-site]].
 - [[quorum-godot-devlog]]: both narrative-game
 
-vault docs (full text via MCP fetch or https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/<path>): projects/npcs-on-strike-concept/AGENTS.md, projects/npcs-on-strike-concept/log.md
+vault docs (full text via MCP fetch or https://raw.githubusercontent.com/YuvrajxGarg/vault/main/<path>): projects/npcs-on-strike-concept/AGENTS.md, projects/npcs-on-strike-concept/log.md
 
 ============================================================
 Munde Mode game  (topics/revolio/munde-mode-game.md)
@@ -4171,7 +4171,7 @@ Meter Down: a daily Mumbai taxi game concept. You drive a kaali-peeli for six mi
 ## Notes
 - Concept site, not playable yet.
 
-vault docs (full text via MCP fetch or https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/<path>): projects/meter-down-concept/AGENTS.md, projects/meter-down-concept/log.md
+vault docs (full text via MCP fetch or https://raw.githubusercontent.com/YuvrajxGarg/vault/main/<path>): projects/meter-down-concept/AGENTS.md, projects/meter-down-concept/log.md
 
 ============================================================
 Lut colour matcher  (topics/tech/lut-colour-matcher.md)
@@ -4195,7 +4195,7 @@ Lut: drop a reference shot and your clip, get a .cube LUT and a graded copy that
 ## Notes
 - Label: [[pxlvzn-label]].
 
-vault docs (full text via MCP fetch or https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/<path>): projects/lut-colour-matcher/AGENTS.md, projects/lut-colour-matcher/log.md
+vault docs (full text via MCP fetch or https://raw.githubusercontent.com/YuvrajxGarg/vault/main/<path>): projects/lut-colour-matcher/AGENTS.md, projects/lut-colour-matcher/log.md
 
 ============================================================
 Lens focal length guide  (topics/ai/lens-focal-length-guide.md)
@@ -4283,7 +4283,7 @@ The Idea Archive ("Make some noise"): a visual archive of 25 original concepts a
 - Deep dives: [[npcs-on-strike-concept]], [[the-outsider-concept]].
 - [[revolio-media-studio]]: the studio behind it
 
-vault docs (full text via MCP fetch or https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/<path>): projects/idea-archive-site/AGENTS.md, projects/idea-archive-site/log.md
+vault docs (full text via MCP fetch or https://raw.githubusercontent.com/YuvrajxGarg/vault/main/<path>): projects/idea-archive-site/AGENTS.md, projects/idea-archive-site/log.md
 
 ============================================================
 Hop file transfer  (topics/tech/hop-file-transfer.md)
@@ -4307,7 +4307,7 @@ Hop: AirDrop for every device. Send files between Mac, PC and any phone's browse
 - Related: [[ferry-file-manager]]. Label: [[pxlvzn-label]].
 - [[dit-offload-checker-idea]]: PXLVZN file-moving app
 
-vault docs (full text via MCP fetch or https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/<path>): projects/hop-file-transfer/AGENTS.md, projects/hop-file-transfer/log.md
+vault docs (full text via MCP fetch or https://raw.githubusercontent.com/YuvrajxGarg/vault/main/<path>): projects/hop-file-transfer/AGENTS.md, projects/hop-file-transfer/log.md
 
 ============================================================
 Frame Tracker dashboard  (topics/video-editing/frame-tracker-dashboard.md)
@@ -4331,7 +4331,7 @@ Frame Tracker: a dashboard for an Adobe plugin that tracks time spent in Premier
 - Vercel project name: framelink. Built for an editor's workflow, like the rest of his video tooling.
 - [[transition-plugin-idea]]: another Adobe plugin idea
 
-vault docs (full text via MCP fetch or https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/<path>): projects/frame-tracker-dashboard/AGENTS.md, projects/frame-tracker-dashboard/log.md
+vault docs (full text via MCP fetch or https://raw.githubusercontent.com/YuvrajxGarg/vault/main/<path>): projects/frame-tracker-dashboard/AGENTS.md, projects/frame-tracker-dashboard/log.md
 
 ============================================================
 Ferry file manager  (topics/tech/ferry-file-manager.md)
@@ -4395,7 +4395,7 @@ His first coding projects (2021 to 2023): Discord bots in discord.js, including 
 ## Notes
 - Same era, small web experiments: an Image editor (HTML/JS filters, 2022), a Notion widget and a Twitter customer-finder script.
 
-vault docs (full text via MCP fetch or https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/<path>): projects/early-discord-bots/AGENTS.md, projects/early-discord-bots/log.md
+vault docs (full text via MCP fetch or https://raw.githubusercontent.com/YuvrajxGarg/vault/main/<path>): projects/early-discord-bots/AGENTS.md, projects/early-discord-bots/log.md
 
 ============================================================
 Dwn downloader  (topics/video-editing/dwn-downloader.md)
@@ -4419,7 +4419,7 @@ Dwn: download videos, songs, playlists and transcripts from YouTube, TikTok, Ins
 ## Notes
 - Label: [[pxlvzn-label]].
 
-vault docs (full text via MCP fetch or https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/<path>): projects/dwn-downloader/AGENTS.md, projects/dwn-downloader/log.md
+vault docs (full text via MCP fetch or https://raw.githubusercontent.com/YuvrajxGarg/vault/main/<path>): projects/dwn-downloader/AGENTS.md, projects/dwn-downloader/log.md
 
 ============================================================
 DriveDesk file manager  (topics/tech/drivedesk-file-manager.md)
@@ -4438,7 +4438,7 @@ DriveDesk: a desktop file manager with side-by-side local and cloud browsing. Go
 ## Raw
 (Imported from his GitHub and Vercel accounts on 2026-11-12, after he asked: "add all the projects that I've already made ... from my GitHub and my Vercel account ... for the context of the second brain and for the agents to pick from.")
 
-vault docs (full text via MCP fetch or https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/<path>): projects/drivedesk-file-manager/AGENTS.md, projects/drivedesk-file-manager/log.md
+vault docs (full text via MCP fetch or https://raw.githubusercontent.com/YuvrajxGarg/vault/main/<path>): projects/drivedesk-file-manager/AGENTS.md, projects/drivedesk-file-manager/log.md
 
 ============================================================
 Disk cleanup app  (topics/tech/disk-cleanup-app.md)
@@ -4468,7 +4468,7 @@ Suggested first steps (edit freely):
 - UI reference: [[storage-scanner-ui]]
 - [[pxl-app-hub]]: where PXLVZN apps get installed and updated, a likely home for it
 
-vault docs (full text via MCP fetch or https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/<path>): projects/disk-cleanup-app/AGENTS.md, projects/disk-cleanup-app/log.md
+vault docs (full text via MCP fetch or https://raw.githubusercontent.com/YuvrajxGarg/vault/main/<path>): projects/disk-cleanup-app/AGENTS.md, projects/disk-cleanup-app/log.md
 
 ============================================================
 CanvasFlow whiteboard  (topics/tech/canvasflow-whiteboard.md)
@@ -4491,7 +4491,7 @@ CanvasFlow: an infinite-canvas desktop whiteboard for thinking, not presenting. 
 ## Notes
 - Label: [[pxlvzn-label]].
 
-vault docs (full text via MCP fetch or https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/<path>): projects/canvasflow-whiteboard/AGENTS.md, projects/canvasflow-whiteboard/log.md
+vault docs (full text via MCP fetch or https://raw.githubusercontent.com/YuvrajxGarg/vault/main/<path>): projects/canvasflow-whiteboard/AGENTS.md, projects/canvasflow-whiteboard/log.md
 
 ============================================================
 BulkBros gym app  (topics/health/bulkbros-gym-app.md)
@@ -4537,7 +4537,7 @@ Bonk Court: a street-court basketball shooter. Drag up and release to shoot into
 ## Notes
 - [[shopify-bfcm-skate-game]]: three.js browser sports games
 
-vault docs (full text via MCP fetch or https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/<path>): projects/bonk-court-game/AGENTS.md, projects/bonk-court-game/log.md
+vault docs (full text via MCP fetch or https://raw.githubusercontent.com/YuvrajxGarg/vault/main/<path>): projects/bonk-court-game/AGENTS.md, projects/bonk-court-game/log.md
 
 ============================================================
 TikTok slideshow playbook  (topics/business/tiktok-slideshow-app-marketing.md)

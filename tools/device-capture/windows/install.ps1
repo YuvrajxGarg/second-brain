@@ -7,7 +7,7 @@
 $ErrorActionPreference = "Stop"
 $dest = Join-Path $env:LOCALAPPDATA "BrainCapture"
 New-Item -ItemType Directory -Force -Path $dest | Out-Null
-$raw = "https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/tools/device-capture/windows"
+$raw = "https://raw.githubusercontent.com/YuvrajxGarg/vault/main/tools/device-capture/windows"
 foreach ($f in "brain-capture.ps1", "brain-tray.ps1") {
   $src = if ($PSScriptRoot) { Join-Path $PSScriptRoot $f } else { "" }
   if ($src -and (Test-Path $src)) { Copy-Item $src (Join-Path $dest $f) -Force }

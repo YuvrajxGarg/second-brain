@@ -3,7 +3,7 @@
 Save things to the brain without opening Claude: share a link or screenshot from any
 iPhone app, press the Action Button and talk, or hit a hotkey on the Mac or PC.
 
-Everything goes to one small endpoint, `https://brainy.pxlvzn.in/api/capture`
+Everything goes to one small endpoint, `https://vault.pxlvzn.in/api/capture`
 (`api/capture.js`), which drops the capture into `inbox/` with `status: unsorted`,
 exactly like the browser extension. The next Claude thread (or "sort my inbox") files
 it with a topic, tags and a summary. If the link is already in the brain, nothing new
@@ -71,7 +71,7 @@ actions in order (search for each name in the action search bar):
    ```
 5. **Ask for Input**: Text, prompt `Why save this? (optional)`. You can leave it blank
    when it asks.
-6. **Get Contents of URL**: URL `https://brainy.pxlvzn.in/api/capture`. Tap the arrow:
+6. **Get Contents of URL**: URL `https://vault.pxlvzn.in/api/capture`. Tap the arrow:
    - Method: **POST**
    - Headers → Add new header: Key `Authorization`, Text `Bearer YOUR_KEY`
      (the word Bearer, a space, then your key). Only this one header: an empty
@@ -125,7 +125,7 @@ Screen or Lock Screen as a widget.
 1. In Terminal, one time:
 
    ```sh
-   curl -fsSL https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/tools/device-capture/mac/install.sh | bash
+   curl -fsSL https://raw.githubusercontent.com/YuvrajxGarg/vault/main/tools/device-capture/mac/install.sh | bash
    ```
 
    It copies `brain-capture.sh` to `~/.brain-capture/`, asks for your key (paste it,
@@ -179,7 +179,7 @@ right-click item:
 1. Open **PowerShell** (Start → type PowerShell) and paste, one time:
 
    ```powershell
-   irm https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/tools/device-capture/windows/install.ps1 -OutFile $env:TEMP\brain-install.ps1; powershell -ExecutionPolicy Bypass -File $env:TEMP\brain-install.ps1
+   irm https://raw.githubusercontent.com/YuvrajxGarg/vault/main/tools/device-capture/windows/install.ps1 -OutFile $env:TEMP\brain-install.ps1; powershell -ExecutionPolicy Bypass -File $env:TEMP\brain-install.ps1
    ```
 
    It copies the scripts to `%LOCALAPPDATA%\BrainCapture`, asks for your key, tests it
@@ -212,11 +212,11 @@ second to fire the first time after login.
 
 ```sh
 # test the key
-curl -H "Authorization: Bearer $KEY" https://brainy.pxlvzn.in/api/capture
+curl -H "Authorization: Bearer $KEY" https://vault.pxlvzn.in/api/capture
 # save something
 curl -X POST -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
   -d '{"text":"https://example.com","note":"why I saved it","via":"curl"}' \
-  https://brainy.pxlvzn.in/api/capture
+  https://vault.pxlvzn.in/api/capture
 ```
 
 JSON fields: `text` (a link, text or a voice transcript), `note` (your words about it),

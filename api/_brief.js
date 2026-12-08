@@ -13,7 +13,7 @@
 //   ideaToProject(idea, notes, opts)    files for a new projects/<slug>/ from an idea note
 //   markIdeaStarted(text, dir, today)   the idea note's text after it became a project
 
-const SITE = "https://brainy.pxlvzn.in";
+const SITE = "https://vault.pxlvzn.in";
 const REFS = ["style-ref", "website-ref", "game-ref", "library", "asset-source", "tool", "technique", "advice"];
 const NOT_PILE = new Set(["project", "org", "idea", "todo", "thought"]);
 const CLOSED = /archiv|done|dropped|shipped|paused|abandon/i;

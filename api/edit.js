@@ -1,12 +1,12 @@
 // Edit API for the graph site: lets Yuvraj change or delete a note from
-// https://brainy.pxlvzn.in and commits the change straight to main through the
+// https://vault.pxlvzn.in and commits the change straight to main through the
 // GitHub API (which triggers the normal Vercel production rebuild).
 //
 // Locked down two ways:
 //   EDIT_PASSCODE  only requests carrying this passcode are served
 //   GITHUB_TOKEN   fine-grained token, Contents read/write on this repo only;
 //                  it never leaves this function
-// Optional: GITHUB_REPO (default YuvrajxGarg/second-brain), GITHUB_BRANCH (default main).
+// Optional: GITHUB_REPO (default YuvrajxGarg/vault), GITHUB_BRANCH (default main).
 //
 // POST /api/edit, header `Authorization: Bearer <passcode>`, JSON body:
 //   { action: "check" }                          -> { ok: true }
@@ -33,7 +33,11 @@ const BR = require("./_brief.js");
 const CAT = require("./_categories.js");
 const CAT_PATH = "categories.json";
 
-const REPO = process.env.GITHUB_REPO || "YuvrajxGarg/second-brain";
+const REPO = process.env.GITHUB_REPO || "YuvrajxGarg/vault";
+// The repo is addressed by its numeric id, so renaming it on GitHub never breaks the API
+// (YuvrajxGarg/vault, renamed from second-brain 2026-12-08). GITHUB_REPO=owner/name overrides.
+const REPO_ID = "1451703718";
+const REPO_PATH = process.env.GITHUB_REPO ? `repos/${process.env.GITHUB_REPO}` : `repositories/${REPO_ID}`;
 const BRANCH = process.env.GITHUB_BRANCH || "main";
 const API = "https://api.github.com";
 const NOTE_PATH = /^(topics\/[a-z0-9][a-z0-9-]*|inbox)\/[A-Za-z0-9][A-Za-z0-9._-]*\.md$/;
@@ -123,7 +127,7 @@ async function readBody(req) {
 }
 
 async function gh(method, url, body) {
-  const r = await fetch(url.startsWith("http") ? url : `${API}/repos/${REPO}${url}`, {
+  const r = await fetch(url.startsWith("http") ? url : `${API}/${REPO_PATH}${url}`, {
     method,
     headers: {
       Authorization: `Bearer ${process.env.GITHUB_TOKEN}`,

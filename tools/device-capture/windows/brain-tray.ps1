@@ -32,7 +32,7 @@ $menu = New-Object System.Windows.Forms.ContextMenuStrip
 [void] $menu.Items.Add("Snip to brain", $null, { Run-Capture "snip" })
 [void] $menu.Items.Add("Type a thought...", $null, { Run-Capture "type" })
 [void] $menu.Items.Add("-")
-[void] $menu.Items.Add("Open brain site", $null, { Start-Process "https://brainy.pxlvzn.in" })
+[void] $menu.Items.Add("Open brain site", $null, { Start-Process "https://vault.pxlvzn.in" })
 [void] $menu.Items.Add("Test key", $null, { $tray.ShowBalloonTip(4000, "Brain", (Invoke-BrainCapture -Mode test), [System.Windows.Forms.ToolTipIcon]::None) })
 [void] $menu.Items.Add("Quit", $null, { $tray.Visible = $false; $tray.Dispose(); [System.Windows.Forms.Application]::Exit() })
 $tray.ContextMenuStrip = $menu

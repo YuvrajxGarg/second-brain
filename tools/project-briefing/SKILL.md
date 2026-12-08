@@ -21,10 +21,10 @@ Pick the first that works:
 1. **Second Brain connector**: `get_briefing` with `project` (slug or name;
    `get_catalog('projects')` lists them) or, for new work with no project yet, `about`
    (a few words on what is being built).
-2. **Shell with the repo** (`YuvrajxGarg/second-brain`, usually cloned at
+2. **Shell with the repo** (`YuvrajxGarg/vault`, usually cloned at
    `~/.brain-sync/second-brain` on his machines): `node scripts/brain.mjs brief <project>`
    or `node scripts/brain.mjs brief --about "<what>"`.
-3. Neither: fetch `https://brainy.pxlvzn.in/TASTE.md` and `/CHECKS.md` and go on.
+3. Neither: fetch `https://vault.pxlvzn.in/TASTE.md` and `/CHECKS.md` and go on.
 
 The brief has: where the project is at (last log entry, next steps, open to-dos),
 mistakes made on it before, its checks plus the global ones, the taste lines that apply,

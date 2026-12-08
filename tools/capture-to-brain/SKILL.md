@@ -6,7 +6,7 @@ description: Use when Yuvraj, in any chat, says save, add, dump, remember or cap
 # Capture to brain
 
 Files one thing (or a few) from the current chat into his second brain,
-YuvrajxGarg/second-brain, the same way the project's capture thread does. The full
+YuvrajxGarg/vault, the same way the project's capture thread does. The full
 rules are in the repo's `CLAUDE.md`; this is the short version that every chat can follow.
 
 ## 0. Route it first

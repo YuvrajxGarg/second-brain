@@ -54,11 +54,11 @@ topic, [TAGS.md](TAGS.md) by tag.
 
 | How | Where |
 |---|---|
-| MCP server (Streamable HTTP, no auth, read-only) | `https://brainy.pxlvzn.in/mcp` |
-| Plain text for any chat | `https://brainy.pxlvzn.in/llms.txt`, `/llms-full.txt`, `/TASTE.md`, `/IDEAS.md`, `/CHECKS.md` |
-| Raw files | `https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/<path>` |
-| JSON of everything | `https://brainy.pxlvzn.in/data/brain.json` |
-| Graph website | `https://brainy.pxlvzn.in` |
+| MCP server (Streamable HTTP, no auth, read-only) | `https://vault.pxlvzn.in/mcp` |
+| Plain text for any chat | `https://vault.pxlvzn.in/llms.txt`, `/llms-full.txt`, `/TASTE.md`, `/IDEAS.md`, `/CHECKS.md` |
+| Raw files | `https://raw.githubusercontent.com/YuvrajxGarg/vault/main/<path>` |
+| JSON of everything | `https://vault.pxlvzn.in/data/brain.json` |
+| Graph website | `https://vault.pxlvzn.in` |
 
 MCP tools: `get_taste_profile`, `search`, `fetch`, `list_notes`, `get_catalog`
 (including `kit`, the asset library, with an optional `area`), `recall_ideas` (also

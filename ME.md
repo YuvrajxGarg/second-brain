@@ -4,7 +4,7 @@ Yuvraj's own page: a read on who he is from what he saves, the numbers behind it
 what to work on. This is for him to come back to. (Agents: use
 [TASTE.md](TASTE.md) instead.) The read and the insights are curated by Claude and
 refreshed as the brain grows; the stats at the bottom rebuild on every filing.
-Live version with charts: https://brainy.pxlvzn.in/me.html
+Live version with charts: https://vault.pxlvzn.in/me.html
 
 _Last curated: 2026-12-08, from 185 notes (105 added since the last read on 2026-11-12)._
 

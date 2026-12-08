@@ -1,5 +1,5 @@
 // MCP server for Yuvraj's second brain (Streamable HTTP, stateless, read-only).
-// Served at https://brainy.pxlvzn.in/mcp (vercel.json rewrites /mcp here).
+// Served at https://vault.pxlvzn.in/mcp (vercel.json rewrites /mcp here).
 // No dependencies: it speaks JSON-RPC directly and reads /data/brain.json, which
 // scripts/build_graph.mjs writes on every deploy.
 // With ?key=<CAPTURE_KEY> in the URL it also lists the write tools in api/_write.js
@@ -12,7 +12,7 @@ const BR = require("./_brief.js");
 const FS = require("./_fs.js");
 const FSW = require("./_fswrite.js");
 
-const SITE = "https://brainy.pxlvzn.in";
+const SITE = "https://vault.pxlvzn.in";
 const PROTOCOLS = ["2025-06-18", "2025-03-26", "2024-11-05"];
 const KINDS = ["style-ref", "website-ref", "game-ref", "library", "asset-source", "tool", "technique", "advice", "idea", "thought", "todo", "project", "org"];
 const STAGES = ["new", "exploring", "doing", "done", "dropped"];
@@ -286,7 +286,7 @@ const fail = (t) => ({ content: [{ type: "text", text: t }], isError: true });
 async function callTool(name, a = {}, req) {
   if (FS.FS_TOOLS.some((t) => t.name === name)) return FS.callFsTool(name, a, req);
   if (FSW.FSW_TOOLS.some((t) => t.name === name)) {
-    if (W.access(req) !== "ok") return fail("Writing needs the capture key in the connector URL (https://brainy.pxlvzn.in/mcp?key=...). This connection is read-only.");
+    if (W.access(req) !== "ok") return fail("Writing needs the capture key in the connector URL (https://vault.pxlvzn.in/mcp?key=...). This connection is read-only.");
     return FSW.callFswTool(name, a, KINDS, STAGES, req);
   }
   if (NUDGED.has(name)) {
@@ -301,7 +301,7 @@ async function readTool(name, a = {}, req) {
   const brain = await loadBrain(req);
   const notes = brain.notes;
   if (W.WRITE_TOOLS.some((t) => t.name === name)) {
-    if (W.access(req) !== "ok") return fail("Writing needs the capture key in the connector URL (https://brainy.pxlvzn.in/mcp?key=...). This connection is read-only.");
+    if (W.access(req) !== "ok") return fail("Writing needs the capture key in the connector URL (https://vault.pxlvzn.in/mcp?key=...). This connection is read-only.");
     return W.callWriteTool(name, a, brain, KINDS, STAGES);
   }
   switch (name) {

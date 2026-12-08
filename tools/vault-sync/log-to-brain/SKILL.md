@@ -7,7 +7,7 @@ description: Use whenever Yuvraj says "log this", "log this to my brain" or "sav
 
 Use when Yuvraj says things like "log this", "log this to my brain", "save the status of this build", "note what we learned", or wraps up a work session on one of his projects.
 
-The log goes into his **Vault**, not into the project's code folder. The vault syncs into his second brain (YuvrajxGarg/second-brain, `projects/<slug>/`) once a day via `tools/vault-sync/brain_sync.py`. A copy in the project's own folder is optional.
+The log goes into his **Vault**, not into the project's code folder. The vault syncs into his second brain (YuvrajxGarg/vault, `projects/<slug>/`) once a day via `tools/vault-sync/brain_sync.py`. A copy in the project's own folder is optional.
 
 ## 1. Work out which project
 
@@ -18,7 +18,7 @@ From the chat: the repo or folder name, the app or game name, what he called it.
 Check, in order, and stop at the first match:
 
 1. **Vault folder.** Vault path: `vault` in `~/.brain-sync/config.json` if it exists, else `~/Documents/Vault` (Mac) or `%USERPROFILE%\Documents\Vault` (Windows, may be under OneDrive). List its folder names only (skip ones starting with `_` or `.`) and match on folder name and slug (lowercase kebab-case). Only if no name matches, read the first 3 lines (the `title:`) of each `project.md`, never the whole files or other docs. Treat "Munde Mode", "munde-mode" and "MundeMode" as the same.
-2. **Brain repo `projects/<slug>/`** (synced from the other computer but maybe not pulled yet): Second Brain MCP `search` / `list_notes`, or `https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/projects/<slug>/project.md`.
+2. **Brain repo `projects/<slug>/`** (synced from the other computer but maybe not pulled yet): Second Brain MCP `search` / `list_notes`, or `https://raw.githubusercontent.com/YuvrajxGarg/vault/main/projects/<slug>/project.md`.
 3. **Existing brain note for the project** (most of his projects already have one in `topics/`): Second Brain MCP `search` with the project name (not `get_catalog`, which returns every project). If found, remember its slug (filename without `.md`, e.g. `munde-mode-game`).
 
 Then:
@@ -68,7 +68,7 @@ Entry format (leave out empty sections, keep each bullet one line, plain words):
 **Repeat mistakes.** For each "Mistakes and fixes" bullet, grep this project's `log.md`
 and `checks.md` for 2 or 3 key words of it. If it happened before, follow the
 `mistakes-to-checks` skill (if it isn't loaded: `tools/mistakes-to-checks/SKILL.md` in
-YuvrajxGarg/second-brain) to turn it into a check in `checks.md`. First sightings stay
+YuvrajxGarg/vault) to turn it into a check in `checks.md`. First sightings stay
 only in the log.
 
 ### 3b. Playtest entry (games)
@@ -152,7 +152,7 @@ If the chat is inside the project's own codebase and he wants it there too (or a
 
 - Playtests with the connector: call `log_playtest` (project, build, headline, played_by, worked, broke, felt, fix_next). A game that only has a brain note gets its `projects/<slug>/` folder made for it, attached with `note:`.
 - With the Second Brain connector and writing on (the `log_project` tool is listed): call `log_project` with the project, a headline and the entry. It finds the project (or returns candidates), adds the entry newest first and refuses private (`share: summary/none`) projects. If it says the project is new, confirm with him, then call it again with `new_project`.
-- With a GitHub connector: append the entry to `projects/<slug>/log.md` (playtests: `projects/<slug>/playtests.md`, commit `playtest: <game> <build>`) in YuvrajxGarg/second-brain on `main` (commit `log: <project> <date>`). The next vault sync copies it down into the vault.
+- With a GitHub connector: append the entry to `projects/<slug>/log.md` (playtests: `projects/<slug>/playtests.md`, commit `playtest: <game> <build>`) in YuvrajxGarg/vault on `main` (commit `log: <project> <date>`). The next vault sync copies it down into the vault.
 - Otherwise: give him the entry in one block and say which file it goes in (`Documents/Vault/<Project>/log.md`).
 
 ## 8. Finish

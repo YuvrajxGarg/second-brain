@@ -9,9 +9,13 @@
 // GITHUB_TOKEN (already set for the write tools) lifts the GitHub rate limit.
 
 const API = "https://api.github.com";
-const REPO = process.env.GITHUB_REPO || "YuvrajxGarg/second-brain";
+const REPO = process.env.GITHUB_REPO || "YuvrajxGarg/vault";
+// The repo is addressed by its numeric id, so renaming it on GitHub never breaks the API
+// (YuvrajxGarg/vault, renamed from second-brain 2026-12-08). GITHUB_REPO=owner/name overrides.
+const REPO_ID = "1451703718";
+const REPO_PATH = process.env.GITHUB_REPO ? `repos/${process.env.GITHUB_REPO}` : `repositories/${REPO_ID}`;
 const BRANCH = "main";
-const SITE = "https://brainy.pxlvzn.in";
+const SITE = "https://vault.pxlvzn.in";
 
 // What the file system shows: the notes, project docs and rules, not the site's code.
 const TEXT_EXT = /\.(md|canvas|json|jsonl|txt)$/i;
@@ -24,7 +28,7 @@ const MAX_READ = 400; // lines per read_file call
 async function gh(url, raw = false) {
   const headers = { "User-Agent": "second-brain-fs", "X-GitHub-Api-Version": "2022-11-28", Accept: raw ? "application/vnd.github.raw" : "application/vnd.github+json" };
   if (process.env.GITHUB_TOKEN) headers.Authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
-  const r = await fetch(`${API}/repos/${REPO}${url}`, { headers });
+  const r = await fetch(`${API}/${REPO_PATH}${url}`, { headers });
   if (!r.ok) {
     const e = new Error(`GitHub ${r.status}`);
     e.status = r.status;

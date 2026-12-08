@@ -23,7 +23,7 @@ if (-not ("BrainCapture.Clip" -as [type])) {
   Add-Type -Namespace BrainCapture -Name Clip -MemberDefinition '[DllImport("user32.dll")] public static extern uint GetClipboardSequenceNumber();'
 }
 
-$script:BrainEndpoint = if ($env:BRAIN_CAPTURE_URL) { $env:BRAIN_CAPTURE_URL } else { "https://brainy.pxlvzn.in/api/capture" }
+$script:BrainEndpoint = if ($env:BRAIN_CAPTURE_URL) { $env:BRAIN_CAPTURE_URL } else { "https://vault.pxlvzn.in/api/capture" }
 $script:BrainKeyFile = Join-Path $env:USERPROFILE ".brain-capture\key"
 
 function Get-BrainKey {

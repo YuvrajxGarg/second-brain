@@ -22,7 +22,7 @@ to Second Brain*. The icon shows ✓ when it's saved.
    (top right), click **Load unpacked** and pick the `quick-capture` folder.
 3. Pin the extension (puzzle-piece icon → pin).
 4. Make a GitHub token: [github.com/settings/personal-access-tokens/new](https://github.com/settings/personal-access-tokens/new)
-   - Repository access: **Only select repositories → second-brain**
+   - Repository access: **Only select repositories → vault**
    - Permissions → Repository → **Contents: Read and write**
    - Pick a long expiry (or none).
 5. Click the extension icon; it opens on settings the first time. Paste the token,

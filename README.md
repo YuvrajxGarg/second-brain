@@ -8,19 +8,19 @@ one small markdown file, grouped by topic and tagged so it can be found again.
 
 | What | Link |
 |---|---|
-| MCP server (connect it as a custom connector, no auth, read-only) | `https://brainy.pxlvzn.in/mcp` |
-| Same server with writing on (Yuvraj only, secret key) | `https://brainy.pxlvzn.in/mcp?key=<CAPTURE_KEY>` |
-| Writing limited to one project (for a project's own agent) | `https://brainy.pxlvzn.in/mcp?key=<CAPTURE_KEY>&project=<slug>` |
+| MCP server (connect it as a custom connector, no auth, read-only) | `https://vault.pxlvzn.in/mcp` |
+| Same server with writing on (Yuvraj only, secret key) | `https://vault.pxlvzn.in/mcp?key=<CAPTURE_KEY>` |
+| Writing limited to one project (for a project's own agent) | `https://vault.pxlvzn.in/mcp?key=<CAPTURE_KEY>&project=<slug>` |
 | Session rules to paste into other projects and agents | [tools/session-rules/README.md](tools/session-rules/README.md) |
-| Start here, how to use the brain | https://brainy.pxlvzn.in/AGENTS.md |
-| Index of everything (llmstxt.org) | https://brainy.pxlvzn.in/llms.txt |
-| Every note in one file | https://brainy.pxlvzn.in/llms-full.txt |
-| Taste profile / ideas | https://brainy.pxlvzn.in/TASTE.md, https://brainy.pxlvzn.in/IDEAS.md |
-| Checks for agents | https://brainy.pxlvzn.in/CHECKS.md (mistakes agents made, each turned into a check) |
-| JSON of everything | https://brainy.pxlvzn.in/data/brain.json |
+| Start here, how to use the brain | https://vault.pxlvzn.in/AGENTS.md |
+| Index of everything (llmstxt.org) | https://vault.pxlvzn.in/llms.txt |
+| Every note in one file | https://vault.pxlvzn.in/llms-full.txt |
+| Taste profile / ideas | https://vault.pxlvzn.in/TASTE.md, https://vault.pxlvzn.in/IDEAS.md |
+| Checks for agents | https://vault.pxlvzn.in/CHECKS.md (mistakes agents made, each turned into a check) |
+| JSON of everything | https://vault.pxlvzn.in/data/brain.json |
 
 - **Browse:** [INDEX.md](INDEX.md) by topic, [TAGS.md](TAGS.md) by tag.
-- **Site:** [brainy.pxlvzn.in](https://brainy.pxlvzn.in), built from [site/](site/) on Vercel.
+- **Site:** [vault.pxlvzn.in](https://vault.pxlvzn.in) (the old brainy.pxlvzn.in still works), built from [site/](site/) on Vercel.
   Every page loads [site/base.css](site/base.css) first (tokens, scrollbars, tabs), so it all looks like one site.
   The **Graph** is an Obsidian-style map of every note, tag and topic. **Board** is a
   Kanban of ideas, projects and reading (drag a card to change its stage; project cards
@@ -60,7 +60,7 @@ one small markdown file, grouped by topic and tagged so it can be found again.
 - **For AI tools:** start at [AGENTS.md](AGENTS.md). [TASTE.md](TASTE.md) is the
   taste profile, [catalog/](catalog/) groups notes by kind ([kit.md](catalog/kit.md) is
   the asset library), [IDEAS.md](IDEAS.md)
-  lists ideas and to-dos, and `https://brainy.pxlvzn.in/mcp` is an MCP server any
+  lists ideas and to-dos, and `https://vault.pxlvzn.in/mcp` is an MCP server any
   AI app can connect to (compact answers: taste summary first, fetch for detail).
 - **The brain as files (Brain FS):** the MCP server also works like a folder. `ls`,
   `read_file` and `grep` browse notes, project docs, skills and rule files straight from
@@ -77,7 +77,7 @@ one small markdown file, grouped by topic and tagged so it can be found again.
   end with a one-line reminder, and [tools/session-rules](tools/session-rules/README.md)
   has the same rules to paste into Claude projects, `~/.claude/CLAUDE.md` and other agents.
 - **Me:** [ME.md](ME.md), a personality read, stats and insights for Yuvraj himself
-  (with charts at [brainy.pxlvzn.in/me.html](https://brainy.pxlvzn.in/me.html)).
+  (with charts at [vault.pxlvzn.in/me.html](https://vault.pxlvzn.in/me.html)).
 - **Daily ideas:** [suggestions/](suggestions/) holds the build ideas a scheduled
   task sends Yuvraj every morning, made from combinations of his saved notes, plus one
   unread save from his pile (one that fits an active project when there is one).
@@ -100,7 +100,7 @@ one small markdown file, grouped by topic and tagged so it can be found again.
 - **Phone and desktop capture:** [tools/device-capture](tools/device-capture/) has an
   iPhone Share Sheet shortcut, an Action Button voice note, and clipboard/screenshot
   hotkeys for Mac and Windows, plus right-click items (Save to Brain on the Mac, Send
-  to → Second Brain on Windows). They post to `https://brainy.pxlvzn.in/api/capture`
+  to → Second Brain on Windows). They post to `https://vault.pxlvzn.in/api/capture`
   (locked by the capture key), which drops each capture into `inbox/` to be filed.
 - **Categories grow on their own:** when a tag gets busy (8 notes, or 6 for one of his
   own orgs like Revolio), it's proposed as its own topic folder. Say yes (MAKE CATEGORY
@@ -115,7 +115,7 @@ one small markdown file, grouped by topic and tagged so it can be found again.
 - **Offline:** `brain pixel art` on the Mac or PC searches every note and the local
   vault with no internet ([scripts/brain_search.py](scripts/brain_search.py), set up with
   `brain_sync.py shortcut`). On the iPhone, add
-  [brainy.pxlvzn.in/search.html](https://brainy.pxlvzn.in/search.html) to the home screen;
+  [vault.pxlvzn.in/search.html](https://vault.pxlvzn.in/search.html) to the home screen;
   the site keeps an offline copy.
 - **Health and backups:** the Sunday link check also sends a health report (link
   health, deploys vs the batch rule, MCP token cost, vault sync per computer, backups)

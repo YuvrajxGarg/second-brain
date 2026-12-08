@@ -5,6 +5,17 @@ bookmarks, quotes, screenshots described in words, videos, people, tools) and Cl
 files them here so they can be found again later. Keep it plain markdown, one file
 per entry, so it stays easy to append to and easy to grep.
 
+## Names (renamed 2026-12-08, Yuvraj's ask)
+
+- Site: **https://vault.pxlvzn.in** (was brainy.pxlvzn.in, which stays on the same Vercel
+  project as a plain alias, no redirect, so old MCP connector URLs, iPhone shortcuts and
+  hotkeys keep working). Vercel project: `vault` (was second-brain). Repo: **YuvrajxGarg/vault** (was second-brain; GitHub redirects
+  the old URLs). The API code addresses the repo by its numeric id (`REPO_ID` in
+  `api/_fs.js`, `_write.js`, `edit.js`), so a rename never breaks it.
+- Local clone folders keep their old name (`~/.brain-sync/second-brain`), on purpose.
+- "The vault" / "his Vault" in these rules still means `Documents/Vault` on his machines
+  (synced into `projects/`); the repo is "the brain" or "the brain repo".
+
 ## Layout
 
 ```
@@ -22,7 +33,7 @@ llms-full.txt      generated: every note in one file
 INDEX.md           generated: every entry, grouped by topic, newest first
 TAGS.md            generated: every tag with its entries
 LINKS.md           generated: link health report and link proposals (scripts/link_doctor.py)
-api/mcp.js         MCP server served at https://brainy.pxlvzn.in/mcp (read-only; +write tools with ?key=)
+api/mcp.js         MCP server served at https://vault.pxlvzn.in/mcp (read-only; +write tools with ?key=)
 api/_fs.js         Brain FS for the MCP: ls/read_file/grep + files as resources (brain://, skill://)
 api/_fswrite.js    Brain FS writes (?key=): write_file/append_file/move_file/delete_file, guarded
 .archive/          files archived by delete_file (hidden from the file tools; restore with git mv)
@@ -337,7 +348,7 @@ every note carries these, and `AGENTS.md` explains them to outside agents:
   (curated, above the GENERATED marker) and stats (generated). Refresh the curated
   part when the picture shifts (roughly every 15-20 new notes, or when he asks),
   update its "Last curated" line, and keep it honest and specific, never
-  flattering filler. Rendered with charts at https://brainy.pxlvzn.in/me.html.
+  flattering filler. Rendered with charts at https://vault.pxlvzn.in/me.html.
 - Nothing that files notes from other chats (MCP capture, inbox sort, the site) can
   curate these two, so the Sunday check does it: `python3 scripts/curate_due.py` says
   when either is 15+ notes behind its `_Last curated:` line, and step 5b of
@@ -420,7 +431,7 @@ can check it, code does it (from the note [[agent-mistakes-to-checks]]). The
 
 Offline (Yuvraj's ask 2026-11-26): on his Mac/PC the `brain <words>` command
 (`scripts/brain_search.py`, from the vault-sync clone) searches notes + his Vault with no
-internet; on the iPhone, `brainy.pxlvzn.in/search.html` added to the home screen works
+internet; on the iPhone, `vault.pxlvzn.in/search.html` added to the home screen works
 offline (`site/sw.js` keeps the last copy). Same query syntax: words, "phrase", `kind:`,
 `topic:`, `tag:`. If you change note fields, keep both search tools in step.
 
@@ -463,7 +474,7 @@ deploy, so they lag by the same batch.
 ## Access for other AIs
 
 - MCP server: `api/mcp.js`, a dependency-free Streamable HTTP server at
-  `https://brainy.pxlvzn.in/mcp` (tools: get_taste_profile, search, fetch,
+  `https://vault.pxlvzn.in/mcp` (tools: get_taste_profile, search, fetch,
   list_notes, get_catalog, recall_ideas, get_checks; plus capture, update_note,
   log_project, start_project with `?key=`, see "Capture from any chat"; get_briefing, see
   "Using what's saved"). It reads `/data/brain.json`, which

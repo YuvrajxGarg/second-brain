@@ -39,7 +39,7 @@ name or link.
 
 1. Sign in to GitHub. Go to **github.com/new/import**.
 2. In "Your old repository's clone URL" paste
-   `https://github.com/YuvrajxGarg/second-brain`.
+   `https://github.com/YuvrajxGarg/vault`.
 3. Name it `second-brain`, pick **Public** (easiest) or Private, click
    **Begin import**. Wait for it to finish. It copies everything, including the
    original owner's notes; Claude deletes those for you in step C.
@@ -309,7 +309,7 @@ No terminal? Use GitHub's importer as in section 0 (step A) and let Claude delet
 the old notes in its first session. With a terminal:
 
 ```sh
-git clone --depth 1 https://github.com/YuvrajxGarg/second-brain.git <repo>
+git clone --depth 1 https://github.com/YuvrajxGarg/vault.git <repo>
 cd <repo>
 rm -rf .git topics inbox catalog projects .archive site/look.json
 rm -f suggestions/2*.md digests/2*.md canvases/*.canvas views/*.json LINKS.md
@@ -803,7 +803,7 @@ copy-paste setup for:
 - **Browser:** pages, links, images and selected text are covered by the extension's
   right-click *Save to Second Brain* (3.5).
 
-Replace `brainy.pxlvzn.in` and `YuvrajxGarg/second-brain` in that folder with your own
+Replace `vault.pxlvzn.in` and `YuvrajxGarg/vault` in that folder with your own
 site and repo. The key lives only on your devices (inside the shortcut, or a file in
 your home folder).
 

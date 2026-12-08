@@ -22,8 +22,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DIRS = [ROOT / "topics", ROOT / "inbox"]
 PROJECTS = ROOT / "projects"  # synced from his Documents/Vault by tools/vault-sync
-SITE = "https://brainy.pxlvzn.in"
-RAW = "https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main"
+SITE = "https://vault.pxlvzn.in"
+RAW = "https://raw.githubusercontent.com/YuvrajxGarg/vault/main"
 GEN_START = "<!-- GENERATED:START (scripts/build_index.py rewrites this block) -->"
 GEN_END = "<!-- GENERATED:END -->"
 

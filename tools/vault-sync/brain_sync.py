@@ -42,7 +42,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-REPO_URL = "https://github.com/YuvrajxGarg/second-brain.git"
+REPO_URL = "https://github.com/YuvrajxGarg/vault.git"
 HOME = Path.home()
 STATE_DIR = HOME / ".brain-sync"
 CONFIG = STATE_DIR / "config.json"
@@ -712,7 +712,7 @@ def cmd_run(args):
             branch = f"vault-sync/{cfg['machine']}"
             git(cfg["repo"], "push", "--quiet", "--force", "origin", f"HEAD:refs/heads/{branch}")
             log(f"{msg}\npushed to branch {branch}. Open the PR: "
-                f"https://github.com/YuvrajxGarg/second-brain/compare/main...{branch}?expand=1")
+                f"https://github.com/YuvrajxGarg/vault/compare/main...{branch}?expand=1")
             mark_ok()
             return
         try:

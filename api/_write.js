@@ -3,7 +3,7 @@
 // Vercel from serving this file as its own function.
 //
 // Locked by CAPTURE_KEY (Vercel env, 16+ chars). claude.ai connectors can only send a URL,
-// so the key rides in it: https://brainy.pxlvzn.in/mcp?key=<CAPTURE_KEY> (a Bearer header
+// so the key rides in it: https://vault.pxlvzn.in/mcp?key=<CAPTURE_KEY> (a Bearer header
 // works too). Without the key these tools are not even listed, and the public URL stays
 // read-only. Commits go to main through GITHUB_TOKEN (same token as api/edit.js).
 //
@@ -14,7 +14,11 @@
 const crypto = require("node:crypto");
 const BR = require("./_brief.js");
 
-const REPO = process.env.GITHUB_REPO || "YuvrajxGarg/second-brain";
+const REPO = process.env.GITHUB_REPO || "YuvrajxGarg/vault";
+// The repo is addressed by its numeric id, so renaming it on GitHub never breaks the API
+// (YuvrajxGarg/vault, renamed from second-brain 2026-12-08). GITHUB_REPO=owner/name overrides.
+const REPO_ID = "1451703718";
+const REPO_PATH = process.env.GITHUB_REPO ? `repos/${process.env.GITHUB_REPO}` : `repositories/${REPO_ID}`;
 const BRANCH = process.env.GITHUB_BRANCH || "main";
 const API = "https://api.github.com";
 
@@ -64,7 +68,7 @@ function checkAccess(req) {
 // ---------- GitHub ----------
 
 async function gh(method, url, body) {
-  const r = await fetch(url.startsWith("http") ? url : `${API}/repos/${REPO}${url}`, {
+  const r = await fetch(url.startsWith("http") ? url : `${API}/${REPO_PATH}${url}`, {
     method,
     headers: {
       Authorization: `Bearer ${process.env.GITHUB_TOKEN}`,

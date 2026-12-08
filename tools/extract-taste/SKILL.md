@@ -88,6 +88,6 @@ less text, or nudge the board on the site and SAVE.
 - `python3 scripts/build_index.py`, `python3 scripts/check_notes.py --changed`, then one commit
   `taste: <title>` with the note, its images and the canvases, and push to `main`.
 
-Reply with the board link (`https://brainy.pxlvzn.in/canvas.html#taste-<slug>`, live after the
+Reply with the board link (`https://vault.pxlvzn.in/canvas.html#taste-<slug>`, live after the
 next deploy), the 3 strongest rules, and one line he can paste to another agent:
 "Use the taste in `<note title>` from my brain (MCP fetch `<slug>`, section Taste) to build ...".

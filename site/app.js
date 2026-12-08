@@ -1646,7 +1646,7 @@
     const ready = d.ready ?? 0;
     if (d.configured && !d.configured.anthropic) {
       openModal(`<div class="m-h">SORT INBOX</div>
-        <p class="m-p">Sorting needs a Claude API key on the site. In Vercel: project <b>second-brain</b> &gt; Settings &gt; Environment Variables, add <b>ANTHROPIC_API_KEY</b> (Production), then redeploy.</p>
+        <p class="m-p">Sorting needs a Claude API key on the site. In Vercel: project <b>vault</b> &gt; Settings &gt; Environment Variables, add <b>ANTHROPIC_API_KEY</b> (Production), then redeploy.</p>
         <div class="m-row"><button type="submit">OK</button></div>`, closeModal);
       return;
     }

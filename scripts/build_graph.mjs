@@ -85,7 +85,7 @@ const bySlug = new Map(notes.map((n) => [n.slug, n]));
 // Vault projects (tools/vault-sync): projects/<slug>/project.md is ONE node; the other
 // docs in that folder hang off it instead of becoming nodes. `note: <slug>` in project.md
 // attaches the docs to an existing note instead.
-const GH = "https://github.com/YuvrajxGarg/second-brain/blob/main/";
+const GH = "https://github.com/YuvrajxGarg/vault/blob/main/";
 const PROJ = path.join(ROOT, "projects");
 const projectFiles = walk(PROJ).filter((f) => !path.relative(PROJ, f).split(path.sep).some((p) => p.startsWith(".")));
 for (const pm of projectFiles.filter((f) => path.basename(f) === "project.md" && path.dirname(path.dirname(f)) === PROJ)) {
@@ -277,7 +277,7 @@ const topicColors = catConfig.colors || {};
 const graph = {
   generated: new Date().toISOString(),
   commit: sha(),
-  repo: "https://github.com/YuvrajxGarg/second-brain",
+  repo: "https://github.com/YuvrajxGarg/vault",
   counts: { notes: notes.length, topics: Object.keys(topicCount).length, tags: Object.keys(tagCount).length, links: links.length },
   linkHealth: doctor.health,
   focus,
@@ -314,7 +314,7 @@ for (const f of fs.existsSync(path.join(ROOT, "catalog")) ? fs.readdirSync(path.
 const brain = {
   generated: graph.generated,
   commit: graph.commit,
-  site: "https://brainy.pxlvzn.in",
+  site: "https://vault.pxlvzn.in",
   repo: graph.repo,
   agents: readRoot("AGENTS.md"),
   taste: readRoot("TASTE.md"),

@@ -85,7 +85,7 @@ Needs git (signed in to GitHub, which you already are) and Python 3 (`python3 --
 if missing, `xcode-select --install`).
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/tools/vault-sync/brain_sync.py -o ~/.brain_sync.py
+curl -fsSL https://raw.githubusercontent.com/YuvrajxGarg/vault/main/tools/vault-sync/brain_sync.py -o ~/.brain_sync.py
 python3 ~/.brain_sync.py init                 # makes ~/Documents/Vault and a private clone in ~/.brain-sync
 python3 ~/.brain-sync/second-brain/tools/vault-sync/brain_sync.py schedule --time 21:30
 python3 ~/.brain-sync/second-brain/tools/vault-sync/brain_sync.py run      # first sync now
@@ -102,7 +102,7 @@ Needs Git for Windows (signed in through Git Credential Manager; a `git clone` o
 private repo once is enough) and Python: `winget install Python.Python.3.12`. In PowerShell:
 
 ```powershell
-iwr https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/tools/vault-sync/brain_sync.py -OutFile $HOME\.brain_sync.py
+iwr https://raw.githubusercontent.com/YuvrajxGarg/vault/main/tools/vault-sync/brain_sync.py -OutFile $HOME\.brain_sync.py
 python $HOME\.brain_sync.py init
 python $HOME\.brain-sync\second-brain\tools\vault-sync\brain_sync.py schedule --time 22:00
 python $HOME\.brain-sync\second-brain\tools\vault-sync\brain_sync.py run
@@ -142,7 +142,7 @@ brain                               interactive: type queries, a number reads th
 
 It also reads `Documents/Vault` directly (not `_private/` or `_template/`), so today's
 project notes are found before they sync. On the iPhone, use the site instead: open
-brainy.pxlvzn.in/search.html in Safari once, Share > Add to Home Screen, and the Brain
+vault.pxlvzn.in/search.html in Safari once, Share > Add to Home Screen, and the Brain
 app works offline from the last copy it saw.
 
 ## Health and backups

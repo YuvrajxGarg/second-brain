@@ -1,4 +1,4 @@
-// Plain HTTP capture endpoint: https://brainy.pxlvzn.in/api/capture
+// Plain HTTP capture endpoint: https://vault.pxlvzn.in/api/capture
 //
 // For the iPhone Share Sheet / Action Button shortcuts and the Mac / Windows hotkey
 // scripts in tools/device-capture/. The MCP server (api/mcp.js) speaks JSON-RPC, which
@@ -26,7 +26,7 @@
 
 const W = require("./_write.js");
 
-const SITE = "https://brainy.pxlvzn.in";
+const SITE = "https://vault.pxlvzn.in";
 const MAX_IMAGE = 4_000_000;
 const MAX_TEXT = 20_000;
 

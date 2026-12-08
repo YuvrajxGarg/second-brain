@@ -13,7 +13,7 @@
 
 set -u
 export PATH="/usr/bin:/bin:/usr/sbin:/sbin:$PATH"
-ENDPOINT="${BRAIN_CAPTURE_URL:-https://brainy.pxlvzn.in/api/capture}"
+ENDPOINT="${BRAIN_CAPTURE_URL:-https://vault.pxlvzn.in/api/capture}"
 KEYFILE="$HOME/.config/brain-capture/key"
 KEY="${BRAIN_CAPTURE_KEY:-$(cat "$KEYFILE" 2>/dev/null)}"
 VIA="Mac hotkey"

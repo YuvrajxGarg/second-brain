@@ -68,6 +68,6 @@ Sunday notification, not three. Edit them here to change its behaviour.
    the digest's summary lines, then the three lines the health report printed, then
    `<N> backlinks added, <N> reasons rewritten, <N> proposals waiting. Best: <Note> <-> <Note> (<why>)`,
    then, when step 4b found any, `Could be its own category: revolio (16 notes), pxlvzn (12). Say "promote revolio", or MAKE CATEGORY in LINK DOCTOR.`
-   and `Review: brainy.pxlvzn.in (LINK DOCTOR, or press D) · report: health/latest.md · digest: digests/<date>.md`.
+   and `Review: vault.pxlvzn.in (LINK DOCTOR, or press D) · report: health/latest.md · digest: digests/<date>.md`.
    If the report flagged something you can fix inside these rules (an unsorted inbox
    capture is not one: leave filing to Yuvraj's threads), say what, don't fix it.

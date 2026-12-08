@@ -1,4 +1,4 @@
-// Sort inbox from the graph site: https://brainy.pxlvzn.in/api/sort
+// Sort inbox from the graph site: https://vault.pxlvzn.in/api/sort
 //
 // The SORT INBOX button on the site calls this. It reads every unsorted capture in
 // inbox/ through the GitHub API, asks Claude to file each one the way CLAUDE.md says
@@ -28,7 +28,7 @@ const crypto = require("node:crypto");
 const W = require("./_write.js");
 const CAT = require("./_categories.js");
 
-const SITE = "https://brainy.pxlvzn.in";
+const SITE = "https://vault.pxlvzn.in";
 const MODEL = process.env.SORT_MODEL || "claude-opus-5-5";
 const KINDS = ["style-ref", "website-ref", "game-ref", "library", "asset-source", "tool", "technique", "advice", "idea", "thought", "todo", "project", "org"];
 const STAGES = ["new", "exploring", "doing", "done", "dropped"];

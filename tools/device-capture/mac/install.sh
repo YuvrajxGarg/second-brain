@@ -6,7 +6,7 @@ DIR="$HOME/.brain-capture"
 mkdir -p "$DIR" "$HOME/.config/brain-capture"
 SRC="$(cd "$(dirname "$0")" && pwd)/brain-capture.sh"
 if [ -f "$SRC" ]; then cp "$SRC" "$DIR/brain-capture.sh"; else
-  curl -fsSL https://raw.githubusercontent.com/YuvrajxGarg/second-brain/main/tools/device-capture/mac/brain-capture.sh -o "$DIR/brain-capture.sh"
+  curl -fsSL https://raw.githubusercontent.com/YuvrajxGarg/vault/main/tools/device-capture/mac/brain-capture.sh -o "$DIR/brain-capture.sh"
 fi
 chmod +x "$DIR/brain-capture.sh"
 printf "Paste your capture key (the part after ?key= in the brain connector link), then Enter: "

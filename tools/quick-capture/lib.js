@@ -1,7 +1,7 @@
 // Shared logic: settings, building inbox entries, and committing them to GitHub
 // in a single commit via the Git Data API.
 
-export const DEFAULTS = { owner: "YuvrajxGarg", repo: "second-brain", branch: "main", token: "" };
+export const DEFAULTS = { owner: "YuvrajxGarg", repo: "vault", branch: "main", token: "" };
 export const MAX_FILE_MB = 25; // bigger files bloat the repo; save a link instead
 
 export async function getSettings() {
