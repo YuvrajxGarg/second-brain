@@ -6,7 +6,7 @@ he already saved, and build on his own ideas. The part above the generated block
 curated by Claude and updated whenever a new entry shifts the picture; the evidence
 below is rebuilt from the notes on every filing.
 
-_Last curated: 2026-12-08, from 185 notes (added agent UIs with pixel status, game feel and impact frames, AI-to-3D character pipelines, agent reliability)._
+_Last curated: 2026-12-08, from 186 notes (added quiet museum-catalogue sites, agent UIs with pixel status, game feel and impact frames, AI-to-3D character pipelines, agent reliability)._
 
 ## Who he is
 
@@ -58,6 +58,9 @@ _Last curated: 2026-12-08, from 185 notes (added agent UIs with pixel status, ga
   bright patterns (Shopify skate game).
 - **Painterly 3D animation** (Impossible Weapon animation), **wobbly ink line art from
   mocap** (Line art mocap workflow), **glyph-grid data viz** (Neural network data viz).
+- **Quiet museum-catalogue sites**: bare white pages, a giant soft serif wordmark, objects
+  centred on pale square tiles, hairline-ruled filter bars and label/value ledgers, almost
+  no motion (Artefakkita archive site).
 - **Image effects as a look**: halftone, ASCII, dither, glitch, glow (Ladybug).
 - **His own shipped looks**: near-black UI with one lime or yellow accent and hairline
   strokes (PXLVZN, Revolio Labs, Punchline); cream-paper editorial (PEAKD); stock-ticker
@@ -119,7 +122,7 @@ _Last curated: 2026-12-08, from 185 notes (added agent UIs with pixel status, ga
 
 ## Evidence (generated)
 
-_From 186 entries, 95 with style notes. Rebuilt on every filing._
+_From 186 entries, 96 with style notes. Rebuilt on every filing._
 
 ### What he saves, by kind
 
@@ -139,7 +142,7 @@ _From 186 entries, 95 with style notes. Rebuilt on every filing._
 
 ### Top tags
 
-#own-project (42), #agents (35), #inspiration (33), #to-try (32), #open-source (31), #claude (22), #reference (21), #ui (21), #visual-design (19), #desktop-app (17), #mcp (17), #3d-character (15), #blender (15), #browser-game (14), #vfx (13), #workflow (13), #pxlvzn (12), #video-generation (11), #claude-code (10), #revolio-labs (10)
+#own-project (42), #agents (35), #inspiration (33), #to-try (32), #open-source (31), #claude (22), #ui (21), #reference (20), #visual-design (19), #desktop-app (17), #mcp (17), #3d-character (15), #blender (15), #browser-game (14), #vfx (13), #workflow (13), #pxlvzn (12), #video-generation (11), #claude-code (10), #revolio-labs (10)
 
 ### Style notes and where they come from
 
@@ -165,6 +168,7 @@ _From 186 entries, 95 with style notes. Rebuilt on every filing._
 - **archive photos with red string**: [Cinematic film skill](topics/video-editing/cinematic-film-skill.md)
 - **ascii**: [Ladybug VFX app](topics/video-editing/ladybug-vfx-app.md)
 - **beak-nosed stick characters**: [Line art mocap workflow](topics/animation/line-art-mocap-workflow.md)
+- **big serif wordmark**: [Artefakkita archive site](topics/design/artefakkita-archive-site.md)
 - **big uppercase heading**: [People of Bengaluru](topics/design/people-of-bengaluru-site.md)
 - **big-head proportions**: [Blender storybook hero](topics/animation/blender-mcp-storybook-hero-workflow.md)
 - **black and white inverted flash**: [Impact Frames asset](topics/gamedev/impact-frames-ue5-asset.md)
@@ -295,6 +299,7 @@ _From 186 entries, 95 with style notes. Rebuilt on every filing._
 - **grimy sci-fi starship corridors**: [Quorum Godot devlog](topics/gamedev/quorum-godot-devlog.md)
 - **gritty scarred skin detail**: [MetaHuman Maker addon](topics/gamedev/metahuman-maker-agent-addon.md)
 - **grounded contact shadows**: [LTX compositing API](topics/video-editing/ltx-ai-compositing-api.md)
+- **hairline ruled filters**: [Artefakkita archive site](topics/design/artefakkita-archive-site.md)
 - **hairline strokes**: [PXLVZN label](topics/tech/pxlvzn-label.md)
 - **halftone**: [Ladybug VFX app](topics/video-editing/ladybug-vfx-app.md)
 - **halftone dither shadows**: [Sprite stacking skill](topics/gamedev/sprite-stacking-canvas-skill.md)
@@ -341,9 +346,11 @@ _From 186 entries, 95 with style notes. Rebuilt on every filing._
 - **moody teal swamp and warm sunset palettes**: [Pixelcore pixel skill](topics/gamedev/pixelcore-pixel-skill.md)
 - **muddy wasteland with puddles**: [Blender MCP vs CLI](topics/ai/blender-mcp-vs-cli.md)
 - **mumbai kaali-peeli illustration**: [Meter Down concept](topics/gamedev/meter-down-concept.md)
+- **museum catalogue minimal**: [Artefakkita archive site](topics/design/artefakkita-archive-site.md)
 - **node map of servers**: [Strawhat homelab dashboard](topics/design/strawhat-homelab-dashboard.md)
 - **node-based addon ui**: [AI texturing addon](topics/gamedev/ai-texturing-blender-addon.md)
 - **nvidia style title bars**: [NeDO physics solver](topics/gamedev/nedo-neural-cloth-solver.md)
+- **objects on off-white tiles**: [Artefakkita archive site](topics/design/artefakkita-archive-site.md)
 - **one continuous camera move**: [Cinematic film skill](topics/video-editing/cinematic-film-skill.md)
 - **one flat pastel colour per character**: [Toyxyz retarget add-on](topics/animation/toyxyz-blender-retargeter.md)
 - **one-hue monochrome palettes**: [Pixel-art gaussian splats](topics/gamedev/pixel-art-gaussian-splats.md)
@@ -462,6 +469,7 @@ _From 186 entries, 95 with style notes. Rebuilt on every filing._
 - **warm storybook palette**: [Papercraft agent skill](topics/gamedev/papercraft-agent-skill.md)
 - **warm sunlit haze**: [GLSL Studies library](topics/gamedev/glsl-studies-shader-library.md)
 - **warm toy diorama 3d**: [Munde Mode game](topics/revolio/munde-mode-game.md)
+- **white and charcoal only**: [Artefakkita archive site](topics/design/artefakkita-archive-site.md)
 - **white mannequin character**: [LiquiGen blood flipbooks](topics/gamedev/liquigen-blood-flipbooks.md)
 - **white robot fingers on black**: [Deformable splats sim](topics/gamedev/deformable-gaussian-splats-sim.md)
 - **wine red accent**: [Wedding co-op game](topics/gamedev/wedding-co-op-game.md)

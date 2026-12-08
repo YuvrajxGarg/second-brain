@@ -72,7 +72,7 @@ _Synthesis pages over many notes (the map). Search is still the way to precise f
 
 ## design (27)
 
-- [Artefakkita archive site](topics/design/artefakkita-archive-site.md) · `link` · 2026-12-08 · #website #archive #inspiration #reference
+- [Artefakkita archive site](topics/design/artefakkita-archive-site.md) · `link` · 2026-12-08 · #website #archive #typography #inspiration
 - [Extract-taste skill](topics/design/extract-taste-skill.md) · `tool` · 2026-12-06 · #agent-skill #design-system #inspiration #claude-code
 - [Prompt history UI](topics/design/prompt-history-branch-ui.md) · `video` · 2026-12-05 · #ui #agents #visual-design #inspiration
 - [Dither waves UI](topics/design/dither-waves-card-transition.md) · `video` · 2026-12-04 · #ui #visual-design #motion-design #inspiration

@@ -238,9 +238,10 @@ Ayush Soni's (@ayushsoni_io) brand identity for "Second", an app that keeps the 
 `website-ref` · design · <https://www.artefakkita.com/>
 
 - **Why saved:** extract taste
-- **Tags:** #website #archive #inspiration #reference
+- **Style:** museum catalogue minimal, big serif wordmark, objects on off-white tiles, hairline ruled filters, white and charcoal only
+- **Tags:** #website #archive #typography #inspiration
 
-Artefakkita is "a curated digital archive exploring vintage Indonesian art, design, and its political narrative", an independent archive started in 2024 and designed and built by Prinvia Prichariel. It lists artefacts (posters, cartoons, press, prints, music sheets, symbols) from the 1870s to the 1980s, each with its decade, type, creator, source collection (NIOD, KITLV, Rijksmuseum, Bronbeek Museum and others) and date, filterable by decade, type, creator and series ("Visuals of Resistance", "Waves of The Rising Sun", "Emblems for an Empire", "Mapping the Archipelago"), with articles and a contribute page. Saved to extract its taste as a website reference. The page couldn't be opened from the cloud, so this summary comes from its text only.
+Artefakkita is "a curated digital archive exploring vintage Indonesian art, design, and its political narrative", an independent archive started in 2024 and designed and built by Prinvia Prichariel. It lists artefacts (posters, cartoons, press, prints, music sheets, symbols) from the 1870s to the 1980s, each with its decade, type, creator, source collection (NIOD, KITLV, Rijksmuseum, Bronbeek Museum and others) and date, filterable by decade, type, creator and series ("Visuals of Resistance", "Waves of The Rising Sun", "Emblems for an Empire", "Mapping the Archipelago"), with articles and a contribute page. Built in Framer. Saved to extract its taste as a website reference.
 
 ### [Claptrap agent app](../topics/ai/claptrap-agent-app.md)
 

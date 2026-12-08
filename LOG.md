@@ -1399,3 +1399,16 @@ Quick reads: `grep "^## \[" LOG.md | tail -20` (latest), `grep "] ingest |" LOG.
 
 ## [2026-12-08 15:53] system | site: FILES view and BRAIN sidebar group, every brain feature viewable · 572e2ec
 - M CLAUDE.md
+
+## [2026-12-08 15:56] ingest | add: Artefakkita archive site · cbb498d
+- M ME.md
+- M TASTE.md
+- A topics/design/artefakkita-archive-site.md
+
+## [2026-12-08 16:02] ingest | add: artefakkita taste captures · 04ccd2a
+- A topics/design/artefakkita-archive-site-taste-hover.txt
+- A topics/design/artefakkita-archive-site-taste-item.png
+- A topics/design/artefakkita-archive-site-taste-phone.png
+- A topics/design/artefakkita-archive-site-taste-scroll.png
+- A topics/design/artefakkita-archive-site-taste.json
+- A topics/design/artefakkita-archive-site-taste.png

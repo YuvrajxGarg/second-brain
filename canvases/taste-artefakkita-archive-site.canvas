@@ -1,0 +1,158 @@
+{
+  "nodes": [
+    {
+      "id": "t-1",
+      "type": "text",
+      "text": "**Artefakkita archive site** · taste\n\nmuseum catalogue minimal, big serif wordmark, objects on off-white tiles, hairline ruled filters, white and charcoal only",
+      "x": 0,
+      "y": -200,
+      "width": 880,
+      "height": 120,
+      "color": "6"
+    },
+    {
+      "id": "f-2",
+      "type": "file",
+      "file": "topics/design/artefakkita-archive-site.md",
+      "x": 0,
+      "y": 0,
+      "width": 880,
+      "height": 420
+    },
+    {
+      "id": "t-4",
+      "type": "text",
+      "text": "#### Rules\n\n1. The interface has no colour. White ground #ffffff, one ink #232226, one grey #a6a6a6, tiles #f6f5f3; every other colour comes from the objects. No accent, no shadows, no rounded corners.\n2. Two faces, both weight 400 only, never bold: a soft old-style serif (Eczar) for wordmark, intro, nav, titles and values; a neutral sans (Inter Display) for paragraphs, labels and years.\n3. The first screen is mostly white: a 128px serif wordmark stacked on two lines (line height 0.8, tracking -0.04em) at the far left, a 34px serif intro in the right third, and nothing between them, about 40% of the width left empty.\n4. Every object sits centred on a square #f6f5f3 tile at about 80% of the tile's width, never cropped and never full bleed. The grid has 4 columns with about 12px gutters on a 1440 screen, about 22px outer margins, and a serif title plus a grey sans year under each tile, with no card frame.\n5. Data looks like a ledger. The filters are a row of boxes drawn with 1px ink rules, sticky under the nav, with a live count on the right. An item's details are a table: grey sans labels in the first quarter of the width, serif values, and hairline #a6a6a6 rules between rows.\n6. Motion is almost none: `all 0.15s ease`, a figure scales to 1.025 on hover, and links fade from ink to grey.",
+      "x": 960,
+      "y": 0,
+      "width": 420,
+      "height": 592,
+      "color": "2"
+    },
+    {
+      "id": "t-6",
+      "type": "text",
+      "text": "#### Signature\n\nA giant soft serif wordmark on bare white, then a grid of objects each floating on its own pale square, so the page reads like a museum's storage drawer.\n\n<div style=\"height:300px;background:#ffffff;border:1px solid #e5e5e5;padding:18px;box-sizing:border-box;color:#232226\"><div style=\"display:flex;justify-content:space-between;align-items:flex-end;height:112px\"><div style=\"font:400 58px/0.8 Eczar,Georgia,serif;letter-spacing:-.04em\">Living<br>Archive</div><div style=\"font:400 14px/1.2 Eczar,Georgia,serif;width:34%\">Old prints, notes and cartoons, sorted by decade.</div></div><div style=\"display:flex;border-top:1px solid #232226;border-bottom:1px solid #232226;margin:14px -18px 10px;font:400 10px/22px Eczar,Georgia,serif\"><div style=\"padding:0 10px;border-right:1px solid #232226\">Decade ⌄</div><div style=\"padding:0 10px;border-right:1px solid #232226\">Type ⌄</div><div style=\"padding:0 10px;border-right:1px solid #232226\">Series ⌄</div><div style=\"margin-left:auto;padding:0 10px\">96 Found</div></div><div style=\"display:flex;gap:6px\"><div style=\"flex:1;height:96px;background:#f6f5f3;display:flex;align-items:center;justify-content:center\"><div style=\"width:80%;height:46%;background:linear-gradient(90deg,#85716c,#c6b2a6 40%,#d7c6b9 60%,#85716c)\"></div></div><div style=\"flex:1;height:96px;background:#f6f5f3;display:flex;align-items:center;justify-content:center\"><div style=\"width:80%;height:46%;background:linear-gradient(90deg,#708872,#d2d6c7 45%,#87a18a)\"></div></div><div style=\"flex:1;height:96px;background:#f6f5f3;display:flex;align-items:center;justify-content:center\"><div style=\"width:62%;height:62%;background:#f4dfc6;border:1px solid #c9a78c\"></div></div><div style=\"flex:1;height:96px;background:#f6f5f3;display:flex;align-items:center;justify-content:center\"><div style=\"width:58%;height:80%;background:#efe5d1;border:3px solid #33302d;box-sizing:border-box\"></div></div></div></div>",
+      "x": 960,
+      "y": 632,
+      "width": 580,
+      "height": 1079,
+      "color": "1"
+    },
+    {
+      "id": "t-7",
+      "type": "text",
+      "text": "#### Palette\n\n<div><div style=\"display:inline-block;width:88px;margin:0 8px 8px 0;vertical-align:top\"><div style=\"height:56px;border-radius:6px;background:#ffffff;border:1px solid #8884\"></div><div style=\"font:11px/1.3 monospace;margin-top:4px\">#ffffff<br>ground: page, nav, the right</div></div><div style=\"display:inline-block;width:88px;margin:0 8px 8px 0;vertical-align:top\"><div style=\"height:56px;border-radius:6px;background:#232226;border:1px solid #8884\"></div><div style=\"font:11px/1.3 monospace;margin-top:4px\">#232226<br>ink: all type, filter rules,</div></div><div style=\"display:inline-block;width:88px;margin:0 8px 8px 0;vertical-align:top\"><div style=\"height:56px;border-radius:6px;background:#a6a6a6;border:1px solid #8884\"></div><div style=\"font:11px/1.3 monospace;margin-top:4px\">#a6a6a6<br>muted: years, labels, table </div></div><div style=\"display:inline-block;width:88px;margin:0 8px 8px 0;vertical-align:top\"><div style=\"height:56px;border-radius:6px;background:#f6f5f3;border:1px solid #8884\"></div><div style=\"font:11px/1.3 monospace;margin-top:4px\">#f6f5f3<br>tile: behind every object, a</div></div><div style=\"display:inline-block;width:88px;margin:0 8px 8px 0;vertical-align:top\"><div style=\"height:56px;border-radius:6px;background:#85716c;border:1px solid #8884\"></div><div style=\"font:11px/1.3 monospace;margin-top:4px\">#85716c<br>faded mauve: the 100-gulden </div></div><div style=\"display:inline-block;width:88px;margin:0 8px 8px 0;vertical-align:top\"><div style=\"height:56px;border-radius:6px;background:#94766b;border:1px solid #8884\"></div><div style=\"font:11px/1.3 monospace;margin-top:4px\">#94766b<br>rose clay: banknote print</div></div><div style=\"display:inline-block;width:88px;margin:0 8px 8px 0;vertical-align:top\"><div style=\"height:56px;border-radius:6px;background:#708872;border:1px solid #8884\"></div><div style=\"font:11px/1.3 monospace;margin-top:4px\">#708872<br>banknote green: the 1000-gul</div></div><div style=\"display:inline-block;width:88px;margin:0 8px 8px 0;vertical-align:top\"><div style=\"height:56px;border-radius:6px;background:#f4dfc6;border:1px solid #8884\"></div><div style=\"font:11px/1.3 monospace;margin-top:4px\">#f4dfc6<br>aged paper: cartoon sheets a</div></div><div style=\"display:inline-block;width:88px;margin:0 8px 8px 0;vertical-align:top\"><div style=\"height:56px;border-radius:6px;background:#33302d;border:1px solid #8884\"></div><div style=\"font:11px/1.3 monospace;margin-top:4px\">#33302d<br>print black: pen-and-ink car</div></div></div>",
+      "x": 1580,
+      "y": 0,
+      "width": 420,
+      "height": 771,
+      "color": "5"
+    },
+    {
+      "id": "t-8",
+      "type": "text",
+      "text": "#### Elements\n\n- **Nav:** 50px tall, small logo left, serif links (16px) centred with about 24px between them, one link alone on the right. Hover fades to #a6a6a6 in 0.15s.\n- **Filter bar:** cells about 50px tall, each a 1px #232226 box with a serif label and a small chevron, plus a search cell with a magnifier and a grey placeholder, and the count right-aligned in an empty cell. It sticks under the nav. On phones it wraps into rows of boxed cells.\n- **Object tile:** square, #f6f5f3, no border or radius, object centred at about 80% width. Hover scales the figure to 1.025. The title sits about 16px below (serif 18px) with the year under it (sans 15px #a6a6a6).\n- **Item page:** a 50/50 split. Left: the object on #f6f5f3 with 48px thumbnails at the bottom. Right: an underlined serif \"Back\" link, a title by eye about 60px serif, a sans paragraph, then the label/value table and a 1px rule before \"Series\".\n- **Links in values:** serif, underlined, ink colour.",
+      "x": 1580,
+      "y": 811,
+      "width": 420,
+      "height": 440,
+      "color": "4"
+    },
+    {
+      "id": "t-9",
+      "type": "text",
+      "text": "#### Application\n\n**Idea Archive site** in this voice. Keep its filterable archive of 25 concepts but drop the acid green: white page, a two-line Eczar wordmark \"Idea Archive\" at 128px, and the filters (Format, Stage, Year) as boxed 1px ink cells with \"25 Concepts Found\" on the right. Each concept becomes an object: a key frame or poster centred on a #f6f5f3 square, title in serif and stage in grey sans below. The concept page uses the 50/50 split, frames on the left and a ledger of Format, Stage, Runtime and Made for on the right.",
+      "x": 1580,
+      "y": 1291,
+      "width": 580,
+      "height": 231,
+      "color": "2"
+    },
+    {
+      "id": "t-10",
+      "type": "text",
+      "text": "#### Fonts\n\n**Serif:** Eczar 400/500. **Sans:** Inter Display 400. Both open licence (Google Fonts), so no substitute needed.\n\n<div style=\"background:#ffffff;padding:14px 16px;color:#232226\"><div style=\"font:400 36px/0.9 Eczar,Georgia,serif;letter-spacing:-.04em;color:#232226\">Living Archive</div><div style=\"font:400 15px/1.4 'Inter Display',Inter,Helvetica,Arial,sans-serif;color:#a6a6a6;margin-top:14px\">1934-1939 · Bank Note · Collection</div></div>",
+      "x": 2200,
+      "y": 0,
+      "width": 420,
+      "height": 234,
+      "color": "6"
+    },
+    {
+      "id": "t-11",
+      "type": "text",
+      "text": "#### Type scale\n\n<div style=\"background:#ffffff;padding:14px 16px;color:#232226\"><div style=\"font:400 64px/0.8 Eczar,Georgia,serif;letter-spacing:-.04em;color:#232226\">Wordmark</div><div style=\"font:11px monospace;color:#777\">wordmark · 128/102.4 · 400 · -5.12px (-0.04em) · shown at half size</div><div style=\"font:400 34px/1.2 Eczar,Georgia,serif;letter-spacing:-.01em;color:#232226;margin-top:12px\">A quiet archive of old prints.</div><div style=\"font:11px monospace;color:#777\">intro · 34/40.8 · 400 · -0.34px</div><div style=\"font:400 18px/1.2 Eczar,Georgia,serif;color:#232226;margin-top:12px\">Poster, Wayang Series</div><div style=\"font:11px monospace;color:#777\">card title · 18/21.6 · 400 serif</div><div style=\"font:400 16px/1.2 Eczar,Georgia,serif;color:#232226;margin-top:12px\">Finds   Series   Articles   About</div><div style=\"font:11px monospace;color:#777\">nav, filters, values · 16/19.2 · 400 serif</div><div style=\"font:400 15px/1.4 'Inter Display',Inter,Helvetica,sans-serif;color:#232226;margin-top:12px\">A paragraph about where the object came from and who printed it.</div><div style=\"font:11px monospace;color:#777\">body · 15/21 · 400 sans (years and labels the same size in #a6a6a6)</div></div>",
+      "x": 2200,
+      "y": 274,
+      "width": 420,
+      "height": 550,
+      "color": "6"
+    },
+    {
+      "id": "t-12",
+      "type": "text",
+      "text": "#### Motion\n\nOne transition everywhere: `all 0.15s ease`. Hovering a tile scales its figure 1 to 1.025, nav links go #232226 to #a6a6a6, and filter cells stay still. No keyframe animations, no scroll effects, no smooth-scroll library (Framer's own runtime only).",
+      "x": 2200,
+      "y": 864,
+      "width": 420,
+      "height": 193,
+      "color": "3"
+    },
+    {
+      "id": "t-13",
+      "type": "text",
+      "text": "#### Layout\n\n1440 wide: the hero fills about 80% of the first screen, wordmark at the left edge, intro in the right third, and the filter bar lands on the fold. Below it, 4 equal square tiles per row with about 12px gutters, about 22px margins, and about 50px between a row's captions and the next row. The item page is two equal halves, with content padded about 20px from the centre line.",
+      "x": 2200,
+      "y": 1097,
+      "width": 420,
+      "height": 231,
+      "color": "4"
+    },
+    {
+      "id": "f-14",
+      "type": "file",
+      "file": "topics/revolio/idea-archive-site.md",
+      "x": 0,
+      "y": 480,
+      "width": 280,
+      "height": 240
+    },
+    {
+      "id": "f-16",
+      "type": "file",
+      "file": "topics/revolio/peakd-game.md",
+      "x": 300,
+      "y": 480,
+      "width": 280,
+      "height": 240
+    }
+  ],
+  "edges": [
+    {
+      "id": "e-3",
+      "fromNode": "t-1",
+      "toNode": "f-2",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e-5",
+      "fromNode": "t-4",
+      "toNode": "f-2",
+      "toEnd": "arrow",
+      "label": "rules for"
+    },
+    {
+      "id": "e-15",
+      "fromNode": "f-2",
+      "toNode": "f-14",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e-17",
+      "fromNode": "f-2",
+      "toNode": "f-16",
+      "toEnd": "arrow"
+    }
+  ]
+}
