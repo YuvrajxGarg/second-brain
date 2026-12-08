@@ -40,7 +40,7 @@ export function pageDigest() {
     }
     tally(ground, hex(s.backgroundColor), area);
     if (s.backgroundImage && s.backgroundImage.includes("gradient")) tally(gradients, s.backgroundImage.slice(0, 160), area);
-    if (s.borderTopWidth !== "0px") tally(border, `${s.borderTopWidth} ${hex(s.borderTopColor)}`, 1);
+    if (s.borderTopWidth !== "0px" && hex(s.borderTopColor)) tally(border, `${s.borderTopWidth} ${hex(s.borderTopColor)}`, 1);
     if (s.borderRadius !== "0px") tally(radii, s.borderRadius, 1);
     if (s.boxShadow !== "none") tally(shadows, s.boxShadow, 1);
     if (s.transitionDuration !== "0s") tally(trans, `${s.transitionProperty} ${s.transitionDuration} ${s.transitionTimingFunction}`, 1);
