@@ -1451,3 +1451,10 @@ Quick reads: `grep "^## \[" LOG.md | tail -20` (latest), `grep "] ingest |" LOG.
 - A topics/gamedev/human-generator-blender-addon.jpg
 - A topics/gamedev/human-generator-blender-addon.md
 - … 2 more files
+
+## [2026-12-08 22:00] sync | sync: vault from windows (album-cover-composite, bonk-court-game, bulkbros-gym-app, canvasflow-whiteboard +38): 102 pull · 9a82898
+- M ME.md
+- M TASTE.md
+- M projects/.sync/windows.json
+
+## [2026-12-09 08:43] suggest | suggest: 2 build ideas for 2026-12-09 · b5a9e75

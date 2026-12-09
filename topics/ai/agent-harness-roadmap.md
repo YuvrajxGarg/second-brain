@@ -29,3 +29,4 @@ https://x.com/divaagurlxw/status/2128754524705939513?a=LHeSODg0YlsiroCXptQ&s=46
 - [[agents-md-eval-trim]]: a real example of step 5, evals on your own tasks
 - [[cloudflare-computer-agent-sandbox]]: a sandbox for step 4
 - [[agent-secret-swap-proxy]]: least-privilege credentials for agents, step 4
+- [[langchain-persistent-agents-paper]]: both llm, agents
