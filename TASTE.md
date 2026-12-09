@@ -122,7 +122,7 @@ _Last curated: 2026-12-08, from 186 notes (added quiet museum-catalogue sites, a
 
 ## Evidence (generated)
 
-_From 191 entries, 99 with style notes. Rebuilt on every filing._
+_From 192 entries, 99 with style notes. Rebuilt on every filing._
 
 ### What he saves, by kind
 
@@ -131,7 +131,7 @@ _From 191 entries, 99 with style notes. Rebuilt on every filing._
 - `style-ref`: 22
 - `website-ref`: 7
 - `game-ref`: 4
-- `tool`: 35
+- `tool`: 36
 - `technique`: 44
 - `advice`: 10
 - `idea`: 3
@@ -142,7 +142,7 @@ _From 191 entries, 99 with style notes. Rebuilt on every filing._
 
 ### Top tags
 
-#own-project (42), #agents (37), #inspiration (33), #open-source (32), #to-try (32), #claude (23), #ui (22), #reference (21), #visual-design (20), #3d-character (17), #desktop-app (17), #mcp (17), #blender (16), #browser-game (15), #vfx (14), #workflow (13), #pxlvzn (12), #threejs (11), #video-generation (11), #claude-code (10)
+#own-project (42), #agents (37), #inspiration (33), #to-try (33), #open-source (32), #claude (23), #ui (22), #reference (21), #visual-design (20), #3d-character (17), #desktop-app (17), #mcp (17), #blender (16), #browser-game (15), #vfx (14), #workflow (13), #pxlvzn (12), #threejs (11), #video-generation (11), #claude-code (10)
 
 ### Style notes and where they come from
 
@@ -488,6 +488,7 @@ _From 191 entries, 99 with style notes. Rebuilt on every filing._
 ### Every reference with his reason
 
 - [UIArc multi-agent run](topics/design/uiarc-multi-agent-run.md) (`library`): one lead agent plans, four subagents build, shown live as a UI
+- [PKGD thumbnail reshoot](topics/video-editing/pkgd-thumbnail-reshoot-tool.md) (`tool`): start directing the thumbnail and stop prompting": reshoot a thumbnail with real camera and light controls
 - [Spell VFX pack](topics/gamedev/spell-vfx-pack-threejs.md) (`asset-source`): eight open-source spell effects running live in the browser on three.js WebGPU, built with Claude
 - [SYSTMS-Pose face rig](topics/video-editing/systms-pose-comfyui-face-rig.md) (`tool`): drive any face in AI video from music, keyposes or procedural FX inside ComfyUI
 - [OmniVoice voice cloning](topics/ai/omnivoice-voice-cloning.md) (`tool`): record my voice once, then type the rest of a script for voiceovers

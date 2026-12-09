@@ -18,7 +18,7 @@ Synthesis pages that tie many notes together under one theme, with links to each
 
 - [3D character pipeline](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/concepts/3d-character-pipeline.md): getting from a concept image to a rigged, dressed, animated game character, mostly with AI and Blender (23 notes)
 - [Agent reliability](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/concepts/agent-reliability.md): what makes AI agents dependable, from code checks to model routing and shared config (13 notes)
-- [Agent UI](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/concepts/agent-ui.md): how to show agents at work, from status cards and toasts to boards, replays and workspaces (9 notes)
+- [Agent UI](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/concepts/agent-ui.md): how to show agents at work, from status cards and toasts to boards, replays and workspaces (10 notes)
 - [AI video generation](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/concepts/ai-video-generation.md): making and fixing video with AI models, from prompting and relighting to upscaling and compositing (11 notes)
 - [Browser games](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/concepts/browser-games.md): small games that run in a browser tab, his own and the ones he saved as references (15 notes)
 
@@ -37,6 +37,7 @@ Synthesis pages that tie many notes together under one theme, with links to each
 
 - [UIArc multi-agent run](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/topics/design/uiarc-multi-agent-run.md): `library` · design · one lead agent plans, four subagents build, shown live as a UI
 - [Persistent agents paper](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/topics/ai/langchain-persistent-agents-paper.md): `technique` · ai · how to build and run agents that stay on for a long time
+- [PKGD thumbnail reshoot](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/topics/video-editing/pkgd-thumbnail-reshoot-tool.md): `tool` · video-editing · start directing the thumbnail and stop prompting": reshoot a thumbnail with real camera and light controls
 - [Tripo game-ready character](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/topics/gamedev/tripo-to-game-ready-character.md): `technique` · gamedev · a pro workflow from one concept image to a game-ready Unreal character, with Claude doing the retopology wrap
 - [Spell VFX pack](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/topics/gamedev/spell-vfx-pack-threejs.md): `asset-source` · gamedev · eight open-source spell effects running live in the browser on three.js WebGPU, built with Claude
 - [SYSTMS-Pose face rig](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/topics/video-editing/systms-pose-comfyui-face-rig.md): `tool` · video-editing · drive any face in AI video from music, keyposes or procedural FX inside ComfyUI

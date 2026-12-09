@@ -1464,3 +1464,11 @@ Quick reads: `grep "^## \[" LOG.md | tail -20` (latest), `grep "] ingest |" LOG.
 - M TASTE.md
 - M topics/ai/agent-harness-roadmap.md
 - A topics/ai/langchain-persistent-agents-paper.md
+
+## [2026-12-09 16:17] ingest | add: UIArc multi-agent run · 60850b1
+- M ME.md
+- M TASTE.md
+- M concepts/agent-ui.md
+- M topics/design/agent-test-run-visualiser.md
+- A topics/design/uiarc-multi-agent-run.jpg
+- A topics/design/uiarc-multi-agent-run.md

@@ -25,3 +25,4 @@ https://www.instagram.com/reel/DgdRSM-xiZ5/?gwpx=YjlqZTM5dmUwdWww
 ## Notes
 - [[fiatlux-video-relighting]]: also AI relighting so added or shot elements match the scene's light
 - [[ladybug-vfx-app]]: another AI VFX tool for the edit kit
+- [[systms-pose-comfyui-face-rig]]: both video-generation
