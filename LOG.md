@@ -1479,3 +1479,8 @@ Quick reads: `grep "^## \[" LOG.md | tail -20` (latest), `grep "] ingest |" LOG.
 - M topics/video-editing/ltx-ai-compositing-api.md
 - A topics/video-editing/pkgd-thumbnail-reshoot-tool.jpg
 - A topics/video-editing/pkgd-thumbnail-reshoot-tool.md
+
+## [2026-12-09 16:27] ingest | add: 3D Mac app tutorial · 91e844a
+- M ME.md
+- M TASTE.md
+- A topics/ai/meng-to-3d-mac-app-tutorial.md

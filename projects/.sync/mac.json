@@ -1,15 +1,525 @@
 {
  "machine": "mac",
  "files": {
-  "projects/album-cover-composite/log.md": {
-   "hash": "1998681fb7620dc7",
+  "projects/album-cover-composite/AGENTS.md": {
+   "hash": "fb5795a144333129",
    "from": "repo",
-   "at": "2026-11-26"
+   "at": "2026-12-09"
+  },
+  "projects/album-cover-composite/log.md": {
+   "hash": "076d7b80f414bd82",
+   "from": "repo",
+   "at": "2026-12-09"
   },
   "projects/album-cover-composite/project.md": {
    "hash": "dceea2f3c1851d9e",
    "from": "repo",
    "at": "2026-11-26"
+  },
+  "projects/bonk-court-game/AGENTS.md": {
+   "hash": "34bdc7063cc73e34",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/bonk-court-game/log.md": {
+   "hash": "4f10dffce8f7cfbb",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/bonk-court-game/project.md": {
+   "hash": "971691908d646f9b",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/bulkbros-gym-app/project.md": {
+   "hash": "e72d3e88fd47ae36",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/canvasflow-whiteboard/AGENTS.md": {
+   "hash": "4ccb17f5840050ea",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/canvasflow-whiteboard/log.md": {
+   "hash": "cd8f18fec7925eaf",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/canvasflow-whiteboard/project.md": {
+   "hash": "1ebf133dd76e30ff",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/disk-cleanup-app/AGENTS.md": {
+   "hash": "9b6934e5ce22552c",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/disk-cleanup-app/log.md": {
+   "hash": "677451293c00b800",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/disk-cleanup-app/project.md": {
+   "hash": "44ffecdb68130264",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/dit-offload-checker-idea/AGENTS.md": {
+   "hash": "de3fa7f318c4cddd",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/dit-offload-checker-idea/log.md": {
+   "hash": "9e2be4dad706232a",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/dit-offload-checker-idea/project.md": {
+   "hash": "234f25ce2662adf3",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/drivedesk-file-manager/AGENTS.md": {
+   "hash": "a78b0185466bce1e",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/drivedesk-file-manager/log.md": {
+   "hash": "ba3ebd211bb1bac3",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/drivedesk-file-manager/project.md": {
+   "hash": "24e03d035889c73c",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/dwn-downloader/AGENTS.md": {
+   "hash": "0d09e8c1d47e8b18",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/dwn-downloader/log.md": {
+   "hash": "578e3c7e1a40e34f",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/dwn-downloader/project.md": {
+   "hash": "ff707f03f1319da2",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/early-discord-bots/AGENTS.md": {
+   "hash": "fba30e4f506e22dc",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/early-discord-bots/log.md": {
+   "hash": "143976e0342b19a0",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/early-discord-bots/project.md": {
+   "hash": "3a05732865ae217e",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/emergent-pitch-deck/project.md": {
+   "hash": "d15580f40ef4f4dc",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/ferry-file-manager/project.md": {
+   "hash": "a5a8bc1d69c70a77",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/frame-tracker-dashboard/AGENTS.md": {
+   "hash": "50e7eefd5c4890a4",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/frame-tracker-dashboard/log.md": {
+   "hash": "4fc8fcc093b91354",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/frame-tracker-dashboard/project.md": {
+   "hash": "11813bc4c2c00255",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/hop-file-transfer/AGENTS.md": {
+   "hash": "d5565d37b1b4e934",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/hop-file-transfer/log.md": {
+   "hash": "1bb2071040e55912",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/hop-file-transfer/project.md": {
+   "hash": "ba99f2e474f4fd15",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/idea-archive-site/AGENTS.md": {
+   "hash": "66cc4c6d24be3105",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/idea-archive-site/log.md": {
+   "hash": "bc37514b5f620799",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/idea-archive-site/project.md": {
+   "hash": "57fa6a7a5d6c0209",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/lut-colour-matcher/AGENTS.md": {
+   "hash": "a13c28d5c0190c4e",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/lut-colour-matcher/log.md": {
+   "hash": "d6e61e67294b4884",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/lut-colour-matcher/project.md": {
+   "hash": "7dd619a94b189bcd",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/meter-down-concept/AGENTS.md": {
+   "hash": "c6033c42b09e6cbb",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/meter-down-concept/log.md": {
+   "hash": "a7ce35f83868460a",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/meter-down-concept/project.md": {
+   "hash": "c3988318cce20213",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/munde-mode-game/project.md": {
+   "hash": "3db0051687842d86",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/npcs-on-strike-concept/AGENTS.md": {
+   "hash": "0de645f355bf5f78",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/npcs-on-strike-concept/log.md": {
+   "hash": "93aa5a8aedb25550",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/npcs-on-strike-concept/project.md": {
+   "hash": "d3a975d4f026fe49",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/peakd-game/project.md": {
+   "hash": "0ea3b33ff629a4d5",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/punchline-party-game/AGENTS.md": {
+   "hash": "2e10580e56bf8434",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/punchline-party-game/log.md": {
+   "hash": "7b108eb82c200db4",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/punchline-party-game/project.md": {
+   "hash": "e62eea0f28bff000",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/pxl-app-hub/AGENTS.md": {
+   "hash": "9b537186db2c66d6",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/pxl-app-hub/log.md": {
+   "hash": "b50ef3660521c973",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/pxl-app-hub/project.md": {
+   "hash": "3a32af70fcfe9602",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/pxlengine-3d-engine/AGENTS.md": {
+   "hash": "70068b065f099c24",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/pxlengine-3d-engine/log.md": {
+   "hash": "6cbbef501b02dd95",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/pxlengine-3d-engine/project.md": {
+   "hash": "6c26af648e291732",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/revolio-labs-app/project.md": {
+   "hash": "2b27e91f15b8e678",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/revolio-labs-site/AGENTS.md": {
+   "hash": "c006be975fe30311",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/revolio-labs-site/log.md": {
+   "hash": "018898b2a00fb5a1",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/revolio-labs-site/project.md": {
+   "hash": "070a5597e121532b",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/revolio-ledger-app/project.md": {
+   "hash": "61b01c2339d3caa2",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/revolio-ssd-desk/project.md": {
+   "hash": "7feaa09046b50129",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/revolio-studio-v1/project.md": {
+   "hash": "f5e0f8036809ed92",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/revolio-website/AGENTS.md": {
+   "hash": "89f0a3c7e4c54748",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/revolio-website/log.md": {
+   "hash": "f49dcbae5a1de09b",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/revolio-website/project.md": {
+   "hash": "2b639ce91fec85e3",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/rohit-learns-ball/AGENTS.md": {
+   "hash": "97cc28b0c3190053",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/rohit-learns-ball/log.md": {
+   "hash": "8be7361c714d5fda",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/rohit-learns-ball/project.md": {
+   "hash": "534100dc9afc78b2",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/rookwise-chess-app/AGENTS.md": {
+   "hash": "7e055a85e1ff11b4",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/rookwise-chess-app/log.md": {
+   "hash": "a2bf181187a34888",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/rookwise-chess-app/project.md": {
+   "hash": "a0dac43571384176",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/runaway-light-rig/AGENTS.md": {
+   "hash": "9375919101e78b67",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/runaway-light-rig/log.md": {
+   "hash": "ee39c259e437c0f5",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/runaway-light-rig/project.md": {
+   "hash": "3f3b98bc61f54e2d",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/saturday-off-tracker/project.md": {
+   "hash": "574f604cdd46bea6",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/second-brain-repo/AGENTS.md": {
+   "hash": "f8d57af352359d26",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/second-brain-repo/log.md": {
+   "hash": "616b6f5b53aac7bc",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/second-brain-repo/project.md": {
+   "hash": "42ba052aa0f1a913",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/sixer-cricket-game/AGENTS.md": {
+   "hash": "55d023aa4bc0b815",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/sixer-cricket-game/log.md": {
+   "hash": "0d104bfdedd3459e",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/sixer-cricket-game/project.md": {
+   "hash": "cdba726fb98641c9",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/slangdaq-game/AGENTS.md": {
+   "hash": "3bd3581d5d89a69f",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/slangdaq-game/log.md": {
+   "hash": "b36deb68ee3aa5df",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/slangdaq-game/project.md": {
+   "hash": "3b26814de1915585",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/social-reader-mcp/AGENTS.md": {
+   "hash": "e6ca944c5ff58dee",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/social-reader-mcp/log.md": {
+   "hash": "7b890e97e5f6e224",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/social-reader-mcp/project.md": {
+   "hash": "e8a4522909de8b1a",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/stm-stem-splitter/AGENTS.md": {
+   "hash": "93bbfc94b56f46c5",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/stm-stem-splitter/log.md": {
+   "hash": "d69a1e9329097652",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/stm-stem-splitter/project.md": {
+   "hash": "bfdb02936829034a",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/tag-ai-tag-remover/AGENTS.md": {
+   "hash": "1347e4795e4dd60f",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/tag-ai-tag-remover/log.md": {
+   "hash": "314d39e9d3a13283",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/tag-ai-tag-remover/project.md": {
+   "hash": "9e74041e7d8393f3",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/the-outsider-concept/AGENTS.md": {
+   "hash": "374f2777da6a05f3",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/the-outsider-concept/log.md": {
+   "hash": "47324ea57d1e0a5e",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/the-outsider-concept/project.md": {
+   "hash": "8c3d4a5b53c6d208",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/tv-stack-music-toy/AGENTS.md": {
+   "hash": "8973b0de38074055",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/tv-stack-music-toy/log.md": {
+   "hash": "cc982e58af5b2fff",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/tv-stack-music-toy/project.md": {
+   "hash": "b908bc3f739d29a5",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/vinyl-for-windows/project.md": {
+   "hash": "e5108c978ae66003",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/wedding-co-op-game/AGENTS.md": {
+   "hash": "fafa40365e6b126e",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/wedding-co-op-game/log.md": {
+   "hash": "6eaedac96c145694",
+   "from": "repo",
+   "at": "2026-12-09"
+  },
+  "projects/wedding-co-op-game/project.md": {
+   "hash": "03509478530067f2",
+   "from": "repo",
+   "at": "2026-12-09"
   }
  }
 }
