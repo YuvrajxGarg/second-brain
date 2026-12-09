@@ -1472,3 +1472,10 @@ Quick reads: `grep "^## \[" LOG.md | tail -20` (latest), `grep "] ingest |" LOG.
 - M topics/design/agent-test-run-visualiser.md
 - A topics/design/uiarc-multi-agent-run.jpg
 - A topics/design/uiarc-multi-agent-run.md
+
+## [2026-12-09 16:18] ingest | add: PKGD thumbnail reshoot · da0b6e2
+- M ME.md
+- M TASTE.md
+- M topics/video-editing/ltx-ai-compositing-api.md
+- A topics/video-editing/pkgd-thumbnail-reshoot-tool.jpg
+- A topics/video-editing/pkgd-thumbnail-reshoot-tool.md

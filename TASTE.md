@@ -122,7 +122,7 @@ _Last curated: 2026-12-08, from 186 notes (added quiet museum-catalogue sites, a
 
 ## Evidence (generated)
 
-_From 192 entries, 99 with style notes. Rebuilt on every filing._
+_From 193 entries, 99 with style notes. Rebuilt on every filing._
 
 ### What he saves, by kind
 
@@ -132,7 +132,7 @@ _From 192 entries, 99 with style notes. Rebuilt on every filing._
 - `website-ref`: 7
 - `game-ref`: 4
 - `tool`: 36
-- `technique`: 44
+- `technique`: 45
 - `advice`: 10
 - `idea`: 3
 - `thought`: 3
@@ -142,7 +142,7 @@ _From 192 entries, 99 with style notes. Rebuilt on every filing._
 
 ### Top tags
 
-#own-project (42), #agents (37), #inspiration (33), #to-try (33), #open-source (32), #claude (23), #ui (22), #reference (21), #visual-design (20), #3d-character (17), #desktop-app (17), #mcp (17), #blender (16), #browser-game (15), #vfx (14), #workflow (13), #pxlvzn (12), #threejs (11), #video-generation (11), #claude-code (10)
+#own-project (42), #agents (37), #inspiration (33), #to-try (33), #open-source (32), #claude (24), #ui (22), #reference (21), #visual-design (20), #desktop-app (18), #3d-character (17), #mcp (17), #blender (16), #browser-game (15), #vfx (14), #workflow (13), #pxlvzn (12), #threejs (12), #video-generation (11), #claude-code (10)
 
 ### Style notes and where they come from
 
