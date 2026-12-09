@@ -35,6 +35,7 @@ Synthesis pages that tie many notes together under one theme, with links to each
 
 ## Notes
 
+- [UIArc multi-agent run](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/topics/design/uiarc-multi-agent-run.md): `library` · design · one lead agent plans, four subagents build, shown live as a UI
 - [Persistent agents paper](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/topics/ai/langchain-persistent-agents-paper.md): `technique` · ai · how to build and run agents that stay on for a long time
 - [Tripo game-ready character](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/topics/gamedev/tripo-to-game-ready-character.md): `technique` · gamedev · a pro workflow from one concept image to a game-ready Unreal character, with Claude doing the retopology wrap
 - [Spell VFX pack](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/topics/gamedev/spell-vfx-pack-threejs.md): `asset-source` · gamedev · eight open-source spell effects running live in the browser on three.js WebGPU, built with Claude

@@ -1458,3 +1458,9 @@ Quick reads: `grep "^## \[" LOG.md | tail -20` (latest), `grep "] ingest |" LOG.
 - M projects/.sync/windows.json
 
 ## [2026-12-09 08:43] suggest | suggest: 2 build ideas for 2026-12-09 · b5a9e75
+
+## [2026-12-09 11:11] ingest | add: Persistent agents paper · 268543f
+- M ME.md
+- M TASTE.md
+- M topics/ai/agent-harness-roadmap.md
+- A topics/ai/langchain-persistent-agents-paper.md

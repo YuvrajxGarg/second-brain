@@ -40,7 +40,7 @@ Two VZN to-dos come straight out of this: a live handoff board and a scrubbable 
 <!-- GENERATED:START (scripts/concepts.py rewrites this block) -->
 ## Notes in this concept
 
-_9 notes. Members: notes tagged #agent-ui plus the `notes:` list._
+_10 notes, 1 new since the last synthesis (2026-12-08). Members: notes tagged #agent-ui plus the `notes:` list._
 
 ### Ideas and thoughts
 
@@ -51,6 +51,10 @@ _9 notes. Members: notes tagged #agent-ui plus the `notes:` list._
 
 - [[easel-artifacts-app]] Easel artifacts app: an open, model-agnostic stand-in for Claude artifacts that works with any agent
 - [[yoji-agentic-workspace]] Yoji agent workspace: minimal open-source workspace for running agents next to tasks, inbox, calendar and docs; good agent UI refere…
+
+### Libraries and assets
+
+- [[uiarc-multi-agent-run]] UIArc multi-agent run: one lead agent plans, four subagents build, shown live as a UI · _new since synthesis_
 
 ### References
 

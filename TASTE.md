@@ -122,11 +122,11 @@ _Last curated: 2026-12-08, from 186 notes (added quiet museum-catalogue sites, a
 
 ## Evidence (generated)
 
-_From 190 entries, 98 with style notes. Rebuilt on every filing._
+_From 191 entries, 99 with style notes. Rebuilt on every filing._
 
 ### What he saves, by kind
 
-- `library`: 7
+- `library`: 8
 - `asset-source`: 5
 - `style-ref`: 22
 - `website-ref`: 7
@@ -142,12 +142,13 @@ _From 190 entries, 98 with style notes. Rebuilt on every filing._
 
 ### Top tags
 
-#own-project (42), #agents (36), #inspiration (33), #open-source (32), #to-try (32), #claude (23), #reference (21), #ui (21), #visual-design (19), #3d-character (17), #desktop-app (17), #mcp (17), #blender (16), #browser-game (15), #vfx (14), #workflow (13), #pxlvzn (12), #threejs (11), #video-generation (11), #claude-code (10)
+#own-project (42), #agents (37), #inspiration (33), #open-source (32), #to-try (32), #claude (23), #ui (22), #reference (21), #visual-design (20), #3d-character (17), #desktop-app (17), #mcp (17), #blender (16), #browser-game (15), #vfx (14), #workflow (13), #pxlvzn (12), #threejs (11), #video-generation (11), #claude-code (10)
 
 ### Style notes and where they come from
 
 - **film grain** ×3: [Runaway Light Rig](topics/gamedev/runaway-light-rig.md), [NPCs on Strike](topics/gamedev/npcs-on-strike-concept.md), [Idea Archive site](topics/revolio/idea-archive-site.md)
 - **black and yellow** ×2: [Revolio Labs app](topics/revolio/revolio-labs-app.md), [Revolio Labs](topics/revolio/revolio-labs.md)
+- **dark minimal ui** ×2: [UIArc multi-agent run](topics/design/uiarc-multi-agent-run.md), [Sleep alarm UI](topics/design/sleep-alarm-ui.md)
 - **dark teal and paper** ×2: [NPCs on Strike](topics/gamedev/npcs-on-strike-concept.md), [Meter Down concept](topics/gamedev/meter-down-concept.md)
 - **light and dark themes** ×2: [Prompt history UI](topics/design/prompt-history-branch-ui.md), [Agent issue stack](topics/design/agent-issue-stack-component.md)
 - **near-black surfaces** ×2: [PXLVZN label](topics/tech/pxlvzn-label.md), [PXL app hub](topics/tech/pxl-app-hub.md)
@@ -213,6 +214,7 @@ _From 190 entries, 98 with style notes. Rebuilt on every filing._
 - **colour per build stage**: [Deployment deck cards](topics/design/deployment-deck-cards.md)
 - **colour-coded categories**: [Storage scanner UI](topics/design/storage-scanner-ui.md)
 - **colour-coded keyframe tracks**: [Anime.js v5 editor](topics/animation/animejs-v5-animation-editor.md)
+- **colour-coded task dots**: [UIArc multi-agent run](topics/design/uiarc-multi-agent-run.md)
 - **comedy club poster**: [Punchline party game](topics/gamedev/punchline-party-game.md)
 - **compact prompt rows**: [Prompt history UI](topics/design/prompt-history-branch-ui.md)
 - **condensed ink serif**: [PEAKD game](topics/revolio/peakd-game.md)
@@ -236,7 +238,6 @@ _From 190 entries, 98 with style notes. Rebuilt on every filing._
 - **dark minimal dashboard**: [Strawhat homelab dashboard](topics/design/strawhat-homelab-dashboard.md)
 - **dark minimal desktop ui**: [Yoji agent workspace](topics/design/yoji-agentic-workspace.md)
 - **dark minimal sidebar**: [Easel artifacts app](topics/ai/easel-artifacts-app.md)
-- **dark minimal ui**: [Sleep alarm UI](topics/design/sleep-alarm-ui.md)
 - **dark night map**: [Flat Finder map](topics/design/flat-finder-map.md)
 - **dark nle-style timeline**: [Anime.js v5 editor](topics/animation/animejs-v5-animation-editor.md)
 - **dark pill nav bar**: [Glowing orb nav](topics/revolio/glowing-orb-nav-bar.md)
@@ -320,10 +321,12 @@ _From 190 entries, 98 with style notes. Rebuilt on every filing._
 - **invented artist styles**: [Claude code paintings](topics/ai/claude-code-paintings.md)
 - **items sliding into done list**: [Daily habits card](topics/design/daily-habits-card-ui.md)
 - **launch film motion**: [Captcha launch film](topics/design/captcha-launch-film.md)
+- **lead-to-subagent tree lines**: [UIArc multi-agent run](topics/design/uiarc-multi-agent-run.md)
 - **light grey board**: [Extract-taste skill](topics/design/extract-taste-skill.md)
 - **lime accent on dark**: [Punchline party game](topics/gamedev/punchline-party-game.md)
 - **lime green go button**: [Transition plugin idea](topics/video-editing/transition-plugin-idea.md)
 - **live sparkline with red failure markers**: [Agent test visualiser](topics/design/agent-test-run-visualiser.md)
+- **live token and cost counters**: [UIArc multi-agent run](topics/design/uiarc-multi-agent-run.md)
 - **live tool-step checklist**: [Claptrap agent app](topics/ai/claptrap-agent-app.md)
 - **long soft tree shadows**: [Procedural pixel snow scene](topics/gamedev/procedural-pixel-snow-scene.md)
 - **low poly low-res textures**: [Quorum Godot devlog](topics/gamedev/quorum-godot-devlog.md)
@@ -484,6 +487,7 @@ _From 190 entries, 98 with style notes. Rebuilt on every filing._
 
 ### Every reference with his reason
 
+- [UIArc multi-agent run](topics/design/uiarc-multi-agent-run.md) (`library`): one lead agent plans, four subagents build, shown live as a UI
 - [Spell VFX pack](topics/gamedev/spell-vfx-pack-threejs.md) (`asset-source`): eight open-source spell effects running live in the browser on three.js WebGPU, built with Claude
 - [SYSTMS-Pose face rig](topics/video-editing/systms-pose-comfyui-face-rig.md) (`tool`): drive any face in AI video from music, keyposes or procedural FX inside ComfyUI
 - [OmniVoice voice cloning](topics/ai/omnivoice-voice-cloning.md) (`tool`): record my voice once, then type the rest of a script for voiceovers

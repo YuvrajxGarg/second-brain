@@ -26,3 +26,4 @@ https://x.com/zzzzshawn/status/2119398278337073555?a=Qcvq5X3Zx_Z6MIPVy8Y&s=20
 - [[deployment-deck-cards]]: build progress as segmented dot bars on dark cards
 - [[agent-issue-stack-component]]: another UI for showing what a coding agent is doing
 - [[dither-waves-card-transition]]: dark animated UI cards
+- [[uiarc-multi-agent-run]]: both agent-ui, visual-design, ui
