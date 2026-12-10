@@ -2,14 +2,9 @@
  "machine": "mac",
  "os": "Darwin 27.2.0",
  "python": "3.9.6",
- "last_ok": "2026-12-09T21:32:59+05:30",
+ "last_ok": "2026-12-10T21:30:07+05:30",
  "last_change": "2026-12-09T21:32:59+05:30",
- "failures": [
-  {
-   "at": "2026-12-08T21:33:58+05:30",
-   "error": "git fetch --quiet origin main failed: fatal: unable to access 'https://github.com/YuvrajxGarg/second-brain.git/': Could not resolve host: github.com"
-  }
- ],
+ "failures": [],
  "backup": {
   "at": "2026-12-05T21:30:18+05:30",
   "file": "second-brain-2026-12-05.bundle",
