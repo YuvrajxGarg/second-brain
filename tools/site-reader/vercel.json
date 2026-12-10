@@ -7,7 +7,7 @@
       "includeFiles": "node_modules/@sparticuz/chromium/bin/**"
     }
   },
-  "ignoreCommand": "bash -c '[ -n \"$VERCEL_GIT_PREVIOUS_SHA\" ] && git diff --quiet \"$VERCEL_GIT_PREVIOUS_SHA\" HEAD -- .'",
+  "ignoreCommand": "bash ignore.sh",
   "git": {
     "deploymentEnabled": {
       "*": false,
