@@ -1484,3 +1484,8 @@ Quick reads: `grep "^## \[" LOG.md | tail -20` (latest), `grep "] ingest |" LOG.
 - M ME.md
 - M TASTE.md
 - A topics/ai/meng-to-3d-mac-app-tutorial.md
+
+## [2026-12-09 21:33] sync | sync: vault from mac (album-cover-composite, bonk-court-game, bulkbros-gym-app, canvasflow-whiteboard +38): 103 pull · 3baf047
+- M projects/.sync/mac.json
+
+## [2026-12-10 08:43] suggest | suggest: 3 build ideas for 2026-12-10 · bb92c1b

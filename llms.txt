@@ -35,6 +35,7 @@ Synthesis pages that tie many notes together under one theme, with links to each
 
 ## Notes
 
+- [Sprite and sound prompt](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/topics/gamedev/sprite-sheet-spectrogram-prompt.md): `technique` · gamedev · one image prompt gives a looping sprite animation plus time-matched sound for it
 - [UIArc multi-agent run](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/topics/design/uiarc-multi-agent-run.md): `library` · design · one lead agent plans, four subagents build, shown live as a UI
 - [Persistent agents paper](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/topics/ai/langchain-persistent-agents-paper.md): `technique` · ai · how to build and run agents that stay on for a long time
 - [PKGD thumbnail reshoot](https://raw.githubusercontent.com/YuvrajxGarg/vault/main/topics/video-editing/pkgd-thumbnail-reshoot-tool.md): `tool` · video-editing · start directing the thumbnail and stop prompting": reshoot a thumbnail with real camera and light controls

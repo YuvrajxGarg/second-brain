@@ -29,3 +29,4 @@ Note: Game art style
 - [[lastmaglab-top-down-shooter]]: another top-down shooter look with chunky props
 - [[pixel-art-gaussian-splats]]: also pixel art that looks 3D
 - [[pixelcore-pixel-skill]]: another pixel-art game skill drawn straight in the browser
+- [[sprite-sheet-spectrogram-prompt]]: both sprites, game-assets, pixel-art

@@ -122,7 +122,7 @@ _Last curated: 2026-12-08, from 186 notes (added quiet museum-catalogue sites, a
 
 ## Evidence (generated)
 
-_From 193 entries, 99 with style notes. Rebuilt on every filing._
+_From 194 entries, 100 with style notes. Rebuilt on every filing._
 
 ### What he saves, by kind
 
@@ -132,7 +132,7 @@ _From 193 entries, 99 with style notes. Rebuilt on every filing._
 - `website-ref`: 7
 - `game-ref`: 4
 - `tool`: 36
-- `technique`: 45
+- `technique`: 46
 - `advice`: 10
 - `idea`: 3
 - `thought`: 3
@@ -157,8 +157,10 @@ _From 193 entries, 99 with style notes. Rebuilt on every filing._
 - **red accent** ×2: [TV Stack toy](topics/gamedev/tv-stack-music-toy.md), [NPCs on Strike](topics/gamedev/npcs-on-strike-concept.md)
 - **single lime accent** ×2: [PXLVZN label](topics/tech/pxlvzn-label.md), [PXL app hub](topics/tech/pxl-app-hub.md)
 - **split screen code panel and blender viewport** ×2: [Hollow Warden Blender repos](topics/animation/hollow-warden-blender-repos.md), [Claude Blender samurai](topics/animation/claude-blender-samurai-build.md)
+- **16-bit snes pixel art**: [Sprite and sound prompt](topics/gamedev/sprite-sheet-spectrogram-prompt.md)
 - **3d extruded towers**: [Flat Finder map](topics/design/flat-finder-map.md)
 - **3d vinyl peel on hover**: [Stick It Up stickers](topics/design/stick-it-up-stickers.md)
+- **3x3 sprite sheet grid**: [Sprite and sound prompt](topics/gamedev/sprite-sheet-spectrogram-prompt.md)
 - **acid green on near-black**: [Idea Archive site](topics/revolio/idea-archive-site.md)
 - **airy off-white layouts**: [Second brand identity](topics/design/ayush-soni-visual-design-post.md)
 - **amber and teal practical lights**: [Quorum Godot devlog](topics/gamedev/quorum-godot-devlog.md)
@@ -315,6 +317,7 @@ _From 193 entries, 99 with style notes. Rebuilt on every filing._
 - **hard window-blind light streaks**: [FiatLux video relighting](topics/video-editing/fiatlux-video-relighting.md)
 - **hatched bar charts with target line**: [Tessera dashboard UI](topics/design/tessera-dark-dashboard-ui.md)
 - **hazy warm backlight**: [Blender MCP vs CLI](topics/ai/blender-mcp-vs-cli.md)
+- **inferno heat spectrogram strip**: [Sprite and sound prompt](topics/gamedev/sprite-sheet-spectrogram-prompt.md)
 - **infinite canvas of labelled specimen cards**: [Extract-taste skill](topics/design/extract-taste-skill.md)
 - **ink splash burst**: [Impact Frames asset](topics/gamedev/impact-frames-ue5-asset.md)
 - **inline approve-deny cards**: [Yoji agent workspace](topics/design/yoji-agentic-workspace.md)
