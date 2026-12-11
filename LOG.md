@@ -1489,3 +1489,15 @@ Quick reads: `grep "^## \[" LOG.md | tail -20` (latest), `grep "] ingest |" LOG.
 - M projects/.sync/mac.json
 
 ## [2026-12-10 08:43] suggest | suggest: 3 build ideas for 2026-12-10 · bb92c1b
+
+## [2026-12-10 10:57] ingest | add: Sprite and sound prompt · 0214a74
+- M ME.md
+- M TASTE.md
+- M topics/gamedev/pixel-search-sprite-database.md
+- A topics/gamedev/sprite-sheet-spectrogram-prompt.jpg
+- A topics/gamedev/sprite-sheet-spectrogram-prompt.md
+- M topics/gamedev/sprite-stacking-canvas-skill.md
+
+## [2026-12-10 11:02] system | fix: site-reader ignore step builds when the last deployed commit is outside Vercel's shallow clone · ad250ed
+
+## [2026-12-11 08:43] suggest | suggest: 2 build ideas for 2026-12-11 · 1a7a8c7

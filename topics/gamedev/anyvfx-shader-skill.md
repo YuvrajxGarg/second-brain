@@ -31,3 +31,4 @@ Note: Vfx with ai
 - [[ladybug-vfx-app]]: another VFX tool to compare against
 - [[glsl-studies-shader-library]]: same author, GLSL shader work
 - [[spell-vfx-pack-threejs]]: both vfx, claude
+- [[video-edit-shaders-skill]]: both shader, vfx

@@ -122,7 +122,7 @@ _Last curated: 2026-12-08, from 186 notes (added quiet museum-catalogue sites, a
 
 ## Evidence (generated)
 
-_From 194 entries, 100 with style notes. Rebuilt on every filing._
+_From 195 entries, 101 with style notes. Rebuilt on every filing._
 
 ### What he saves, by kind
 
@@ -131,7 +131,7 @@ _From 194 entries, 100 with style notes. Rebuilt on every filing._
 - `style-ref`: 22
 - `website-ref`: 7
 - `game-ref`: 4
-- `tool`: 36
+- `tool`: 37
 - `technique`: 46
 - `advice`: 10
 - `idea`: 3
@@ -142,7 +142,7 @@ _From 194 entries, 100 with style notes. Rebuilt on every filing._
 
 ### Top tags
 
-#own-project (42), #agents (37), #inspiration (33), #to-try (33), #open-source (32), #claude (24), #ui (22), #reference (21), #visual-design (20), #desktop-app (18), #3d-character (17), #mcp (17), #blender (16), #browser-game (15), #vfx (14), #workflow (13), #pxlvzn (12), #threejs (12), #video-generation (11), #claude-code (10)
+#own-project (42), #agents (37), #inspiration (33), #open-source (33), #to-try (33), #claude (24), #ui (22), #reference (21), #visual-design (20), #desktop-app (18), #3d-character (17), #mcp (17), #blender (16), #browser-game (15), #vfx (15), #workflow (13), #pxlvzn (12), #threejs (12), #video-generation (11), #claude-code (10)
 
 ### Style notes and where they come from
 
@@ -288,6 +288,7 @@ _From 194 entries, 100 with style notes. Rebuilt on every filing._
 - **glowing liquid glass orb**: [Glowing orb nav](topics/revolio/glowing-orb-nav-bar.md)
 - **glowing particles**: [Pixel-art gaussian splats](topics/gamedev/pixel-art-gaussian-splats.md)
 - **glowing windows and lanterns**: [Pixelcore pixel skill](topics/gamedev/pixelcore-pixel-skill.md)
+- **glsl restyles of live footage**: [Video edit shaders](topics/video-editing/video-edit-shaders-skill.md)
 - **glyph-grid data viz**: [Neural network data viz](topics/design/neural-network-data-viz.md)
 - **golden hour window light**: [Revolio Labs site](topics/revolio/revolio-labs-site.md)
 - **golden ornate sky palace**: [GLSL Studies library](topics/gamedev/glsl-studies-shader-library.md)
@@ -357,6 +358,7 @@ _From 194 entries, 100 with style notes. Rebuilt on every filing._
 - **node map of servers**: [Strawhat homelab dashboard](topics/design/strawhat-homelab-dashboard.md)
 - **node-based addon ui**: [AI texturing addon](topics/gamedev/ai-texturing-blender-addon.md)
 - **nvidia style title bars**: [NeDO physics solver](topics/gamedev/nedo-neural-cloth-solver.md)
+- **object swap in plate**: [Video edit shaders](topics/video-editing/video-edit-shaders-skill.md)
 - **objects on off-white tiles**: [Artefakkita archive site](topics/design/artefakkita-archive-site.md)
 - **one continuous camera move**: [Cinematic film skill](topics/video-editing/cinematic-film-skill.md)
 - **one flat pastel colour per character**: [Toyxyz retarget add-on](topics/animation/toyxyz-blender-retargeter.md)
@@ -479,6 +481,7 @@ _From 194 entries, 100 with style notes. Rebuilt on every filing._
 - **warm sunlit haze**: [GLSL Studies library](topics/gamedev/glsl-studies-shader-library.md)
 - **warm torchlit stone arena**: [Spell VFX pack](topics/gamedev/spell-vfx-pack-threejs.md)
 - **warm toy diorama 3d**: [Munde Mode game](topics/revolio/munde-mode-game.md)
+- **watercolour and neon looks**: [Video edit shaders](topics/video-editing/video-edit-shaders-skill.md)
 - **white and charcoal only**: [Artefakkita archive site](topics/design/artefakkita-archive-site.md)
 - **white mannequin character**: [LiquiGen blood flipbooks](topics/gamedev/liquigen-blood-flipbooks.md)
 - **white robot fingers on black**: [Deformable splats sim](topics/gamedev/deformable-gaussian-splats-sim.md)
@@ -490,6 +493,7 @@ _From 194 entries, 100 with style notes. Rebuilt on every filing._
 
 ### Every reference with his reason
 
+- [Video edit shaders](topics/video-editing/video-edit-shaders-skill.md) (`tool`): edit any video with shaders, no AI video model
 - [UIArc multi-agent run](topics/design/uiarc-multi-agent-run.md) (`library`): one lead agent plans, four subagents build, shown live as a UI
 - [PKGD thumbnail reshoot](topics/video-editing/pkgd-thumbnail-reshoot-tool.md) (`tool`): start directing the thumbnail and stop prompting": reshoot a thumbnail with real camera and light controls
 - [Spell VFX pack](topics/gamedev/spell-vfx-pack-threejs.md) (`asset-source`): eight open-source spell effects running live in the browser on three.js WebGPU, built with Claude

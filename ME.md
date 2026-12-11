@@ -54,19 +54,19 @@ _Last curated: 2026-12-08, from 185 notes (105 added since the last read on 2026
 
 ## Stats (generated)
 
-_Rebuilt on every filing from 194 notes._
+_Rebuilt on every filing from 195 notes._
 
 | | |
 |---|---|
-| Notes saved | 194 |
-| Active days | 25 (2026-11-09 to 2026-12-10) |
-| Average per active day | 7.8 |
-| Current streak | 15 days |
-| Longest streak | 15 days |
+| Notes saved | 195 |
+| Active days | 26 (2026-11-09 to 2026-12-11) |
+| Average per active day | 7.5 |
+| Current streak | 16 days |
+| Longest streak | 16 days |
 | Notes with his own comment | 69 (35%) |
 | Open ideas and to-dos | 8 |
 | Tagged to-try | 33 |
-| Marked read or done | 47 of 194 |
+| Marked read or done | 47 of 195 |
 
 ### Saves per day
 
@@ -96,6 +96,7 @@ _Rebuilt on every filing from 194 notes._
 2026-12-08  ████ 11
 2026-12-09  ██ 4
 2026-12-10  █ 1
+2026-12-11  █ 1
 ```
 
 ### By topic
@@ -105,7 +106,7 @@ gamedev       █████ 51
 ai            ████ 35
 design        ███ 28
 tech          ███ 25
-video-editing ██ 18
+video-editing ██ 19
 revolio       ██ 16
 animation     █ 13
 business      █ 3
@@ -123,7 +124,7 @@ asset-source  █ 5
 style-ref     ██ 22
 website-ref   █ 7
 game-ref      █ 4
-tool          ████ 36
+tool          ████ 37
 technique     █████ 46
 advice        █ 10
 idea          █ 3
@@ -136,7 +137,7 @@ project       ████ 41
 ### Where it comes from
 
 ```
-x             █████████ 91
+x             █████████ 92
 web           ██████ 59
 instagram     ██ 21
 own words     ██ 17
